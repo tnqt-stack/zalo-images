@@ -443,6 +443,9 @@ async def shot(html, png):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--du-phong"]:
+        from du_phong_render import run
+        sys.exit(run(ROOT, "giua", shot, vn, heat_style, sys.argv[2:]))
     if sys.argv[1] == "--vn30f":
         print(*vn30f_code())
         sys.exit()
