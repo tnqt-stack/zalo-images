@@ -1,0 +1,147 @@
+{
+ "date": "04/12/2026",
+ "items": [
+  {
+   "ticker": "MSN",
+   "exchange": "HOSE",
+   "price": 67.6,
+   "change": 0.9,
+   "tag": "KQKD",
+   "title": "Masan lãi 11,617 tỷ đồng sau 10 tháng, gấp 2.2 lần",
+   "summary": "10 tháng 2026: doanh thu hợp nhất 100,810 tỷ đồng, tăng 53%; LNST trước cổ đông thiểu số 11,617 tỷ đồng, hoàn thành 101–116% kế hoạch điều chỉnh.",
+   "source": "tinnhanhchungkhoan"
+  },
+  {
+   "ticker": "NLG",
+   "exchange": "HOSE",
+   "price": 21.0,
+   "change": 0.48,
+   "tag": "Cổ tức",
+   "title": "Nam Long tạm ứng cổ tức đợt 1/2026 tỷ lệ 2.5%",
+   "summary": "Chi trả bằng tiền 250 đồng/cổ phiếu, khoảng 121.2 tỷ đồng. Ngày giao dịch không hưởng quyền 17/12, thanh toán dự kiến 30/12/2026.",
+   "source": "Người Đưa Tin"
+  },
+  {
+   "ticker": "BVH",
+   "exchange": "HOSE",
+   "price": 57.2,
+   "change": 1.24,
+   "tag": "Phát hành",
+   "title": "Bảo Việt còn 1,950 tỷ đồng vốn chào bán 2019 chưa giải ngân",
+   "summary": "Huy động 4,011.7 tỷ đồng năm 2019; đã dùng 2,061.74 tỷ đồng (51.4%) đến 30/11/2026, phần còn lại dành tăng vốn đơn vị thành viên.",
+   "source": "Mekong ASEAN"
+  },
+  {
+   "ticker": "HVN",
+   "exchange": "HOSE",
+   "price": 22.0,
+   "change": 0.69,
+   "tag": "M&A",
+   "title": "Vietnam Airlines tiếp tục thủ tục thoái vốn tại APLACO",
+   "summary": "HĐQT thông qua nghị quyết triển khai chuyển nhượng 30.41% quyền biểu quyết tại CTCP Nhựa Hàng không; chưa công bố giá trị và thời điểm hoàn tất.",
+   "source": "vnbusiness"
+  },
+  {
+   "ticker": "VND",
+   "exchange": "HOSE",
+   "price": 13.5,
+   "change": 0.0,
+   "tag": "Khác",
+   "title": "VNDirect dự kiến lập công ty con vốn tối thiểu 800 tỷ đồng",
+   "summary": "Công ty con sở hữu 100% vốn tham gia Trung tâm tài chính quốc tế tại Việt Nam; ĐHĐCĐ bất thường dự kiến họp trực tuyến ngày 15/1/2027.",
+   "source": "Dòng vốn kinh doanh"
+  },
+  {
+   "ticker": "HPG",
+   "exchange": "HOSE",
+   "price": 20.0,
+   "change": -0.5,
+   "tag": "Nhân sự",
+   "title": "Hòa Phát lập công ty Nguyên vật liệu, vốn điều lệ 100 tỷ đồng",
+   "summary": "Hòa Phát góp 99.9 tỷ đồng (99.9%); ông Trần Vũ Minh, sinh năm 1996, giữ chức Tổng giám đốc kiêm người đại diện theo pháp luật.",
+   "source": "vietnamfinance"
+  },
+  {
+   "ticker": "TCB",
+   "exchange": "HOSE",
+   "price": 21.4,
+   "change": 1.9,
+   "tag": "Phát hành",
+   "title": "Techcombank mua lại trước hạn lô trái phiếu 2,000 tỷ đồng",
+   "summary": "Ngày 3/12 mua lại toàn bộ lô TCB12524 (kỳ hạn 36 tháng) với giá trị thực tế 2,130 tỷ đồng; trước đó 30/11 đã tất toán sớm lô TCB12523.",
+   "source": "Người Đưa Tin"
+  },
+  {
+   "ticker": "DXG",
+   "exchange": "HOSE",
+   "price": 10.3,
+   "change": 1.48,
+   "tag": "Cổ đông/Nội bộ",
+   "title": "Thành viên HĐQT DXG mua 8.6 triệu cổ phiếu",
+   "summary": "Ông Hà Đức Hiếu mua 8.6 triệu cổ phiếu trong số 15 triệu đã đăng ký (3/11–2/12), nâng tỷ lệ sở hữu lên 0.71% vốn điều lệ.",
+   "source": "Dòng vốn kinh doanh"
+  },
+  {
+   "ticker": "MBB",
+   "exchange": "HOSE",
+   "price": 18.5,
+   "change": 0.82,
+   "tag": "Cổ đông/Nội bộ",
+   "title": "MB bán 27 triệu cổ phiếu MBB cho Viettel",
+   "summary": "MB ký hợp đồng bán 27 triệu cổ phiếu MBB cho Viettel; sau thương vụ, lượng MBB Viettel trực tiếp nắm giữ có thể tăng lên hơn 1.5 tỷ đơn vị.",
+   "source": "nguoiquansat"
+  },
+  {
+   "ticker": "FPT",
+   "exchange": "HOSE",
+   "price": 46.8,
+   "change": 2.63,
+   "tag": "Dự án/Hợp đồng",
+   "title": "FPT triển khai tổ hợp giáo dục 338 tỷ đồng tại Quảng Trị",
+   "summary": "Dự án tại phường Đồng Hới rộng 5.1 ha, quy mô khoảng 3,840 học sinh, sinh viên mỗi năm; khởi công trước 8/1/2027, hoạt động tháng 8/2027.",
+   "source": "stockbiz"
+  },
+  {
+   "ticker": "VEA",
+   "exchange": "UPCOM",
+   "price": 31.1,
+   "change": -0.32,
+   "tag": "Pháp lý",
+   "title": "VEAM bị Kiểm toán Nhà nước nêu rủi ro mất vốn chủ sở hữu",
+   "summary": "Đến 31/12/2025, VEAM phải trích lập dự phòng đầu tư tài chính 385 tỷ đồng do công ty thành viên thua lỗ, theo kết quả kiểm toán năm 2025.",
+   "source": "vietnamfinance"
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Ngân hàng",
+   "title": "NHNN hoán đổi thành công 2 tỷ USD, bơm 48,896 tỷ đồng",
+   "summary": "Hoán đổi USD/VND kỳ hạn 180 ngày, giá trị ngày 4/12; nhu cầu của các ngân hàng hơn 5.3 tỷ USD, gấp 2.6 lần khối lượng chào.",
+   "source": "antt.nguoiduatin"
+  },
+  {
+   "sector": "BĐS công nghiệp",
+   "title": "Tỷ lệ lấp đầy bất động sản công nghiệp gần 90%",
+   "summary": "Savills khảo sát 11 thị trường: nguồn cung đất khoảng 39,000 ha; nhà xưởng xây sẵn khoảng 18 triệu m2, giá thuê trung bình 5 USD/m2/tháng.",
+   "source": "vneconomy"
+  },
+  {
+   "sector": "Thép",
+   "title": "Mexico kết luận sơ bộ chống bán phá giá dây cáp thép Việt Nam",
+   "summary": "Ngày 30/11, Mexico ban hành kết luận sơ bộ vụ AD_15-25; nhập khẩu từ Malaysia và Việt Nam năm 2024 tăng 125%, chiếm 38% nhập khẩu.",
+   "source": "Cục Phòng vệ thương mại"
+  },
+  {
+   "sector": "Vận tải biển",
+   "title": "Chỉ số BDI tăng 2.8% lên 3,229 điểm",
+   "summary": "Ngày 3/12, BDI vượt đỉnh một tháng, tăng 21.9% trong tháng và 25% so với cùng kỳ; cao hơn mức trung bình 2 năm là 2,132.7 điểm.",
+   "source": "WiData"
+  },
+  {
+   "sector": "Nông sản",
+   "title": "Giá bột đậu nành Trung Quốc lên 3,280 CNY/tấn",
+   "summary": "Ngày 3/12 giá giao ngay đạt mức cao nhất tháng, tăng 0.9% so với phiên trước và 5.6% so với cùng kỳ năm ngoái.",
+   "source": "WiData"
+  }
+ ]
+}
