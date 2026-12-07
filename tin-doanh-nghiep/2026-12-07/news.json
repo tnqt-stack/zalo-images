@@ -1,0 +1,20 @@
+{"date":"07/12/2026","items":[
+{"ticker":"VCB","exchange":"HOSE","price":49.65,"change":-0.30,"tag":"Phát hành","title":"Vietcombank chào bán riêng lẻ gần 17,817 tỷ đồng","summary":"Vietcombank dự kiến chào bán hơn 357.67 triệu cổ phiếu giá 49,815 đồng/cp cho 6 nhà đầu tư; Mizuho và SCIC mua khoảng 9,203 tỷ và 5,000 tỷ đồng.","source":"stockbiz"},
+{"ticker":"TLG","exchange":"HOSE","price":56.2,"change":6.84,"tag":"M&A","title":"Thiên Long: bên liên quan Kokuyo đăng ký mua 18.19% vốn","summary":"Công ty con của Kokuyo (Nhật) đăng ký mua gần 17.56 triệu cổ phiếu TLG, giá 75,327 đồng/cp, cao hơn giá thị trường 43%.","source":"CafeF"},
+{"ticker":"VCG","exchange":"HOSE","price":13.6,"change":-1.45,"tag":"M&A","title":"Vinaconex mua thêm cổ phiếu Giầy Thượng Đình","summary":"Vinaconex thông qua mua hơn 53.1 triệu cổ phiếu GTD giá 10,000 đồng/cp, tổng hơn 531 tỷ đồng; tỷ lệ sở hữu từ 24.03% lên khoảng 24.51%.","source":"VnBusiness"},
+{"ticker":"POW","exchange":"HOSE","price":13.0,"change":0.39,"tag":"Dự án/Hợp đồng","title":"PV Power chốt mua khí cho hai nhà máy điện","summary":"PV Power chốt mua 467 triệu m³ khí mỗi năm cho hai nhà máy điện; hai nhà máy mang về gần 12,000 tỷ đồng trong 10 tháng.","source":"CafeF"},
+{"ticker":"TCX","exchange":"HOSE","price":26.9,"change":-1.47,"tag":"Phát hành","title":"TCBS chào bán thêm 1,500 tỷ đồng trái phiếu","summary":"TCBS chào bán thêm 1,500 tỷ đồng trái phiếu, bổ sung vốn cho vay margin.","source":"Mekong ASEAN"},
+{"ticker":"OCB","exchange":"HOSE","price":10.4,"change":-0.95,"tag":"Phát hành","title":"OCB phát hành lô trái phiếu 1,300 tỷ đồng","summary":"Ngân hàng OCB phát hành lô trái phiếu trị giá 1,300 tỷ đồng.","source":"Người Đưa Tin"},
+{"ticker":"LPS","exchange":"HOSE","price":16.0,"change":4.92,"tag":"Phát hành","title":"Chứng khoán LPBank huy động 1,800 tỷ đồng trái phiếu","summary":"Chứng khoán LPBank (LPS) chào bán trái phiếu huy động 1,800 tỷ đồng, lãi suất 10.5%/năm.","source":"Vietnambiz"},
+{"ticker":"CII","exchange":"HOSE","price":12.05,"change":0.42,"tag":"Cổ đông/Nội bộ","title":"CII muốn nâng sở hữu tại PC1 lên 20.1%","summary":"Sau khoảng 6 tháng gom cổ phiếu, nhóm CII nắm 15.02% PC1; CEO cho biết sẽ tiếp tục mua để nâng lên 20.1%.","source":"Nhà Đầu Tư"},
+{"ticker":"PDR","exchange":"HOSE","price":10.75,"change":0.0,"tag":"M&A","title":"Phát Đạt mua lại chủ dự án ở Hồ Tràm","summary":"Phát Đạt mua lại doanh nghiệp là chủ dự án tại khu vực Hồ Tràm.","source":"Doanh nhân Việt Nam"},
+{"ticker":"PVT","exchange":"HOSE","price":18.45,"change":-0.54,"tag":"Dự án/Hợp đồng","title":"PVTrans gia hạn hợp đồng thuê tàu với Pacific","summary":"PVTrans công bố thông báo gia hạn hợp đồng thuê tàu với Pacific.","source":"HOSE"},
+{"ticker":"NAB","exchange":"HOSE","price":12.35,"change":-0.40,"tag":"Nhân sự","title":"Nam A Bank có Phó Tổng Giám đốc thường trực mới","summary":"Nam A Bank bổ nhiệm ông Võ Hoàng Hải làm Phó Tổng Giám đốc thường trực.","source":"Người Quan Sát"}
+],
+"sectors":[
+{"sector":"Ngân hàng","title":"NHNN hút ròng 11,218 tỷ đồng, lãi suất qua đêm 4.5%","summary":"Tuần 30/11-4/12, NHNN hút ròng 11,218 tỷ đồng qua thị trường mở; lãi suất qua đêm neo 4.5%. NHNN cũng hoán đổi ngoại tệ thành công 2 tỷ USD.","source":"Người Quan Sát"},
+{"sector":"Thép","title":"Giá thép HRC Trung Quốc lên 3,226 CNY/tấn","summary":"Ngày 04/12, HRC Trung Quốc đạt 3,226 CNY/tấn, tăng 0.4% so với phiên trước và 1.1% so với tháng trước.","source":"WiData"},
+{"sector":"Phân bón","title":"Giá Ure và DAP cùng giảm xuống đáy tháng","summary":"Ngày 03/12, Ure Trung Đông 400 USD/tấn (giảm 3.6% so với phiên trước); DAP Hoa Kỳ 760 USD/tấn (giảm 0.3%).","source":"WiData"},
+{"sector":"Vận tải biển","title":"Chỉ số BDI tăng lên 3,229 điểm","summary":"Ngày 03/12, BDI đạt 3,229 điểm, tăng 2.8% so với phiên trước và 21.9% so với tháng trước.","source":"WiData"},
+{"sector":"Bất động sản","title":"TP.HCM phê duyệt sửa đổi Bảng giá đất từ 1/1/2027","summary":"TP.HCM phê duyệt dự án sửa đổi, bổ sung Bảng giá đất áp dụng từ 1/1/2027. Bộ Tài chính đề xuất thu thuế 0.2% với đất bỏ hoang từ 1/7/2027.","source":"Người Đưa Tin"}
+]}
