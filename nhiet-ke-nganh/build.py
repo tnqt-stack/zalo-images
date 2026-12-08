@@ -233,7 +233,10 @@ def dung(m, nganh, vutru, ls, th, GT):
 
     def sig_at(ma, k):
         s_ = LSMA.get(ma)
-        return THM[s_[k][2]] if s_ and len(s_) >= -k and s_[k][2] is not None else None
+        # mã có thể có ô trống (None) ở một số phiên, ví dụ mã mới vào hoặc rời vũ trụ theo dõi
+        if not s_ or len(s_) < -k or not s_[k] or len(s_[k]) < 3 or s_[k][2] is None:
+            return None
+        return THM[s_[k][2]]
     nay = {k: sig_at(k, -1) for k in VT}
     truoc = {k: sig_at(k, -2) for k in VT}
     # ô số đếm trên toàn bộ mã theo dõi (không giới hạn top 100)
