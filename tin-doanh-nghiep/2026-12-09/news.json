@@ -1,0 +1,147 @@
+{
+  "date": "09/12/2026",
+  "items": [
+    {
+      "ticker": "NTP",
+      "exchange": "HNX",
+      "price": 53.8,
+      "change": 0.94,
+      "tag": "Cổ tức",
+      "title": "Nhựa Tiền Phong tạm ứng cổ tức tiền mặt 50%",
+      "summary": "Tạm ứng đợt 1/2026 tỷ lệ 50% (5,000 đồng/cp), cần chi hơn 1,026 tỷ đồng; GDKHQ 29/12, thanh toán 26/01/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HHV",
+      "exchange": "HOSE",
+      "price": 8.86,
+      "change": 1.26,
+      "tag": "Phát hành",
+      "title": "Đèo Cả giảm chào bán riêng lẻ còn 37.45 triệu cp",
+      "summary": "HHV giảm lượng chào bán riêng lẻ từ hơn 57.45 triệu xuống 37.45 triệu cổ phiếu, giá 10,000 đồng/cp, chủ yếu để tăng sở hữu tại ICV Việt Nam.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "NAF",
+      "exchange": "HOSE",
+      "price": 53.1,
+      "change": 1.53,
+      "tag": "Phát hành",
+      "title": "Nafoods hoàn tất chào bán riêng lẻ 13.7 triệu cp",
+      "summary": "NAF chào bán gần 13.7 triệu/15 triệu cp đăng ký (91.32%), thu ròng gần 500 tỷ đồng, có thêm 2 cổ đông lớn là tổ chức trong nước.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "MBB",
+      "exchange": "HOSE",
+      "price": 18.5,
+      "change": 0.27,
+      "tag": "Phát hành",
+      "title": "MB hoàn tất chào bán riêng lẻ, thu ròng 3,016 tỷ",
+      "summary": "MB thu ròng gần 3,016 tỷ đồng từ 6 nhà đầu tư tổ chức, dự kiến nâng vốn điều lệ lên hơn 102,686 tỷ đồng.",
+      "source": "Người quan sát"
+    },
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 49.35,
+      "change": 3.46,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Mizuho đăng ký mua thêm 184.7 triệu cp Vietcombank",
+      "summary": "Mizuho Bank đăng ký mua thêm hơn 184.7 triệu cổ phiếu VCB, giá trị dự kiến khoảng 9,203 tỷ đồng.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "ACV",
+      "exchange": "UPCOM",
+      "price": 35.3,
+      "change": 1.15,
+      "tag": "Pháp lý",
+      "title": "ACV khởi kiện Bamboo Airways đòi nợ",
+      "summary": "ACV khởi kiện đòi khoản phải thu từ Bamboo Airways; tại 30/9/2026 khoản này hơn 2,721 tỷ đồng, chiếm gần 71% nợ xấu 3,836 tỷ của ACV.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "QNS",
+      "exchange": "UPCOM",
+      "price": 49.5,
+      "change": -0.8,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Tổng Giám đốc QNS đăng ký mua 1 triệu cp",
+      "summary": "Ông Võ Thành Đàng đăng ký mua 1 triệu cp để đầu tư, dự kiến nâng sở hữu từ 12.24% lên 12.56% (39.19 triệu cp).",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 31.65,
+      "change": 2.76,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Becamex góp 390 tỷ vào liên doanh VSIP Khánh Hòa",
+      "summary": "BCM góp gần 390 tỷ đồng, nắm 30% vốn Becamex - VSIP Khánh Hòa, quản lý các KCN Ninh Xuân 1 và 2 quy mô gần 1,000ha.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "KBC",
+      "exchange": "HOSE",
+      "price": 26.25,
+      "change": 0.38,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Quỹ PVI Infra bán 5 triệu cp Kinh Bắc",
+      "summary": "Ngày 02/12, Quỹ Đầu tư Hạ tầng PVI bán 5 triệu cp KBC, giảm sở hữu từ 5.31% xuống 4.78% (45 triệu cp), không còn là cổ đông lớn.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "ACB",
+      "exchange": "HOSE",
+      "price": 20.0,
+      "change": 0.0,
+      "tag": "Pháp lý",
+      "title": "Chứng khoán ACB bị xử phạt 217.5 triệu đồng",
+      "summary": "Công ty TNHH Chứng khoán ACB bị phạt 217.5 triệu đồng, buộc thu hồi chứng khoán đã chào bán và hoàn trả tiền cho nhà đầu tư.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "PNJ",
+      "exchange": "HOSE",
+      "price": 11.05,
+      "change": -0.45,
+      "tag": "Nhân sự",
+      "title": "PNJ bổ nhiệm Phó Tổng Giám đốc mới",
+      "summary": "Ông Đặng Hải Anh làm Phó Tổng Giám đốc nhiệm kỳ 3 năm từ 12/12/2026, đồng thời thôi chức Giám đốc cao cấp - CNTT do tổ chức lại bộ máy.",
+      "source": "Markettimes"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Năng lượng",
+      "title": "Mục tiêu điện gió ngoài khơi 6-10 GW vào năm 2030",
+      "summary": "Bộ Công Thương đặt mục tiêu công suất điện gió ngoài khơi đạt 6-10 GW vào năm 2030.",
+      "source": "Báo Cần Thơ"
+    },
+    {
+      "sector": "Than",
+      "title": "Giá than Newcastle lên đỉnh một năm, 158.1 USD/tấn",
+      "summary": "Giá than Newcastle ngày 08/12 đạt 158.1 USD/tấn, tăng 1.2% so với phiên trước, 5.7% so với tháng trước và 45.9% so với cùng kỳ.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Cao su",
+      "title": "Giá cao su TSR20 vượt đỉnh tháng, 255 UScents/kg",
+      "summary": "Giá cao su TSR20 tại Singapore ngày 07/12 đạt 255 UScents/kg, tăng 3.7% so với phiên trước và 48.3% so với cùng kỳ.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Chăn nuôi",
+      "title": "Giá heo hơi Trung Quốc xuống đáy 10 năm",
+      "summary": "Giá heo hơi tương lai tại Trung Quốc ngày 08/12 còn 9,040 CNY/tấn, giảm 5.2% so với tháng trước và 19.5% so với cùng kỳ.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Bất động sản",
+      "title": "Hà Nội bổ sung 139 dự án vào danh mục thu hồi đất",
+      "summary": "Hà Nội thông qua bổ sung 139 dự án vào danh mục thu hồi đất để triển khai, trong đó có dự án của Vingroup, Sun Group, MIK, VSIP.",
+      "source": "VnEconomy"
+    }
+  ]
+}
