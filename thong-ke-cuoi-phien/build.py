@@ -381,7 +381,7 @@ def render(day):
 </section>
 <h2 class="sh"><em>01</em>Diễn biến trong phiên</h2><p class="sub">VN-Index theo nến 5 phút, gộp giờ nghỉ trưa · nét đứt vàng: tham chiếu</p>
 <div class="card">{price_chart(data)}</div>
-<h2 class="sh"><em>02</em>{liq_title}</h2><p class="sub">Sàn HOSE · lũy kế cả phiên đến 15:00 · điểm đóng góp theo VCBS</p>
+<h2 class="sh"><em>02</em>{liq_title}</h2><p class="sub">Sàn HOSE · lũy kế cả phiên đến 15:00 · điểm đóng góp theo {data.get("contrib_source", "VCBS")}</p>
 <section class="two"><div class="card liq2"><div class="ct">Thanh khoản</div><div class="lrs"><div class="lr"><div class="ct2">Giá trị khớp lệnh, tỷ đồng</div>{cmp_rows([("Hôm nay", cur, None), ("Hôm qua", prev, vs_p), ("TB 1 tuần*", liq["week1"][-1], (cur/liq["week1"][-1]-1)*100), ("TB 2 tuần*", liq["week2"][-1], (cur/liq["week2"][-1]-1)*100), ("TB 1 tháng*", avg3, vs_a)])}</div><div class="lr"><div class="ct2">Gồm thỏa thuận, tỷ đồng**</div>{cmp_rows([("Hôm nay", tot["curr"], None), ("Hôm qua", tot["prev"], (tot["curr"]/tot["prev"]-1)*100), ("TB 1 tuần*", tot["week1"], (tot["curr"]/tot["week1"]-1)*100), ("TB 2 tuần*", tot["week2"], (tot["curr"]/tot["week2"]-1)*100), ("TB 1 tháng*", tavg3, (tot["curr"]/tavg3-1)*100)])}</div></div>
 <div class="how-to-read"><span class="fn">* Trung bình các phiên trong 1 tuần, 2 tuần, 1 tháng gần nhất (1 tháng ≈ 20 phiên), không gồm hôm nay. ** Khớp lệnh cộng thỏa thuận. % là hôm nay so với mốc đó.</span></div></div>
 <div class="card"><div class="ct">Kéo / đè chỉ số, điểm: {lift} nâng nhiều nhất, {drag} đè mạnh nhất</div>{contrib_chart(ct)}

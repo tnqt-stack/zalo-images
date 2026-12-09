@@ -38,6 +38,57 @@ def chart(series, ref):
     return '<svg viewBox="0 0 2270 310" role="img" aria-label="VN-Index trong phiên">' + ''.join(svg) + '</svg>'
 
 
+def change_class(value):
+    return "up" if value > 0 else "down" if value < 0 else "flat"
+
+
+def change_bars(rows, vn, industries=False):
+    maximum = max(abs(value) for _, value in rows) or 1
+    layout = ' style="grid-template-columns:42% 1fr 7em"' if industries else ""
+    unit = "%" if industries else ""
+    bars = []
+    for name, value in rows:
+        side, color = ("left", "up-bar") if value >= 0 else ("right", "down-bar")
+        width = abs(value) / maximum * 48
+        bars.append(f'<div class="ctr"{layout}><span class="sy">{escape(name)}</span>'
+                    f'<span class="tr"><i style="{side}:50%;width:{width:.2f}%;background:var(--{color})"></i></span>'
+                    f'<span class="chg {change_class(value)} nv">{vn(value, 2, True)}{unit}</span></div>')
+    return "".join(bars)
+
+
+def breadth_card(breadth, vn):
+    counts = [breadth.get(key) for key in ("tang", "giam", "dung")]
+    if not all(type(n) is int and n >= 0 for n in counts):
+        return ""
+    up, down, flat = (vn(n) for n in counts)
+    scope = escape(breadth.get("pham_vi") or "HOSE")
+    return (f'<section><h2 class="sh">Độ rộng thị trường</h2><div class="card wide-card">'
+            f'<b>{scope}:</b> <span class="chg up">{up} tăng</span> · '
+            f'<span class="chg down">{down} giảm</span> · <span style="color:var(--text-2);font-weight:600">{flat} đứng</span></div></section>')
+
+
+def foreign_card(foreign, vn):
+    parts = []
+    net = foreign.get("net")
+    if number(net):
+        parts.append(f'<p class="ct">Giá trị ròng <span class="chg {change_class(net)}">'
+                     f'{vn(net / 1e9, 2, True)} tỷ đồng</span></p>')
+    lists = []
+    for key, heading in (("buy", "Top mua ròng"), ("sell", "Top bán ròng")):
+        rows = (foreign.get(key) or [])[:5]
+        if rows:
+            values = "".join(f'<div class="sl"><b>{escape(symbol)}</b>'
+                             f'<span class="chg {change_class(v)}">{vn(v, 2, True)}</span></div>'
+                             for symbol, v in rows)
+            lists.append(f'<div><h3 class="ct2">{heading}</h3>{values}</div>')
+    if lists:
+        parts.append(f'<div class="lrs">{"".join(lists)}</div>')
+    if not parts:
+        return ""
+    return ('<section><h2 class="sh">Khối ngoại HOSE, tỷ đồng</h2>'
+            f'<div class="card wide-card">{"".join(parts)}</div></section>')
+
+
 def render(root, folder, data, vn, heat_style):
     ix = data["index"]
     closed = data["phien"] == "cuoi" and not data["provisional"]
@@ -83,13 +134,26 @@ def render(root, folder, data, vn, heat_style):
     heat = (f'<h2 class="sh">Biến động cổ phiếu · {have}/{len(symbols)} mã có số liệu</h2>'
             f'<p class="sub">Thay đổi so với tham chiếu · dấu gạch biểu thị thiếu dữ liệu</p>'
             f'<div class="card"><div class="hm">{"".join(cells)}</div></div>') if have else ""
+    breadth = breadth_card(data.get("breadth") or {}, vn)
+    contrib = data.get("contrib") or {}
+    movers = (contrib.get("up") or [])[:5] + (contrib.get("down") or [])[:5]
+    impact = (f'<section><h2 class="sh">Kéo / đè chỉ số, điểm</h2>'
+              f'<div class="card wide-card">{change_bars(movers, vn)}</div></section>') if movers else ""
+    foreign = foreign_card(data.get("foreign") or {}, vn)
+    industries = data.get("industries") or []
+    sectors = (f'<section><h2 class="sh">Ngành, % thay đổi bình quân</h2>'
+               f'<div class="card wide-card">{change_bars(industries, vn, industries=True)}</div></section>') if industries else ""
+    details = f'<div class="two">{foreign}{sectors}</div>' if foreign and sectors else foreign + sectors
+    sources = [data["source"], *(data.get("source_extra") or {}).values()]
+    credit = ", ".join(escape(s) for s in dict.fromkeys(sources) if s)
+    short = "" if all((breadth, impact, foreign, sectors)) else " · Bản rút gọn"
     text = f"""<!doctype html><html lang="vi"><meta charset="utf-8"><title>{period} {date}</title><style>{css}</style>
 <main class="canvas"><header class="top"><div class="brand"><b>WeHa - Wealth and Happiness</b><span>{date}</span></div><img src="{assets}logo.png" alt="WeHa"></header>
 <div class="band">{period} · {label} · {data['time']}</div><h1 class="h1">VN-Index {vn(ix['value'],2)} điểm</h1>
 <section class="kpi"><div class="card-hero"><div class="eyebrow">So với tham chiếu</div><div class="display-score">{vn(delta,2,True)}</div><div class="hrow">{vn(delta / ix['ref'] * 100,2,True)}%</div></div>{''.join(parts)}</section>
 <h2 class="sh">Diễn biến VN-Index</h2><p class="sub">Mẫu 5 phút · đường đứt là tham chiếu {vn(ix['ref'],2)} điểm</p>
-<div class="card">{chart(data['series'], ix['ref'])}</div>{heat}
-<footer class="foot"><div><b>WeHa - Wealth and Happiness</b> · weha.com.vn</div><div>Nguồn: {escape(data['source'])} · cập nhật {escape(data['asof'])} {date} · Bản rút gọn</div></footer></main></html>"""
+<div class="card">{chart(data['series'], ix['ref'])}</div>{breadth}{impact}{details}{heat}
+<footer class="foot"><div><b>WeHa - Wealth and Happiness</b> · weha.com.vn</div><div>Nguồn: {credit} · cập nhật {escape(data['asof'])} {date}{short}</div></footer></main></html>"""
     path = folder / "index.html"
     path.write_text(text, encoding="utf8")
     return path
@@ -126,5 +190,15 @@ def run(root, phien, shot, vn, heat_style, args):
         print(f"DỪNG 4 | {exc}")
         return 4
     prefix = "ThongKeGiuaPhien" if phien == "giua" else "ThongKeCuoiPhien"
-    asyncio.run(shot(html, folder / f"{prefix}_{opt.date:%d-%m-%Y}.png"))
+    png = folder / f"{prefix}_{opt.date:%d-%m-%Y}.png"
+    asyncio.run(shot(html, png))
+    from PIL import Image
+    with Image.open(png) as original:
+        if original.width != 1280:
+            height = round(original.height * 1280 / original.width)
+            scaled = original.convert("RGB").resize((1280, height), Image.Resampling.LANCZOS)
+        else:
+            return 0
+    scaled.quantize(256).save(png, optimize=True)
+    print(f"PNG dự phòng: {png.name} · 1280x{height}px")
     return 0
