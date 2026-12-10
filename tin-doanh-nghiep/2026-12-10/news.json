@@ -1,0 +1,147 @@
+{
+  "date": "10/12/2026",
+  "items": [
+    {
+      "ticker": "MCH",
+      "exchange": "HOSE",
+      "price": 124.5,
+      "change": -1.58,
+      "tag": "KQKD",
+      "title": "Masan Consumer: lãi sau thuế 9 tháng tăng 12.1%",
+      "summary": "Doanh thu thuần 9T2026 đạt 24,380 tỷ đồng (+14.6%), lợi nhuận sau thuế 5,222 tỷ đồng (+12.1%). Quý 3 doanh thu 8,743 tỷ đồng (+16.3%), lãi 1,938 tỷ đồng (+14.1%).",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "CTD",
+      "exchange": "HOSE",
+      "price": 68.0,
+      "change": 0.15,
+      "tag": "KQKD",
+      "title": "Coteccons: doanh thu quý 1 năm tài chính 2027 kỷ lục",
+      "summary": "Doanh thu thuần 11,268.5 tỷ đồng (+51.2%), lãi sau thuế 305.4 tỷ đồng (+3.6%), hoàn thành 29.1% kế hoạch lợi nhuận. Backlog đạt 77,082 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "DCM",
+      "exchange": "HOSE",
+      "price": 28.9,
+      "change": 1.05,
+      "tag": "KQKD",
+      "title": "Đạm Cà Mau ước vượt kế hoạch kinh doanh năm 2026",
+      "summary": "Doanh thu ước đạt 21,753 tỷ đồng, vượt 15% kế hoạch; lợi nhuận hơn 2,600 tỷ đồng, vượt hơn 10%. Sản lượng tiêu thụ khoảng 1.533 triệu tấn, đạt 106% kế hoạch.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "SJG",
+      "exchange": "UPCOM",
+      "price": 22.9,
+      "change": 4.57,
+      "tag": "KQKD",
+      "title": "Sông Đà hạ kế hoạch lãi 2026, tạm ứng cổ tức 10%",
+      "summary": "Lợi nhuận trước thuế 2026 giảm 30% còn 1,680 tỷ đồng (từ 2,415 tỷ đồng). Chốt quyền 18/12 để tạm ứng cổ tức tiền 10%, tương ứng 1,000 đồng/cp.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HSG",
+      "exchange": "HOSE",
+      "price": 10.35,
+      "change": 6.7,
+      "tag": "Khác",
+      "title": "Hoa Sen xin ý kiến mua lại tối đa 100 triệu cổ phiếu HSG",
+      "summary": "HĐQT trình cổ đông chủ trương mua lại tối đa 100 triệu cp từ lợi nhuận chưa phân phối. Chốt danh sách 22/12/2026, lấy ý kiến từ 04/01 đến 15/01/2027.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "CII",
+      "exchange": "HOSE",
+      "price": 11.8,
+      "change": 0.0,
+      "tag": "Phát hành",
+      "title": "CII dự kiến huy động hơn 7,200 tỷ đồng qua trái phiếu",
+      "summary": "Gồm 6,719.85 tỷ đồng trái phiếu chuyển đổi ra công chúng (lãi 12%/năm) và tối đa 500 tỷ đồng trái phiếu riêng lẻ. Dư nợ vay 30/9 đạt 28,769 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BID",
+      "exchange": "HOSE",
+      "price": 24.75,
+      "change": -1.39,
+      "tag": "Phát hành",
+      "title": "BIDV chào bán 8,000 tỷ đồng trái phiếu đợt 1",
+      "summary": "Mở màn kế hoạch huy động 20,000 tỷ đồng trái phiếu thứ cấp. Đợt 1 gồm hai mã kỳ hạn 7 và 8 năm, biên độ 2.75%/năm, nhận đăng ký mua từ 09 đến 29/12.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HHV",
+      "exchange": "HOSE",
+      "price": 8.91,
+      "change": 0.56,
+      "tag": "Phát hành",
+      "title": "Đèo Cả thu hẹp quy mô chào bán riêng lẻ cổ phiếu",
+      "summary": "Giảm từ gần 57.5 triệu xuống gần 37.5 triệu cp, giá chào bán 10,000 đồng/cp; huy động giảm từ gần 575 tỷ xuống gần 375 tỷ đồng, dự kiến thực hiện năm 2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "DGC",
+      "exchange": "HOSE",
+      "price": 34.4,
+      "change": 2.53,
+      "tag": "Pháp lý",
+      "title": "Hóa chất Đức Giang: khởi tố thêm 11 bị can, tổng 28 người",
+      "summary": "Cơ quan điều tra không khởi tố pháp nhân doanh nghiệp. Gia đình ông Đào Hữu Huyền đã nộp 331 tỷ đồng để khắc phục hậu quả vụ án.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "BAB",
+      "exchange": "HNX",
+      "price": 10.5,
+      "change": -1.87,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Người thân lãnh đạo Bac A Bank bán và đăng ký bán cổ phiếu",
+      "summary": "Bốn người thân đã bán và đăng ký bán tổng 19.35 triệu cp BAB, trong đó 6.91 triệu cp đã giao dịch (69.1 tỷ đồng). Đăng ký bán thêm 12.44 triệu cp trong tháng 12.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "SEA",
+      "exchange": "UPCOM",
+      "price": 48.3,
+      "change": 2.77,
+      "tag": "M&A",
+      "title": "SCIC đấu giá toàn bộ 63.38% vốn tại Seaprodex",
+      "summary": "Giá khởi điểm hơn 8,509 tỷ đồng; phiên đấu giá dự kiến ngày 28/12 tại Sở Giao dịch Chứng khoán.",
+      "source": "FireAnt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Bất động sản",
+      "title": "TP.HCM: tồn kho bất động sản 6,349 sản phẩm",
+      "summary": "HoREA: đến hết 30/11/2026 tồn kho 6,349 sản phẩm tại 15 dự án, giá trị 11,629 tỷ đồng; nhà ở thấp tầng 5,052 căn, chung cư 1,266 căn.",
+      "source": "HoREA, Tin nhanh chứng khoán"
+    },
+    {
+      "sector": "Ngân hàng",
+      "title": "TP.HCM: tín dụng ưu đãi đạt 430,100 tỷ đồng",
+      "summary": "Đến cuối tháng 11/2026 có 21 tổ chức tín dụng tham gia; lãi vay ưu đãi thấp hơn tối thiểu 1%/năm, một số ngân hàng giảm sâu đến 2.5%/năm.",
+      "source": "NHNN TP.HCM, VietnamFinance"
+    },
+    {
+      "sector": "Thép",
+      "title": "Giá thép mạ kẽm Trung Quốc xuống đáy 10 năm",
+      "summary": "Giá thép mạ kẽm nhúng nóng giao ngay ngày 09/12 còn 3,937.5 CNY/tấn, giảm 0.2% trong phiên, giảm 3.9% trong một tháng và 5% so với cùng kỳ.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Than",
+      "title": "Giá than Newcastle lên đỉnh một năm",
+      "summary": "Giá than Newcastle tương lai ngày 08/12 đạt 158.1 USD/tấn, tăng 1.2% trong phiên, tăng 5.7% trong một tháng và 45.9% so với cùng kỳ.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Chăn nuôi",
+      "title": "Giá heo hơi Trung Quốc xuống đáy 10 năm",
+      "summary": "Giá heo hơi tương lai ngày 08/12 còn 9,040 CNY/tấn, giảm 0.6% trong phiên, giảm 5.2% trong một tháng và 19.5% so với cùng kỳ.",
+      "source": "WiData"
+    }
+  ]
+}
