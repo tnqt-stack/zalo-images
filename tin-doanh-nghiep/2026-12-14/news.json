@@ -1,0 +1,147 @@
+{
+  "date": "14/12/2026",
+  "items": [
+    {
+      "ticker": "HDB",
+      "exchange": "HOSE",
+      "price": 20.85,
+      "change": 0.24,
+      "tag": "Phát hành",
+      "title": "HDBank xin ý kiến cổ đông tăng vốn lên gần 74,837 tỷ đồng",
+      "summary": "Phương án tăng tối đa 9,768 tỷ đồng (976.87 triệu cổ phiếu) qua chuyển đổi trái phiếu 165 triệu USD và chào bán riêng lẻ, thực hiện năm 2027.",
+      "source": "Vietnam+"
+    },
+    {
+      "ticker": "MWG",
+      "exchange": "HOSE",
+      "price": 70.1,
+      "change": 1.15,
+      "tag": "KQKD",
+      "title": "Thế giới Di động hoàn thành kế hoạch doanh thu năm 2026",
+      "summary": "Doanh thu thuần 11 tháng đạt 185,040 tỷ đồng, tăng 30% so với cùng kỳ, vượt mục tiêu cả năm 185,000 tỷ đồng sớm một tháng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "DCM",
+      "exchange": "HOSE",
+      "price": 28.5,
+      "change": -0.7,
+      "tag": "KQKD",
+      "title": "Phân bón Cà Mau ước doanh thu 2026 vượt 15% kế hoạch",
+      "summary": "Doanh thu hợp nhất ước 21,753 tỷ đồng, tăng gần 31% so với 2025; lợi nhuận ước hơn 2,600 tỷ đồng, vượt hơn 10% kế hoạch.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VIC",
+      "exchange": "HOSE",
+      "price": 245.0,
+      "change": -1.01,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Vingroup nâng tổng vốn đầu tư dự án Hạ Long Xanh",
+      "summary": "HĐQT điều chỉnh tổng mức đầu tư lên 528,480 tỷ đồng, tăng hơn 71,800 tỷ đồng so với mức gần 456,640 tỷ đồng công bố tháng 10/2025.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "HVN",
+      "exchange": "HOSE",
+      "price": 22.35,
+      "change": 3.0,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Vietnam Airlines ký thỏa thuận hơn 7 tỷ USD với đối tác Mỹ",
+      "summary": "Gồm bổ sung 19 máy bay Boeing 737-8 trị giá gần 3.3 tỷ USD, hợp tác động cơ CFM hơn 2.8 tỷ USD; đội 737 MAX nâng lên 69 chiếc.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 31.9,
+      "change": 0.16,
+      "tag": "Cổ tức",
+      "title": "Becamex Group phát hành 144.9 triệu cổ phiếu trả cổ tức 2025",
+      "summary": "Tỷ lệ thực hiện 100:14, dự kiến quý 4/2026; vốn điều lệ tăng từ 10,350 tỷ đồng lên 11,799 tỷ đồng sau khi hoàn tất.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HCM",
+      "exchange": "HOSE",
+      "price": 22.45,
+      "change": 0.0,
+      "tag": "Cổ tức",
+      "title": "HSC tạm ứng cổ tức 2026 bằng tiền tỷ lệ 4%",
+      "summary": "Chi 400 đồng/cổ phiếu, ước khoảng 549 tỷ đồng; ngày đăng ký cuối cùng 29/12/2026, thanh toán dự kiến 20/01/2027.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "BAB",
+      "exchange": "HNX",
+      "price": 10.1,
+      "change": -2.88,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "BAC A BANK: người liên quan lãnh đạo đăng ký bán thêm cổ phiếu",
+      "summary": "Ông Hoàng Ngọc Hòa đăng ký bán 4.44 triệu cổ phiếu, giảm tỷ lệ từ 2.53% xuống 2.15%; nhóm người liên quan bán và đăng ký bán 19.35 triệu cổ phiếu từ cuối tháng 11.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "CTG",
+      "exchange": "HOSE",
+      "price": 29.45,
+      "change": 0.17,
+      "tag": "Nhân sự",
+      "title": "VietinBank bổ nhiệm ông Lê Việt Đức làm Phó Tổng giám đốc",
+      "summary": "Nhiệm kỳ 5 năm từ 12/12/2026, kiêm Giám đốc khối bán lẻ; số Phó Tổng giám đốc của ngân hàng lên 9 người.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "MSB",
+      "exchange": "HOSE",
+      "price": 15.8,
+      "change": 0.32,
+      "tag": "Pháp lý",
+      "title": "Thanh tra NHNN công bố kết luận thanh tra MSB chi nhánh Bình Thuận",
+      "summary": "Chi nhánh còn sai sót về thẩm định, giải ngân, chậm thu hồi nợ xấu; chưa giảm lãi suất đồng loạt theo chỉ đạo của Thống đốc NHNN.",
+      "source": "MarketTimes"
+    },
+    {
+      "ticker": "MBB",
+      "exchange": "HOSE",
+      "price": 18.3,
+      "change": 0.83,
+      "tag": "Phát hành",
+      "title": "MB nâng vốn điều lệ vượt 100,000 tỷ đồng",
+      "summary": "Vốn điều lệ tăng từ hơn 92,632 tỷ đồng lên hơn 100,687 tỷ đồng sau chào bán gần 805.5 triệu cổ phiếu quyền mua, giá 10,000 đồng/cổ phiếu.",
+      "source": "FireAnt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Ngân hàng",
+      "title": "NHNN hút ròng 25,149 tỷ đồng, lãi suất liên ngân hàng tăng",
+      "summary": "Tuần 7–11/12, lãi suất qua đêm tăng từ 4.05% lên 4.52%/năm; kỳ hạn 3 tháng từ 7.4% lên 8%/năm. Tín dụng tăng 14.67% từ đầu năm.",
+      "source": "Vietnambiz"
+    },
+    {
+      "sector": "Xi măng - VLXD",
+      "title": "Xuất khẩu xi măng, clinker sang Mỹ tăng 80.4% trong tháng 10",
+      "summary": "Lượng xi măng và clinker Việt Nam cung ứng cho Mỹ đạt 636,300 tấn; ngành xi măng Trung Quốc lỗ 7–9 tỷ NDT 9 tháng, sản lượng giảm 8.6%.",
+      "source": "Cem.Info"
+    },
+    {
+      "sector": "Nông sản",
+      "title": "Giá ngô Mỹ giảm 2.1% xuống 445.8 USD/bushel",
+      "summary": "Ngày 10/12/2026, giá ngô thủng đáy tháng, thấp hơn mức trung bình 2 năm là 451.1 USD/bushel và thấp hơn 45.5% so với đỉnh 10 năm.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Hóa chất",
+      "title": "Giá xút Trung Quốc tăng 3.9% lên 590 CNY/tấn",
+      "summary": "Ngày 10/12/2026, giá xút đạt đỉnh một tháng; vẫn thấp hơn 23.4% so với cùng kỳ năm trước.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Kim loại màu",
+      "title": "Giá niken Trung Quốc giảm xuống đáy 6 tháng, 116,250 CNY/tấn",
+      "summary": "Phiên 09/12/2026 giảm 1% so với phiên trước, giảm 3.1% so với tháng trước và thấp hơn 3.2% so với cùng kỳ năm ngoái.",
+      "source": "WiData"
+    }
+  ]
+}
