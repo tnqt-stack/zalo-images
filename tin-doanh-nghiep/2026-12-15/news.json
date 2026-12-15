@@ -1,0 +1,147 @@
+{
+  "date": "15/12/2026",
+  "items": [
+    {
+      "ticker": "TCB",
+      "exchange": "HOSE",
+      "price": 21.0,
+      "change": 0.0,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Techcombank duyệt hợp đồng dữ liệu và AI với One Nexus",
+      "summary": "Techcombank phê duyệt ký hợp đồng triển khai nền tảng dữ liệu và AI với CTCP AI Platform One Nexus, tổng chi phí dự kiến hơn 306 tỷ đồng trong 5 năm.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "VPB",
+      "exchange": "HOSE",
+      "price": 20.2,
+      "change": 1.25,
+      "tag": "KQKD",
+      "title": "VPBank: lợi nhuận trước thuế 9 tháng tăng 46.7%",
+      "summary": "Lợi nhuận trước thuế 9T2026 tăng 46.7%; riêng Q3/2026 tăng 20.3% nhờ thu nhập lãi thuần và dự phòng thấp hơn, chi phí vốn tăng làm NIM thu hẹp.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "PAN",
+      "exchange": "HOSE",
+      "price": 17.0,
+      "change": 6.92,
+      "tag": "KQKD",
+      "title": "PAN: lợi nhuận trước thuế 9 tháng tăng 74.9% nhờ thủy sản",
+      "summary": "Doanh thu Q3/2026 giảm 21.0% do hết hợp nhất Bibica; lợi nhuận trước thuế 9T2026 vẫn tăng 74.9% nhờ mảng thủy sản và chi phí bán hàng thấp hơn.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "CTG",
+      "exchange": "HOSE",
+      "price": 29.75,
+      "change": 1.02,
+      "tag": "Nhân sự",
+      "title": "VietinBank bổ nhiệm ông Lê Việt Đức làm Phó Tổng Giám đốc",
+      "summary": "HĐQT VietinBank ban hành quyết định bổ nhiệm ông Lê Việt Đức giữ chức Phó Tổng Giám đốc, trên cơ sở NHNN đã chấp thuận chủ trương.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "TLG",
+      "exchange": "HOSE",
+      "price": 55.0,
+      "change": 0.55,
+      "tag": "M&A",
+      "title": "Thiên Long đánh giá đề nghị chào mua công khai của Synergy",
+      "summary": "Synergy (Kokuyo, Nhật Bản) chào mua gần 17.56 triệu cp TLG, 18.19% quyền biểu quyết, giá 75,327 đồng/cp, tổng ước 1,323 tỷ đồng; dự kiến thực hiện quý 1/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "NTP",
+      "exchange": "HNX",
+      "price": 55.3,
+      "change": 0.91,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Vợ Chủ tịch Nhựa Tiền Phong đăng ký mua thêm 1.5 triệu cp NTP",
+      "summary": "Bà Lê Thị Thúy Hải, vợ Chủ tịch HĐQT Nhựa Tiền Phong, đăng ký mua thêm 1.5 triệu cổ phiếu NTP, dự kiến chi hơn 82 tỷ đồng nếu hoàn tất.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "MBB",
+      "exchange": "HOSE",
+      "price": 18.35,
+      "change": 0.27,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Viettel đầu tư bổ sung hơn 407 tỷ đồng vào MB",
+      "summary": "Viettel mua 27 triệu cổ phần MB giá 15,090 đồng/cp, tổng giá trị đầu tư 407.43 tỷ đồng, dùng nguồn vốn chủ sở hữu của tập đoàn.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "F88",
+      "exchange": "UPCOM",
+      "price": 49.9,
+      "change": 9.67,
+      "tag": "Khác",
+      "title": "F88 được HoSE tiếp nhận hồ sơ chuyển niêm yết",
+      "summary": "HoSE nhận hồ sơ niêm yết hơn 231 triệu cp F88, vốn điều lệ hơn 2,312 tỷ đồng. 9T2026 doanh thu 4,349 tỷ đồng (+54.2%), lợi nhuận trước thuế 1,087 tỷ đồng (+80.1%).",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "PNJ",
+      "exchange": "HOSE",
+      "price": 13.6,
+      "change": 6.67,
+      "tag": "M&A",
+      "title": "PNJ hoàn tất thoái toàn bộ 65% vốn tại công ty cầm đồ An Tín",
+      "summary": "PNJ công bố hoàn tất chuyển nhượng toàn bộ 3.25 triệu cổ phần, tương ứng 65% vốn điều lệ CTCP Giải pháp Tài sản An Tín, công ty thành lập từ 11/3.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VIC",
+      "exchange": "HOSE",
+      "price": 241.0,
+      "change": -1.63,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Vingroup: cầu Tứ Liên gần 20,000 tỷ cơ bản kịp tiến độ trước APEC",
+      "summary": "Dự án cầu Tứ Liên do liên danh Vingroup thực hiện cơ bản đáp ứng tiến độ trước APEC; Hà Nội yêu cầu khẩn trương tháo gỡ vướng mắc mặt bằng và hạ tầng kỹ thuật.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "SHB",
+      "exchange": "HOSE",
+      "price": 10.2,
+      "change": 0.0,
+      "tag": "Phát hành",
+      "title": "SHB hoàn trả gần 214 tỷ đồng tiền mua cổ phiếu ESOP",
+      "summary": "SHB hoàn trả gần 214 tỷ đồng cho 118 người lao động; sau điều chỉnh đã phân phối 69.2 triệu cổ phiếu ESOP, thu về 692.32 tỷ đồng.",
+      "source": "Người Quan Sát"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Xăng dầu",
+      "title": "Bộ Công Thương đề xuất chấm dứt quỹ bình ổn giá xăng dầu",
+      "summary": "Dự thảo Nghị định về kinh doanh xăng dầu của Bộ Công Thương có nội dung đề xuất chấm dứt quỹ bình ổn giá xăng dầu.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Nông sản",
+      "title": "Xuất khẩu quế 11 tháng đạt gần 304 triệu USD, vượt cả năm 2025",
+      "summary": "Sau 11 tháng 2026, xuất khẩu quế và hoa quế đạt 114,679 tấn, kim ngạch gần 304 triệu USD, vượt kỷ lục cả năm 2025 nhờ giá bán tăng 6.3%.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "sector": "Chăn nuôi",
+      "title": "TP.HCM ghi nhận hơn 13,400 con heo mắc dịch tả châu Phi",
+      "summary": "Đến giữa tháng 12/2026, TP.HCM có dịch tả heo châu Phi tại 63 cơ sở thuộc 17 xã, phường với 13,409 con heo mắc bệnh, gấp hơn 5.6 lần cùng kỳ 2025.",
+      "source": "Báo SGGP"
+    },
+    {
+      "sector": "Ngân hàng",
+      "title": "VPBank trình lập ngân hàng con tại VIFC, đã có 10 ngân hàng cùng chủ trương",
+      "summary": "VPBank trình cổ đông phương án lập ngân hàng thương mại tại VIFC với vốn điều lệ 3,000 tỷ đồng; tính chung đã có 10 ngân hàng chủ trương lập ngân hàng con tại VIFC.",
+      "source": "VietnamFinance"
+    },
+    {
+      "sector": "Kim loại quý",
+      "title": "Giá bạc trong nước giảm gần 4% so với phiên hôm qua",
+      "summary": "Giá bạc sáng 15/12 đồng loạt giảm mạnh tại Ancarat, Bảo Tín Mạnh Hải, DOJI, Sacombank; mức giảm trong nước gần 4% so với phiên hôm trước.",
+      "source": "CafeF"
+    }
+  ]
+}
