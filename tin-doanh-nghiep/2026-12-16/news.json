@@ -1,0 +1,151 @@
+{
+  "date": "16/12/2026",
+  "items": [
+    {
+      "ticker": "BID",
+      "exchange": "HOSE",
+      "price": 24.55,
+      "change": -1.01,
+      "tag": "Cổ tức",
+      "title": "BIDV hoàn tất phát hành cổ phiếu trả cổ tức, vốn điều lệ vượt 91,000 tỷ",
+      "summary": "Hoàn tất đợt phát hành cổ phiếu trả cổ tức tỷ lệ gần 18%, vốn điều lệ tăng lên hơn 91,754 tỷ đồng, dẫn đầu nhóm ngân hàng vốn nhà nước chi phối.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "NAB",
+      "exchange": "HOSE",
+      "price": 12.15,
+      "change": 0.0,
+      "tag": "Phát hành",
+      "title": "Nam A Bank hoàn tất chào bán 100 triệu cổ phiếu riêng lẻ",
+      "summary": "Đợt chào bán cho nhà đầu tư chứng khoán chuyên nghiệp hoàn tất ngày 15/12: 100 triệu cổ phiếu, giá 13,200 đồng/cp, thu về 1,320 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "NVB",
+      "exchange": "HNX",
+      "price": 17.0,
+      "change": 9.68,
+      "tag": "Phát hành",
+      "title": "NCB thông qua phát hành 3.3 tỷ cổ phiếu, tăng vốn điều lệ thêm 112.7%",
+      "summary": "Cổ phiếu NVB tăng trần 9.68% phiên sáng 16/12; danh sách 32 nhà đầu tư đăng ký mua cổ phiếu riêng lẻ có 3 thành viên HĐQT và 2 thành viên BKS.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "TCB",
+      "exchange": "HOSE",
+      "price": 20.75,
+      "change": -1.19,
+      "tag": "Phát hành",
+      "title": "Techcombank phân phối gần 99% cổ phiếu ESOP, thu gần 300 tỷ đồng",
+      "summary": "411 người mua cổ phiếu ESOP với gần 300 tỷ đồng; ngân hàng phân bổ lại hơn 331,000 cổ phiếu còn lại cho 11 nhân viên.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "KDC",
+      "exchange": "HOSE",
+      "price": 50.0,
+      "change": 0.0,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Người liên quan lãnh đạo KIDO đăng ký mua 1 triệu cổ phiếu KDC",
+      "summary": "Giá trị dự kiến khoảng 50 tỷ đồng; nếu hoàn tất, tỷ lệ sở hữu của người đăng ký tại KDC sẽ vượt 2%.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VHC",
+      "exchange": "HOSE",
+      "price": 46.6,
+      "change": -1.58,
+      "tag": "KQKD",
+      "title": "Vĩnh Hoàn: doanh thu tháng 11 tăng 46% so với cùng kỳ",
+      "summary": "Doanh thu tháng 11/2026 khoảng 1,400 tỷ đồng; tại Mỹ giá bán bình quân tăng 30%, sản lượng xuất khẩu tăng 19% so với cùng kỳ.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "NKG",
+      "exchange": "HOSE",
+      "price": 10.45,
+      "change": 0.0,
+      "tag": "Nhân sự",
+      "title": "Nam Kim miễn nhiệm Phó Chủ tịch thường trực, tăng vốn công ty con",
+      "summary": "Miễn nhiệm ông Võ Hoàng Vũ; góp thêm tối đa 1,500 tỷ đồng vào Tôn Nam Kim Phú Mỹ, khoản phải thu thương mại với công ty này hơn 3,655 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VIC",
+      "exchange": "HOSE",
+      "price": 243.5,
+      "change": 1.04,
+      "tag": "Khác",
+      "title": "Vingroup dùng tài sản bảo đảm nghĩa vụ vay vốn của Vinmec",
+      "summary": "Vinmec có kế hoạch huy động 150 triệu USD để mở rộng hệ thống bệnh viện; khoản vay tại ADB và các bên cho vay khác.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 31.85,
+      "change": 0.0,
+      "tag": "M&A",
+      "title": "Becamex Group góp gần 437 tỷ đồng vào doanh nghiệp VSIP",
+      "summary": "Góp gần 437 tỷ đồng, tương ứng 30% vốn điều lệ Công ty TNHH Phát triển Công nghiệp Đô thị Xanh VSIP.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HHV",
+      "exchange": "HOSE",
+      "price": 8.99,
+      "change": 1.01,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Liên danh Đèo Cả nhận gói EPC hơn 26,004 tỷ đồng cao tốc 82.5km",
+      "summary": "Liên danh 6 doanh nghiệp do Tập đoàn Đèo Cả đứng đầu thực hiện gói thầu EPC; dự án cao tốc tổng mức khoảng 29,300 tỷ đồng sắp khởi công.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "VPB",
+      "exchange": "HOSE",
+      "price": 19.95,
+      "change": -1.24,
+      "tag": "Khác",
+      "title": "VPBank xin ý kiến cổ đông thành lập ngân hàng con tại VIFC",
+      "summary": "HĐQT có tờ trình xin ý kiến cổ đông bằng văn bản về việc thành lập ngân hàng con tại Trung tâm Tài chính Quốc tế Việt Nam tại TP.HCM.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "DIG",
+      "exchange": "HOSE",
+      "price": 8.92,
+      "change": 1.02,
+      "tag": "Phát hành",
+      "title": "DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán 2025",
+      "summary": "Thu ròng gần 1,800 tỷ đồng từ đợt chào bán 150 triệu cổ phiếu; đã giải ngân gần 860.8 tỷ đồng, còn hơn 938.8 tỷ đồng.",
+      "source": "FireAnt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Dầu khí",
+      "title": "Giá dầu Brent lên 83.76 USD/thùng, xăng dầu trong nước giữ nguyên",
+      "summary": "Lúc 12h ngày 16/12 Brent đạt 83.76 USD/thùng, WTI 76.44 USD/thùng; giá xăng dầu trong nước giữ nguyên từ 15h ngày 10/12.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Nông sản",
+      "title": "Xuất khẩu nông, lâm, thủy sản lập kỷ lục 75 tỷ USD năm 2026",
+      "summary": "GDP nông, lâm nghiệp và thủy sản năm 2026 ước tăng vượt 4%; kim ngạch xuất khẩu toàn ngành đạt kỷ lục 75 tỷ USD.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Cà phê",
+      "title": "Xuất khẩu cà phê niên vụ 2025-2026: lượng tăng, giá bình quân giảm 16.5%",
+      "summary": "Xuất khẩu cà phê niên vụ 2025 - 2026 tăng về lượng nhưng giá bình quân giảm 16.5%.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Cảng biển",
+      "title": "Thanh Hóa cần gần 14,000 tỷ đồng mở rộng hệ thống cảng biển",
+      "summary": "Theo quy hoạch đến năm 2030, số cầu cảng chính tại Thanh Hóa tăng gần gấp đôi so với hiện nay, tập trung tại hai khu bến Nam và Bắc Nghi Sơn.",
+      "source": "FireAnt"
+    }
+  ]
+}
