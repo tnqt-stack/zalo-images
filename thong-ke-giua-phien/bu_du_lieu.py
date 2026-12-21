@@ -234,7 +234,8 @@ def main():
         fail("thiếu kéo/đè chỉ số (cần ít nhất 4 mã mỗi bên)")
     if not isinstance((d.get("foreign") or {}).get("net"), (int, float)):
         fail("thiếu khối ngoại")
-    if len(d.get("industries") or []) < 2:
+    # build.py chỉ cần 2 ngành dẫn dắt khi chỉ số tăng; ngày giảm dùng ngành kéo lùi hoặc mã đè/nâng
+    if d["index"]["value"] >= d["index"]["ref"] and len(d.get("industries") or []) < 2:
         fail("thiếu ngành (cần 2 ngành)")
     if not d["deriv"].get("ref") or not d["deriv"].get("price"):
         try:
