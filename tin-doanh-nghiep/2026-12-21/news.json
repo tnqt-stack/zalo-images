@@ -1,0 +1,151 @@
+{
+  "date": "21/12/2026",
+  "items": [
+    {
+      "ticker": "PVT",
+      "exchange": "HOSE",
+      "price": 19.3,
+      "change": -1.03,
+      "tag": "KQKD",
+      "title": "PVTrans ước lãi trước thuế 2026 kỷ lục 3,000 tỷ đồng",
+      "summary": "Doanh thu hợp nhất ước 21,000 tỷ đồng, tăng 28% và vượt 27% kế hoạch; lợi nhuận trước thuế tăng 81%, vượt 80% kế hoạch, cao nhất 25 năm hoạt động.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "OIL",
+      "exchange": "UPCOM",
+      "price": 10.9,
+      "change": -1.8,
+      "tag": "KQKD",
+      "title": "PVOIL ước doanh thu 2026 đạt 300,000 tỷ đồng, gần gấp đôi",
+      "summary": "Sản lượng xăng dầu đạt 7 triệu m³, tăng 16%; thêm 161 cửa hàng, nâng hệ thống lên 1,124 cửa hàng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 45.3,
+      "change": -3.0,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Vietcombank: Tổng Giám đốc đăng ký mua 19,000 cổ phiếu VCB",
+      "summary": "Ông Lê Quang Vinh đăng ký mua 19,000 cổ phiếu khớp lệnh từ 24/12 đến 25/12/2026, trị giá khoảng 880 triệu đồng theo thị giá 46,400 đồng/cổ phiếu.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "CTG",
+      "exchange": "HOSE",
+      "price": 28.8,
+      "change": -2.37,
+      "tag": "Cổ tức",
+      "title": "VietinBank thông qua phương án chia cổ tức năm 2024 và 2025",
+      "summary": "Tổng nguồn hơn 20,031 tỷ đồng: gần 5,912 tỷ đồng cổ tức tiền mặt đã chi trả, hơn 14,119 tỷ đồng dự kiến trả bằng cổ phiếu.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "SHB",
+      "exchange": "HOSE",
+      "price": 10.3,
+      "change": 0.98,
+      "tag": "Cổ tức",
+      "title": "SHB chốt danh sách cổ đông nhận cổ tức tiền mặt 6%",
+      "summary": "Ngày đăng ký cuối cùng 30/12/2026, giao dịch không hưởng quyền 29/12; cổ tức năm 2025 bằng tiền, tổng chi gần 2,900 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "IDC",
+      "exchange": "HNX",
+      "price": 33.9,
+      "change": -4.51,
+      "tag": "Cổ tức",
+      "title": "IDICO tạm ứng cổ tức tiền mặt đợt 1/2026 tỷ lệ 20%",
+      "summary": "Tổng chi trả gần 835 tỷ đồng cho hơn 417 triệu cổ phiếu đang lưu hành.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HAG",
+      "exchange": "HOSE",
+      "price": 13.75,
+      "change": 0.73,
+      "tag": "M&A",
+      "title": "HAGL nhận chuyển nhượng 16.5 triệu cổ phần Cà phê Hoàng Anh Gia Lai",
+      "summary": "Tương ứng 13.04% vốn điều lệ, mua từ người liên quan; sau giao dịch HAGL sở hữu 121.5 triệu cổ phần, tỷ lệ 96.05%.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "VSC",
+      "exchange": "HOSE",
+      "price": 11.4,
+      "change": -6.56,
+      "tag": "Phát hành",
+      "title": "Viconship chốt quyền phát hành gần 206 triệu cổ phiếu",
+      "summary": "Chốt ngày 6/1/2027: 18.7 triệu cổ phiếu trả cổ tức (20:1) và gần 187.2 triệu cổ phiếu chào bán giá 10,000 đồng, thu về gần 1,872 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 29.8,
+      "change": -5.4,
+      "tag": "Phát hành",
+      "title": "Becamex Group chốt quyền phát hành 144.9 triệu cổ phiếu trả cổ tức",
+      "summary": "Tỷ lệ 100:14, ngày cuối cùng 31/12/2026; đồng thời dự kiến góp gần 436.6 tỷ đồng, tương ứng 30% vốn, vào công ty VSIP đô thị xanh.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "ACV",
+      "exchange": "UPCOM",
+      "price": 34.1,
+      "change": -2.85,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Bộ Xây dựng đề xuất lùi khai thác sân bay Long Thành sang tháng 10/2027",
+      "summary": "Giai đoạn 1 ban đầu dự kiến mở từ 24/12/2026; ACV đề xuất khai thác công suất thiết kế 25 triệu hành khách/năm.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "ACB",
+      "exchange": "HOSE",
+      "price": 19.25,
+      "change": -2.78,
+      "tag": "Nhân sự",
+      "title": "ACB bổ nhiệm lại ba Phó Tổng giám đốc",
+      "summary": "Gồm ông Ngô Tấn Long, Bùi Tấn Tài và Nguyễn Đức Thái Hân; nhiệm kỳ 3 năm, hiệu lực từ tháng 1/2027.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "ABB",
+      "exchange": "UPCOM",
+      "price": 14.9,
+      "change": -0.67,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "ABBank dự kiến đặt cọc gần 1,267 tỷ đồng thuê văn phòng của Geleximco",
+      "summary": "HĐQT thông qua chủ trương thuê dài hạn trụ sở tại Hà Nội; Geleximco là cổ đông lớn, nắm khoảng 9.47% vốn của ABBank.",
+      "source": "Markettimes"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Dầu khí",
+      "title": "Giá dầu Brent vượt 90 USD/thùng, tăng 6% trong tuần trước",
+      "summary": "Brent đạt 90.53 USD/thùng, WTI 81.74 USD/thùng sáng 21/12; đây là tuần tăng đầu tiên sau 3 tuần giảm liên tiếp do lo ngại gián đoạn vận tải biển Trung Đông.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Thủy sản",
+      "title": "Xuất khẩu thủy sản 2026 dự kiến đạt kỷ lục 12.5 tỷ USD",
+      "summary": "Tăng gần 11% so với 2025; 11 tháng đạt gần 11.5 tỷ USD, xuất khẩu sang Trung Quốc tăng gần 29%, ASEAN tăng hơn 21%.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Gỗ và lâm sản",
+      "title": "Xuất khẩu gỗ 11 tháng đạt 16.6 tỷ USD, tăng 6.8%",
+      "summary": "Cả năm 2026 ước 18.5 tỷ USD; xuất khẩu sang Mỹ giảm 1.9% còn 8.46 tỷ USD, sang Trung Quốc tăng 32% lên 2.39 tỷ USD.",
+      "source": "Công Thương"
+    },
+    {
+      "sector": "Nông sản",
+      "title": "Trung Quốc sẵn sàng mở rộng nhập khẩu nông sản Việt Nam",
+      "summary": "Chủ tịch Chính hiệp Trung Quốc Vương Hộ Ninh khẳng định điều này khi gặp Thủ tướng sáng 21/12; Bộ NN&MT ước xuất khẩu nông lâm thủy sản 2026 đạt 75 tỷ USD.",
+      "source": "FireAnt"
+    }
+  ]
+}
