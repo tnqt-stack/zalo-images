@@ -358,7 +358,9 @@ def render(day):
         liq_read = "Dòng tiền thấp hơn cả hôm qua lẫn mức thường thấy, thị trường thiếu lực giao dịch."
     liq_read += f" Riêng đợt ATC khớp {vn(atc)} tỷ đồng."
     br = data.get("breadth")
-    br_line = (f'<p class="ln"><b>Toàn sàn HOSE:</b> {br["up"]} tăng · {br["flat"]} đứng · {br["down"]} giảm</p>' if br else "")
+    # VCBS (market_width) đếm cả ETF và chứng quyền; đường Vietcap chỉ đếm cổ phiếu
+    pham_vi = "Toàn sàn HOSE" + (" (gồm cả ETF, chứng quyền)" if data.get("source", "VCBS") == "VCBS" else "")
+    br_line = (f'<p class="ln"><b>{pham_vi}:</b> {br["up"]} tăng · {br["flat"]} đứng · {br["down"]} giảm</p>' if br else "")
     names = sorted(((s, pct(q, s)) for g in uni.values() for s in g), key=lambda a: -a[1])
     best = " · ".join(f"{s} {vn(p,1,True)}%" for s, p in names[:5] if p > 0)
     worst = " · ".join(f"{s} {vn(p,1,True)}%" for s, p in names[::-1][:5] if p < 0)
