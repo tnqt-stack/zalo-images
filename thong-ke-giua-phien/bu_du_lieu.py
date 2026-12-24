@@ -22,6 +22,8 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TZ = dt.timezone(dt.timedelta(hours=7))
 UA = {"User-Agent": "Mozilla/5.0"}
+CHUYEN_SAN = "2026-12-28"  # 299 mã HNX giao dịch trên HOSE từ ngày này: HOSE từ khoảng 404 lên khoảng 703 mã
+THIEU_TOI_DA = 30  # quá số mã thiếu giá tham chiếu hoặc số CP niêm yết này thì kéo/đè không còn đáng tin
 
 
 def fail(msg):
@@ -108,27 +110,33 @@ def ten_nganh(x):
     return "chứng khoán" if x == "dịch vụ tài chính" else x
 
 
-def vci_market(ref, value, n=5):
+def vci_market(ref, value, day, n=5):
     """Từ bảng giá Vietcap toàn bộ mã HOSE: kéo/đè, % giá, khối ngoại, độ rộng, ngành (điểm đóng góp
     gộp theo ICB cấp 2, cùng cách VCBS). Trả dict, thiếu phần nào thì bỏ phần đó."""
     hdr = {"Referer": "https://trading.vietcap.com.vn/", "Accept-Encoding": "gzip"}
     syms = [x["symbol"] for x in http_json(
         "https://trading.vietcap.com.vn/api/price/symbols/getByGroup?group=HOSE", headers=hdr)]
-    rows, fx, br = [], [], {"up": 0, "down": 0, "flat": 0}
+    rows, fx, br, thieu = [], [], {"up": 0, "down": 0, "flat": 0}, 0
     for i in range(0, len(syms), 100):
         body = json.dumps({"symbols": syms[i:i + 100]}).encode()
         for o in http_json("https://trading.vietcap.com.vn/api/price/symbols/getList", body,
                            dict(hdr, **{"Content-Type": "application/json"})):
             L, m = o.get("listingInfo") or {}, o.get("matchPrice") or {}
+            if (L.get("tradingDate") or day)[:10] != day:  # còn mang số phiên cũ, vd mã HNX nghỉ 24, 25/12/2026
+                continue
             fx.append((L.get("symbol"), L.get("stockType"),
                        (m.get("foreignBuyValue") or 0) - (m.get("foreignSellValue") or 0)))
-            if L.get("stockType") != "STOCK" or not L.get("refPrice") or not L.get("listedShare"):
+            if L.get("stockType") != "STOCK":
                 continue
-            p = m.get("matchPrice")
-            if p and m.get("accumulatedVolume"):
-                br["up" if p > L["refPrice"] else "down" if p < L["refPrice"] else "flat"] += 1
-            rows.append((L["symbol"], L["refPrice"], p or L["refPrice"], L["listedShare"]))
-    if len(rows) < 300:
+            p, r = m.get("matchPrice"), L.get("refPrice")
+            if r and p and m.get("accumulatedVolume"):  # không đòi số CP để độ rộng cùng tập mã với khối ngoại
+                br["up" if p > r else "down" if p < r else "flat"] += 1
+            if not r or not L.get("listedShare"):
+                thieu += 1
+                continue
+            rows.append((L["symbol"], r, p or r, L["listedShare"]))
+    if len(rows) < (600 if day >= CHUYEN_SAN else 300):  # nguồn chưa nhận đủ mã chuyển sàn hoặc trả thiếu
+        print(f"Vietcap: chỉ có {len(rows)} cổ phiếu HOSE đủ số phiên {day}, không dùng bảng giá")
         return {}
     out = {"pct": {s: round((p - r) / r * 100, 2) for s, r, p, _ in rows}, "breadth": br}
     cap = sum(r * sh for _, r, _, sh in rows)
@@ -142,6 +150,10 @@ def vci_market(ref, value, n=5):
     out["foreign"] = {"net": round(sum(x[2] for x in fx)),
                       "buy": [[s, round(v / 1e9, 1)] for s, _, v in st[::-1][:4] if v > 0],
                       "sell": [[s, round(v / 1e9, 1)] for s, _, v in st[:5] if v < 0]}
+    if thieu > THIEU_TOI_DA:
+        print(f"Vietcap: {thieu} mã thiếu giá tham chiếu hoặc số CP niêm yết, bỏ kéo/đè và ngành")
+        del out["contrib"]
+        return out
     try:
         icb = {c["code"]: (c.get("icbLv2") or {}).get("name") for c in http_json(
             "https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/search-bar?language=1",
@@ -204,7 +216,7 @@ def main():
     d["liq"] = liq
     v = {}
     try:
-        v = vci_market(d["index"]["ref"], d["index"]["value"])
+        v = vci_market(d["index"]["ref"], d["index"]["value"], day)
     except Exception as e:
         print("Vietcap bảng giá lỗi:", e)
     for k in ("contrib", "foreign", "industries", "lagging", "breadth"):
