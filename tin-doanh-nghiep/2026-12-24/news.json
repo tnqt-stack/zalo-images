@@ -1,0 +1,155 @@
+{
+  "date": "24/12/2026",
+  "items": [
+    {
+      "ticker": "DPM",
+      "exchange": "HOSE",
+      "price": 15.8,
+      "change": -4.53,
+      "tag": "KQKD",
+      "title": "Đạm Phú Mỹ ước doanh thu kỷ lục 2026",
+      "summary": "Ước doanh thu năm 2026 đạt 20,500 tỷ đồng, cao nhất từ trước đến nay; sản lượng kinh doanh ước 1,442,777 tấn, vượt 9% kế hoạch.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "PVI",
+      "exchange": "HOSE",
+      "price": null,
+      "change": null,
+      "tag": "KQKD",
+      "title": "PVI ước lãi trước thuế kỷ lục năm 2026",
+      "summary": "Lợi nhuận trước thuế hợp nhất ước hơn 1,910 tỷ đồng, tăng 31%; doanh thu hợp nhất ước gần 32,800 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VGT",
+      "exchange": "UPCOM",
+      "price": 10.4,
+      "change": -0.95,
+      "tag": "KQKD",
+      "title": "Vinatex lập kỷ lục lợi nhuận năm 2026",
+      "summary": "Lợi nhuận trước thuế hợp nhất ước 1,918 tỷ đồng, tăng 30% so với 2025 và vượt 39% kế hoạch; doanh thu ước 20,850 tỷ đồng.",
+      "source": "Fireant"
+    },
+    {
+      "ticker": "VHM",
+      "exchange": "HOSE",
+      "price": 50.0,
+      "change": -3.29,
+      "tag": "Phát hành",
+      "title": "Vinhomes thông qua phát hành 3,000 tỷ trái phiếu",
+      "summary": "Chào bán trái phiếu riêng lẻ trong năm 2026, mệnh giá 100 triệu đồng, kỳ hạn 36 tháng, có tài sản bảo đảm.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "SHB",
+      "exchange": "HOSE",
+      "price": 10.3,
+      "change": -0.96,
+      "tag": "Phát hành",
+      "title": "SHB niêm yết bổ sung hơn 528.6 triệu cổ phiếu",
+      "summary": "Tổng số cổ phiếu niêm yết lên hơn 5.32 tỷ; hơn 434.3 triệu cổ phiếu quyền mua giao dịch từ 30/12/2026.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "VPL",
+      "exchange": "HOSE",
+      "price": 94.7,
+      "change": 0.74,
+      "tag": "Phát hành",
+      "title": "Vinpearl giải ngân 6,732 tỷ đồng vốn chào bán",
+      "summary": "Gần 5,000 tỷ đồng dùng cho VinWonders Vũ Yên và Mỹ Lâm; lãi sau thuế 9 tháng đạt 2,829 tỷ đồng, tăng 560.7%.",
+      "source": "Fireant"
+    },
+    {
+      "ticker": "CII",
+      "exchange": "HOSE",
+      "price": 10.05,
+      "change": -5.19,
+      "tag": "Phát hành",
+      "title": "CII phát hành thành công 500 tỷ đồng trái phiếu",
+      "summary": "Lô CIIL12602 kỳ hạn 3 năm, lãi suất 12%/năm cho 3 kỳ đầu; vốn dùng cho dự án mở rộng cao tốc TP.HCM - Trung Lương - Mỹ Thuận.",
+      "source": "Fireant"
+    },
+    {
+      "ticker": "LPB",
+      "exchange": "HOSE",
+      "price": 31.6,
+      "change": -1.86,
+      "tag": "Nhân sự",
+      "title": "LPBank có tân Chủ tịch HĐQT",
+      "summary": "HĐQT phân công bà Dương Hoài Liên làm Chủ tịch; ông Hồ Nam Tiến làm Phó Chủ tịch Thường trực.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "NLG",
+      "exchange": "HOSE",
+      "price": 17.45,
+      "change": -4.38,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Lãnh đạo Nam Long đăng ký mua 1.35 triệu cổ phiếu",
+      "summary": "Chủ tịch Nguyễn Xuân Quang đăng ký mua 1 triệu cổ phiếu, tỷ lệ sở hữu dự kiến từ 7.86% lên 8.07%; giao dịch 29/12/2026 - 27/1/2027.",
+      "source": "Fireant"
+    },
+    {
+      "ticker": "DXS",
+      "exchange": "HOSE",
+      "price": 3.82,
+      "change": -3.54,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "New Co Investment thành cổ đông lớn của Đất Xanh Services",
+      "summary": "Mua thêm 4.05 triệu cổ phiếu DXS, nâng sở hữu từ 4.56% lên 5.26% vốn.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "HHV",
+      "exchange": "HOSE",
+      "price": 8.06,
+      "change": -4.5,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Đèo Cả đẩy nhanh hầm đèo Hoàng Liên 3,300 tỷ đồng",
+      "summary": "Giải phóng mặt bằng đạt 100%; tuyến dài 8.8km, giá trị xây lắp khoảng 2,628 tỷ đồng; hành trình giảm từ 52 phút xuống 11 phút.",
+      "source": "Market Times"
+    },
+    {
+      "ticker": "TPB",
+      "exchange": "HOSE",
+      "price": 11.75,
+      "change": -2.08,
+      "tag": "Khác",
+      "title": "TPBank mua lại trước hạn 300 tỷ đồng trái phiếu",
+      "summary": "Ngày 21/12 chi 300 tỷ đồng mua lại lô TPB12548 kỳ hạn 10 năm, trả thêm gần 23.2 tỷ đồng tiền lãi.",
+      "source": "Fireant"
+    },
+    {
+      "ticker": "TVN",
+      "exchange": "UPCOM",
+      "price": 8.3,
+      "change": -3.49,
+      "tag": "Cổ tức",
+      "title": "VNSteel tạm ứng cổ tức năm 2026 tỷ lệ 5%",
+      "summary": "Chi 339 tỷ đồng, 500 đồng/cổ phiếu; ngày giao dịch không hưởng quyền 30/12; SCIC nhận hơn 318 tỷ đồng.",
+      "source": "Vietstock"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Xăng dầu",
+      "title": "Giá xăng dầu trong nước tăng từ 15h ngày 24/12",
+      "summary": "Xăng E5 RON92 không quá 17,903 đồng/lít (tăng 560 đồng), E10 RON95-III 18,631 đồng/lít (tăng 590 đồng); dầu diesel tăng sau 8 kỳ giảm.",
+      "source": "Bộ Công Thương"
+    },
+    {
+      "sector": "Phân bón",
+      "title": "Thuế xuất khẩu phân ure, supe lân, SOP về 0%",
+      "summary": "Nghị định 448/2026/NĐ-CP hạ thuế từ 5% xuống 0%; 11 tháng xuất khẩu gần 2.492 triệu tấn, 1.35 tỷ USD, tăng 34.2% về lượng.",
+      "source": "TTXVN"
+    },
+    {
+      "sector": "Dầu thô",
+      "title": "Giá dầu Brent giảm xuống dưới 90 USD/thùng",
+      "summary": "Phiên chiều 24/12 tại châu Á, Brent giảm 1.3% xuống 89.51 USD/thùng; WTI giảm 0.9% xuống 80.6 USD/thùng.",
+      "source": "Fireant"
+    }
+  ]
+}
