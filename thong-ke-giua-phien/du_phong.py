@@ -167,7 +167,9 @@ def pct_values(symbols, day, closing, warnings):
     stocks = rows("stock_prices", f"code:{','.join(symbols)}~date:{day}", len(symbols))
     for r in stocks:
         s = r.get("code")
-        if s not in pct or r.get("date") != day or r.get("floor") != "HOSE" or not positive(r.get("basicPrice")):
+        # Nhận cả HNX: mã chuyển sang HOSE 28/12/2026 có thể còn ghi sàn cũ, còn danh sách mã đã chọn sẵn
+        if (s not in pct or r.get("date") != day or r.get("floor") not in ("HOSE", "HNX")
+                or not positive(r.get("basicPrice"))):
             continue
         if session_row(r, closing):
             price = r.get("close") if positive(r.get("nmVolume")) else None

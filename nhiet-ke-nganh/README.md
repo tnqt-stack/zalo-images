@@ -34,7 +34,7 @@ Từ 25/11/2026 số đã khóa nên GitHub Actions chép vào `nguon-nhiet-ke/`
 
 ## Luật top 100
 
-Mọi mã cổ phiếu nêu tên trên ảnh phải thuộc top 100 mã có giá trị giao dịch bình quân 20 phiên lớn nhất (`gtgd_tb20.json`, chỉ xét mã có trong `ndd_vu_tru.json`; hằng `TOP_N` trong `build.py`). Ô "Mã có tín hiệu Mạnh" đếm trên toàn bộ mã theo dõi; danh sách tên mã chỉ lấy trong top 100. Có mã ngoài top 100 lọt vào HTML thì dừng mã 5.
+Mọi mã cổ phiếu nêu tên trên ảnh phải thuộc top 100 mã có giá trị giao dịch bình quân 20 phiên lớn nhất (`gtgd_tb20.json`, chỉ xét mã có trong `ndd_vu_tru.json`; hằng `TOP_N` trong `build.py`). Ô "Mã có tín hiệu Mạnh" đếm trên mọi mã theo dõi có nhãn trong phiên, số phiên trước lấy nhãn gần nhất trước đó của chính các mã này (ô trống là mã nghỉ giao dịch, không phải hết Mạnh); danh sách tên mã chỉ lấy trong top 100. Có mã ngoài top 100 lọt vào HTML thì dừng mã 5.
 
 ## Cập nhật `gtgd_tb20.json` (tay, mỗi tháng)
 

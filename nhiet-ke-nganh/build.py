@@ -237,17 +237,23 @@ def dung(m, nganh, vutru, ls, th, GT):
         if not s_ or len(s_) < -k or not s_[k] or len(s_[k]) < 3 or s_[k][2] is None:
             return None
         return THM[s_[k][2]]
+
+    def sig_truoc(ma):
+        """Nhãn gần nhất trước phiên này của chính mã đó: ô trống khi mã nghỉ giao dịch
+        (299 mã HNX nghỉ 24 và 25/12/2026 để chuyển sang HOSE) không có nghĩa là mã hết Mạnh."""
+        return next((t for k in range(2, len(LSMA.get(ma) or []) + 1) if (t := sig_at(ma, -k))), None)
     nay = {k: sig_at(k, -1) for k in VT}
-    truoc = {k: sig_at(k, -2) for k in VT}
-    # ô số đếm trên toàn bộ mã theo dõi (không giới hạn top 100)
-    tong = len(vutru)
-    so_manh = sum(sig_at(x["ma"], -1) == "Mạnh" for x in vutru)
-    so_manh_truoc = sum(sig_at(x["ma"], -2) == "Mạnh" for x in vutru)
+    truoc = {k: sig_truoc(k) for k in VT}
+    # ô số đếm trên mọi mã theo dõi có nhãn phiên này (không giới hạn top 100); phiên trước đếm trên đúng tập mã đó
+    co_nhan = [x["ma"] for x in vutru if sig_at(x["ma"], -1)]
+    tong = len(co_nhan)
+    so_manh = sum(sig_at(k, -1) == "Mạnh" for k in co_nhan)
+    so_manh_truoc = sum(sig_truoc(k) == "Mạnh" for k in co_nhan)
 
     def xep(ms):
         return sorted((VT[k] for k in ms), key=lambda x: (-(GT.get(x["ma"]) or 0), -x["diem"]))
     len_manh = xep(k for k in VT if nay[k] == "Mạnh" and truoc[k] != "Mạnh")
-    mat_manh = xep(k for k in VT if truoc[k] == "Mạnh" and nay[k] != "Mạnh")
+    mat_manh = xep(k for k in VT if truoc[k] == "Mạnh" and nay[k] not in ("Mạnh", None))
 
     def ds(label, cls, its):
         if not its:
