@@ -179,7 +179,7 @@ body{font-size:28px}
 /* tag tím (không nền) + h1 */
 .tag{font-size:25px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);line-height:1.2;white-space:nowrap}
 .tag-top{margin-top:24px}
-.h1{font-size:56px;line-height:1.15;margin:8px 0 0;word-spacing:-.02em;white-space:nowrap}
+.h1{font-size:56px;line-height:1.15;margin:8px 0 0;word-spacing:-.02em}  /* câu quá dài thì xuống dòng, không để tràn làm hỏng lượt gửi */
 .band+.h1{margin-top:8px}
 .h1 mark{white-space:nowrap}
 
@@ -210,18 +210,19 @@ body{font-size:28px}
 .stat-tile.warn .stat-sub{color:var(--text);margin-top:4px}
 .stat-tile.warn .stat-sub b{color:var(--text);font-weight:700}
 
-/* Thang 5 vùng: 5 đoạn rộng bằng nhau */
+/* Thang ba giai đoạn: 3 đoạn rộng bằng nhau */
 .zs{position:relative;margin-top:12px}
 .zs-bar{display:flex;gap:6px;height:16px}
-.zs-bar i{display:block;flex:1;border-radius:4px;opacity:.38;position:relative}
-.zs-bar i.on{opacity:1}
-.z-down{background:var(--down-bar)}.z-mid{background:var(--gold)}.z-up{background:var(--up-bar)}
+.z-down{--z:var(--down-bar)}.z-mid{--z:var(--gold)}.z-up{--z:var(--up-bar)}
+.zs-bar i{display:block;flex:1;border-radius:4px;background:color-mix(in srgb,var(--z) 38%,transparent);position:relative}  /* không dùng opacity: vạch điểm có thể nằm ở đoạn không sáng */
+.zs-bar i.on{background:var(--z)}
 .zs-mk{position:absolute;top:-9px;width:6px;height:34px;margin-left:-3px;border-radius:3px;background:var(--on-dark);box-shadow:0 0 0 3px var(--navy)}
 .zs-lab{display:flex;gap:6px;margin-top:8px}
 .zs-lab div{flex:1;min-width:0;font-size:24px;line-height:1.2;color:var(--on-dark-2);white-space:nowrap;font-variant-numeric:normal}
 .zs-lab div span{display:block;font-size:24px;color:var(--on-dark-2);opacity:.75}
 .zs-lab div.on{color:var(--on-dark);font-weight:600}
 .zs-lab div.on span{opacity:1;font-weight:500}
+.zs-note{margin-top:6px;font-size:25px;line-height:1.25;color:var(--on-dark)}
 
 /* ===== Tiêu đề mục: một kiểu cho 01/02/03, 24px trên, 12px dưới ===== */
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin:24px 0 12px}

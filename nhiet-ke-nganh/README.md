@@ -28,9 +28,21 @@ Cần Python 3.12+ và playwright (Chromium). Trên Linux tự dùng `/opt/pw-br
 
 Từ 25/11/2026 số đã khóa nên GitHub Actions chép vào `nguon-nhiet-ke/` của kho riêng tư zalo-room-assistant; chạy `build.py --nguon <đường dẫn tới thư mục đó>`. Không commit số nguồn vào kho công khai này.
 
-- `nhiet-ke.json`: điểm, vùng, ngưỡng, so sánh tuần/tháng/quý, tỷ trọng, thống kê vùng.
+- `nhiet-ke.json`: điểm, vùng, ngưỡng, so sánh tuần/tháng/quý, tỷ trọng, thống kê vùng. Cách đọc ở mục "Giai đoạn và tỷ trọng".
 - `ndd_nganh.json`, `ndd_vu_tru.json`, `ndd_lich_su_ma.json`: ngành, mã, lịch sử tín hiệu.
-- `tin-hieu-weha.json` (không bắt buộc): giai đoạn cho chiến lược. Thiếu file, hoặc `ngay_so_lieu` cũ hơn phiên Nhiệt kế quá 7 ngày thì ảnh bỏ ô giai đoạn (hàng trên còn hero + 2 ô).
+- `tin-hieu-weha.json` (không bắt buộc): giai đoạn cho chiến lược. Thiếu file, hoặc `ngay_so_lieu` cũ hơn phiên Nhiệt kế quá 7 ngày, hoặc file ghi giai đoạn khác Nhiệt kế thì ảnh bỏ ô giai đoạn (hàng trên còn hero + 2 ô).
+
+## Giai đoạn và tỷ trọng
+
+Ảnh chỉ dùng ba tên Bất lợi (vùng 1, 2 của file), Trung tính (3), Thuận lợi (4, 5), và chỉ ghi tỷ trọng cổ phiếu: số theo WeHa và số tham khảo, bằng nhau thì ghi một lần. `doc_nhiet_ke` đọc được cả hai dạng file, đổi dạng file không cần sửa mã:
+
+| | Dạng có sổ chốt tuần (`alloc.chot`, `alloc.zone_chot`) | Dạng cũ |
+|---|---|---|
+| Giai đoạn | theo `alloc.zone_chot`, giữa tuần không đổi | theo vùng của phiên |
+| So với tuần trước | dòng của phiên chốt so với dòng liền trước trong `backtest.series` | dòng cuối so với dòng kề cuối |
+| Theo WeHa | `equity_weha` | 0% khi Bất lợi, còn lại bằng số tham khảo |
+
+Giữa tuần điểm tới mốc đổi giai đoạn (`MOC`) thì ảnh ghi "vẫn" giai đoạn cũ và tỷ trọng theo lần chốt phiên nào.
 
 ## Luật top 100
 

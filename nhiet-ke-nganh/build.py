@@ -14,6 +14,7 @@ import argparse
 import asyncio
 import datetime as dt
 import json
+import math
 import os
 import pathlib
 import re
@@ -30,6 +31,11 @@ MAX_CU_NGAY = 4        # phiên Nhiệt kế cũ hơn hôm nay quá số ngày n
 MAX_LECH_TIN_HIEU = 7  # tin-hieu-weha cũ hơn phiên Nhiệt kế quá số ngày này thì bỏ ô giai đoạn
 THU = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
 GD_TEN = {"thuan_loi": "Thuận lợi", "trung_tinh": "Trung tính", "bat_loi": "Bất lợi"}
+# Chỉ ba giai đoạn (anh Trung chốt), từ năm vùng của nhiet-ke.json: vùng 1, 2 / 3 / 4, 5
+GD_VUNG = {"bat_loi": (1, 2), "trung_tinh": (3,), "thuan_loi": (4, 5)}
+GD_Z = {"bat_loi": "down", "trung_tinh": "mid", "thuan_loi": "up"}
+# Điểm đổi giai đoạn: ranh giới 44, 60 cộng trừ 2 điểm, như MOC ở functions/_lib/quy-tac.js của website. (lên: từ, xuống: dưới)
+MOC = {"bat_loi": ((46, "trung_tinh"), None), "trung_tinh": ((62, "thuan_loi"), (42, "bat_loi")), "thuan_loi": (None, (58, "trung_tinh"))}
 GD_CLS = {"thuan_loi": "gd-up", "trung_tinh": "gd-mid", "bat_loi": "warn"}
 GD_VCLS = {"thuan_loi": "up", "trung_tinh": "mid", "bat_loi": "down"}
 
@@ -70,26 +76,26 @@ def ud(x):
     return "up" if x > 0 else "down" if x < 0 else "flat"
 
 
-def zcls(zone):
-    return "down" if zone <= 2 else "mid" if zone == 3 else "up"
-
-
 def join_vi(items):
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " và " + items[-1]
 
 
-def scale(nguong, diem, zone):
-    """Thang 5 vùng rộng bằng nhau; mốc đặt theo tỷ lệ bên trong đoạn đang ở."""
-    bounds = [g["tu"] for g in nguong] + [100]
+def tron(x, le=0):
+    """Làm tròn nửa lên như website, để hai nơi không lệch nhau một đơn vị"""
+    return math.floor(x * 10 ** le + 0.5) / 10 ** le
+
+
+def scale(nguong, diem, gd):
+    """Thang ba giai đoạn rộng bằng nhau. Đoạn sáng là giai đoạn đang áp dụng, mốc đặt theo điểm: hai chỗ khác nhau
+    khi điểm mới qua ranh giới chưa tới 2 điểm, hoặc giữa tuần còn chờ chốt."""
+    bounds = [lo for _, lo in nguong] + [100]
+    k = max(i for i, (_, lo) in enumerate(nguong) if diem >= lo)
+    f = min((diem - bounds[k]) / (bounds[k + 1] - bounds[k]), .985)  # ở đúng 100 điểm vạch vẫn nằm gọn trong thang
     segs, labs = [], []
-    for i, g in enumerate(nguong):
-        on = i + 1 == zone
-        mk = ""
-        if on:
-            f = (diem - bounds[i]) / (bounds[i + 1] - bounds[i])
-            mk = f'<b class="zs-mk" style="left:{f * 100:.1f}%"></b>'
-        segs.append(f'<i class="z-{zcls(i + 1)}{" on" if on else ""}">{mk}</i>')
-        labs.append(f'<div class="{"on" if on else ""}">{g["ten"]}<span>{bounds[i]}–{bounds[i + 1]}</span></div>')
+    for i, (g, lo) in enumerate(nguong):
+        mk = f'<b class="zs-mk" style="left:{f * 100:.1f}%"></b>' if i == k else ""
+        segs.append(f'<i class="z-{GD_Z[g]}{" on" if g == gd else ""}">{mk}</i>')
+        labs.append(f'<div class="{"on" if g == gd else ""}">{GD_TEN[g]}<span>{lo}–{bounds[i + 1]}</span></div>')
     return f'<div class="zs"><div class="zs-bar">{"".join(segs)}</div><div class="zs-lab">{"".join(labs)}</div></div>'
 
 
@@ -99,18 +105,52 @@ def head(no, title, right=""):
 
 
 # ---------------------------------------------------------------- đọc số
-def doc_so(nguon):
-    nk = load(nguon / "nhiet-ke.json")
+def gd_cua(vung):
+    return next(g for g, v in GD_VUNG.items() if vung in v)
+
+
+def doc_nhiet_ke(nk):
+    """nhiet-ke.json, cả dạng cũ lẫn dạng có sổ chốt tuần, thành số cho ảnh.
+    Dạng mới: tỷ trọng và giai đoạn chỉ đổi ở phiên cuối tuần (alloc.chot, vùng lúc đó là alloc.zone_chot), giữa tuần điểm chạy tiếp.
+    Dạng cũ: lấy theo vùng của phiên, so với dòng kề cuối của chuỗi tuần."""
     try:
-        m = dict(
-            phien=nk["date"], diem=nk["score"], vung=nk["regime"], zone=nk["zone"],
-            nguong=[dict(ten=z["name"], tu=z["lo"]) for z in sorted(nk["zones"], key=lambda z: z["lo"])],
-            tuan=nk["history"]["week"]["score"], thang=nk["history"]["month"]["score"], quy=nk["history"]["quarter"]["score"],
-            tt=nk["alloc"], eq0=nk["backtest"]["series"]["equity"][-2],
-            v3=nk["stats"]["regime_3m"], cp_lai_3m=nk["stats"]["stocks_up_3m"])
-        dt.date.fromisoformat(m["phien"])
-    except (KeyError, IndexError, TypeError, ValueError) as e:
+        phien, a, s = nk["date"], nk["alloc"], nk["backtest"]["series"]
+        dt.date.fromisoformat(phien)
+        chot = a.get("chot") if a.get("zone_chot") in range(1, 6) and str(a.get("chot") or "9") <= phien else None
+        gd = gd_cua(a["zone_chot"] if chot else nk["zone"])
+
+        def hai(gd_, tk, weha):
+            """(theo WeHa, tham khảo). File chưa ghi số theo WeHa thì 0 khi Bất lợi, bằng tham khảo ở hai giai đoạn kia"""
+            return (weha if weha is not None else 0 if gd_ == "bat_loi" else tk), tk
+        nay = hai(gd, a["equity"], a.get("equity_weha"))
+        k = (s["dates"].index(chot) if chot in s["dates"] else 0) if chot else len(s["dates"]) - 1  # dòng của tuần đang áp dụng
+        truoc = hai(gd_cua(s["zone"][k - 1]), s["equity"][k - 1], s["equity_weha"][k - 1] if s.get("equity_weha") else None) if k else None
+        if not truoc:
+            print(f"Không so được với tuần trước: phiên chốt {chot} không có dòng liền trước trong backtest.series")
+
+        # Điểm một số lẻ. Còn dưới mốc đổi giai đoạn mà làm tròn thành đạt mốc thì ghi dưới mốc 0.1
+        goc, diem, gd_phien = nk["score"], tron(nk["score"], 1), gd_cua(nk["zone"])
+        moc_len, moc_xuong = (x[0] if x else None for x in MOC[gd])
+        if moc_len and diem >= moc_len and (goc < moc_len or gd_phien == gd):  # vế sau: file đã làm tròn sẵn, vùng chưa đổi
+            diem = round(moc_len - 0.1, 1)
+        if moc_xuong and goc < moc_xuong <= diem:
+            diem = round(moc_xuong - 0.1, 1)
+        # Vùng điểm của phiên chỉ tính là khác giai đoạn khi điểm đã tới mốc đổi
+        ngay = gd_phien if (moc_len and goc >= moc_len) or (moc_xuong and goc < moc_xuong) else gd
+
+        nguong = [(g, min(z["lo"] for z in nk["zones"] if z["zone"] in v)) for g, v in GD_VUNG.items()]
+        # Lịch sử 3 tháng sau của giai đoạn: bình quân các vùng của nó, theo số tuần
+        h = [r["h"]["3m"] for r in nk["regime_horizons"]["regimes"] if r["zone"] in GD_VUNG[gd]]
+        tb = lambda khoa, le: tron(sum(x[khoa] * x["n"] for x in h) / sum(x["n"] for x in h), le)
+        return dict(phien=phien, diem=diem, gd=gd, ngay=ngay, chot=chot, nay=nay, truoc=truoc, nguong=nguong,
+                    tuan=nk["history"]["week"]["score"], thang=nk["history"]["month"]["score"], quy=nk["history"]["quarter"]["score"],
+                    vni_3m=tb("vni", 1), hit_3m=int(tb("hit", 0)), up_3m=int(tb("up", 0)), tu=nk["stats"]["regime_3m"]["since"])
+    except (KeyError, IndexError, TypeError, ValueError, StopIteration, ZeroDivisionError) as e:
         die(5, f"nhiet-ke.json thiếu/sai trường: {e!r}")
+
+
+def doc_so(nguon):
+    m = doc_nhiet_ke(load(nguon / "nhiet-ke.json"))
     nganh = [r for r in load(nguon / "ndd_nganh.json") if r.get("he") == "22 nhóm"]
     vutru = load(nguon / "ndd_vu_tru.json")
     ls = load(nguon / "ndd_lich_su_ma.json")
@@ -151,34 +191,65 @@ def dung(m, nganh, vutru, ls, th, GT):
     dstr = d.strftime("%d/%m/%Y")
 
     # ---- h1 + hàng Nhiệt kế
-    tt, eq0 = m["tt"], m["eq0"]
-    eq = tt["equity"]
-    verb = "giữ" if eq == eq0 else "tăng lên" if eq > eq0 else "giảm còn"
-    h1 = f'Nhiệt kế <mark>{n(m["diem"], 1)} điểm</mark>, vùng {m["vung"]}; tỷ trọng cổ phiếu gợi ý {verb} {eq}%'
+    gd, ten_gd = m["gd"], GD_TEN[m["gd"]]
+    (weha, tk), bang = m["nay"], m["nay"][0] == m["nay"][1]
+    cho = m["ngay"] != gd  # giữa tuần điểm đã sang giai đoạn khác, tỷ trọng còn theo lần chốt trước
+    ngay_chot = m["chot"] and dt.date.fromisoformat(m["chot"]).strftime("%d/%m")
+
+    def doi(i, giu, tang, giam):
+        """Chữ cho thay đổi của số thứ i (0 theo WeHa, 1 tham khảo) so với tuần trước; không so được thì trống"""
+        if not m["truoc"]:
+            return ""
+        lech = m["nay"][i] - m["truoc"][i]
+        return (giu if lech == 0 else tang if lech > 0 else giam).format(abs(lech))
+
+    dong = ("giữ ", "", "") if cho else ("giữ ", "tăng lên ", "giảm còn ")  # chờ chốt: tăng giảm là chuyện tuần trước, để ở ô tỷ trọng
+    h1 = (f'Nhiệt kế <mark>{n(m["diem"], 1)} điểm</mark>, {"vẫn " if cho else ""}{ten_gd}; '
+          f'<span class="nb">tỷ trọng cổ phiếu theo WeHa {doi(0, *dong)}{weha}%' + ("" if bang else f", tham khảo {tk}%") + "</span>")
+    moc_len, moc_xuong = MOC[gd]
+    k_gd, k_diem = [g for g, _ in m["nguong"]].index(gd), max(i for i, (_, lo) in enumerate(m["nguong"]) if m["diem"] >= lo)
+    if cho:
+        ghi = f'Điểm đã sang vùng {GD_TEN[m["ngay"]]}, chờ chốt ở phiên cuối tuần.'
+    elif k_diem > k_gd:
+        ghi = f"Từ {moc_len[0]} điểm mới sang {GD_TEN[moc_len[1]]}."
+    elif k_diem < k_gd:
+        ghi = f"Dưới {moc_xuong[0]} điểm mới về {GD_TEN[moc_xuong[1]]}."
+    else:
+        ghi = ""
     hero = (f'<div class="card-hero"><div class="eyebrow">Điểm thị trường</div>'
             f'<div class="hrow"><div class="display-score">{n(m["diem"], 1)}<small>/100</small></div>'
-            f'<span class="badge b-{zcls(m["zone"])}">{m["vung"]}</span>'
+            f'<span class="badge b-{GD_Z[gd]}">{ten_gd}</span>'
             f'<div class="hist">Tuần trước <span class="hv">{n(m["tuan"], 1)}</span><br>1 tháng trước '
             f'<span class="hv">{n(m["thang"], 1)}</span><br>3 tháng trước <span class="hv">{n(m["quy"], 1)}</span></div></div>'
-            f'{scale(m["nguong"], m["diem"], m["zone"])}</div>')
-    chg_txt = ("Không đổi so với tuần trước" if eq == eq0
-               else f'{"Tăng" if eq > eq0 else "Giảm"} {abs(eq - eq0)} điểm % so với tuần trước')
-    t1 = (f'<div class="stat-tile"><div class="stat-label">Tỷ trọng cổ phiếu gợi ý</div>'
-          f'<div class="stat-value">{eq}%</div>'
-          f'<div class="stat-sub">{chg_txt}. <span class="nb">Trái phiếu, tiền gửi {tt["bonds"]}%</span> '
-          f'<span class="nb">· Vàng {tt["gold"]}%</span> <span class="nb">· Tiền mặt {tt["cash"]}%</span></div></div>')
-    v3 = m["v3"]
-    t2 = (f'<div class="stat-tile"><div class="stat-label">Lịch sử khi thị trường ở vùng <strong class="nhan">{m["vung"]}</strong></div>'
-          f'<div class="pair"><div><div class="stat-value {ud(v3["vni_3m"])}">{n(v3["vni_3m"], 1, True)}%</div>'
+            f'{scale(m["nguong"], m["diem"], gd)}' + (f'<div class="zs-note">{ghi}</div>' if ghi else "") + '</div>')
+    d_weha, d_tk = (doi(i, "không đổi", "tăng {} điểm %", "giảm {} điểm %") for i in (0, 1))
+    # Hai số cùng thay đổi như nhau thì nói một lần, khác nhau thì nói riêng từng số
+    chung = d_weha if d_weha == d_tk else ""
+    rieng = "" if chung or not d_weha else f"Theo WeHa {d_weha}, tham khảo {d_tk} so với tuần trước."
+    dau = f'{"Vẫn theo lần chốt" if cho else "Chốt"} phiên {ngay_chot}' if ngay_chot else ""
+    if chung:
+        chung += " so với tuần trước."
+        chg_txt = f"{dau}, {chung}" if dau else chung[0].upper() + chung[1:]
+    else:
+        chg_txt = " ".join(x for x in (dau and dau + ".", rieng) if x)
+    # Chỉ ghi cổ phiếu, không ghi trái phiếu, vàng, tiền mặt (theo quy ước của website mới, 26/12/2026)
+    o = lambda so, ten: f'<div><div class="stat-value">{so}%</div><div class="pair-l">{ten}</div></div>'
+    hai = o(weha, "theo WeHa, bằng mức tham khảo") if bang else f'<div class="pair">{o(weha, "theo WeHa")}{o(tk, "tham khảo")}</div>'
+    t1 = (f'<div class="stat-tile"><div class="stat-label">Tỷ trọng cổ phiếu</div>{hai}'
+          f'<div class="stat-sub">{chg_txt}</div></div>')
+    t2 = (f'<div class="stat-tile"><div class="stat-label">Lịch sử khi thị trường <strong class="nhan">{ten_gd}</strong></div>'
+          f'<div class="pair"><div><div class="stat-value {ud(m["vni_3m"])}">{n(m["vni_3m"], 1, True)}%</div>'
           f'<div class="pair-l">VN-Index 3 tháng sau, trung bình</div></div>'
-          f'<div><div class="stat-value">{m["cp_lai_3m"]}%</div><div class="pair-l">cổ phiếu HOSE có lãi sau 3 tháng</div></div></div>'
-          f'<div class="stat-sub">Tính trên các tuần cùng vùng từ {v3["since"]}; <span class="nb">VN-Index</span> chỉ tăng ở {v3["hit_3m"]}% số lần.</div></div>')
+          f'<div><div class="stat-value">{m["up_3m"]}%</div><div class="pair-l">cổ phiếu HOSE có lãi sau 3 tháng</div></div></div>'
+          f'<div class="stat-sub">Tính trên các tuần cùng giai đoạn từ {m["tu"]}; <span class="nb">VN-Index</span> '
+          f'{"chỉ " if m["hit_3m"] < 50 else ""}tăng ở {m["hit_3m"]}% số lần.</div></div>')
 
     # ---- ô giai đoạn cho chiến lược (3 trạng thái; không có số thì bỏ ô)
     t3, gd_dong = "", None
+    if th and th["giai_doan"]["giai_doan"] != gd:  # hai nguồn đổi nhãn lệch ngày nhau: không để một ảnh nói hai giai đoạn
+        print(f'Bỏ ô giai đoạn: tin-hieu-weha ghi {GD_TEN[th["giai_doan"]["giai_doan"]]}, Nhiệt kế đang là {ten_gd}')
+        th = None
     if th:
-        gd = th["giai_doan"]["giai_doan"]
-        ten_gd = GD_TEN[gd]
         cl = th.get("chien_luoc") or []
         if gd == "bat_loi":
             kv = [c.get("canh_bao", {}).get("bat_loi", {}).get("ky_vong") for c in cl]
@@ -311,8 +382,11 @@ def dung(m, nganh, vutru, ls, th, GT):
 
     # ---- lời bình (mẫu tin bot: câu mở đầu, dòng trống, mỗi câu một dòng "- ")
     lb = [f'Em gửi mọi người Nhiệt kế thị trường và Ngành dẫn dắt sau phiên {d.strftime("%d/%m")} ạ.', ""]
-    lb.append(f'- Nhiệt kế {n(m["diem"], 1)} điểm, vùng {m["vung"]}; tỷ trọng cổ phiếu gợi ý '
-              f'{"giữ ở" if eq == eq0 else verb} {eq}%.')
+    dong = ("giữ ở ", "tăng lên ", "giảm còn ")
+    hai = f"theo WeHa {doi(0, *dong)}{weha}%, " + ("bằng mức tham khảo" if bang else f"tham khảo {doi(1, *dong)}{tk}%")
+    lb.append(f'- Nhiệt kế {n(m["diem"], 1)} điểm, '
+              + (f'đã sang vùng {GD_TEN[m["ngay"]]} nhưng giai đoạn vẫn là {ten_gd}; tỷ trọng cổ phiếu vẫn theo lần chốt phiên {ngay_chot}: '
+                 if cho else f"thị trường {ten_gd}; tỷ trọng cổ phiếu ") + hai + ".")
     # Anh Trung chốt 20/11/2026: lời bình chỉ 3 gạch đầu dòng (Nhiệt kế, Top 5 ngành, link); phần còn lại đã có trên ảnh
     lb.append(f'- Top 5 ngành: {", ".join(r["nganh"] for r in top5)}.')
     lb.append("- Chi tiết tham khảo tại weha.com.vn.")
