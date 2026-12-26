@@ -30,14 +30,20 @@ TOP_N = 100            # mọi mã nêu tên trên ảnh phải thuộc top N th
 MAX_CU_NGAY = 4        # phiên Nhiệt kế cũ hơn hôm nay quá số ngày này thì không gửi
 MAX_LECH_TIN_HIEU = 7  # tin-hieu-weha cũ hơn phiên Nhiệt kế quá số ngày này thì bỏ ô giai đoạn
 THU = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
-GD_TEN = {"thuan_loi": "Thuận lợi", "trung_tinh": "Trung tính", "bat_loi": "Bất lợi"}
-# Chỉ ba giai đoạn (anh Trung chốt), từ năm vùng của nhiet-ke.json: vùng 1, 2 / 3 / 4, 5
-GD_VUNG = {"bat_loi": (1, 2), "trung_tinh": (3,), "thuan_loi": (4, 5)}
-GD_Z = {"bat_loi": "down", "trung_tinh": "mid", "thuan_loi": "up"}
-# Điểm đổi giai đoạn: ranh giới 44, 60 cộng trừ 2 điểm, như MOC ở functions/_lib/quy-tac.js của website. (lên: từ, xuống: dưới)
-MOC = {"bat_loi": ((46, "trung_tinh"), None), "trung_tinh": ((62, "thuan_loi"), (42, "bat_loi")), "thuan_loi": (None, (58, "trung_tinh"))}
+def join_vi(items):
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " và " + items[-1]
+
+
+# Năm giai đoạn, số 1 tới 5 đúng bằng vùng của nhiet-ke.json (anh Trung chốt lại 26/12/2026). Chép GIAI_DOAN ở functions/_lib/quy-tac.js của website.
+# (tên, nhóm quy tắc, từ bao nhiêu điểm thì lên giai đoạn trên, dưới bao nhiêu thì xuống giai đoạn dưới): ranh giới 35, 44, 60, 75 cộng trừ 2 điểm
+GD = {1: ("Phòng thủ", "bat_loi", 37, None), 2: ("Thận trọng", "bat_loi", 46, 33), 3: ("Trung tính", "trung_tinh", 62, 42),
+      4: ("Tích cực", "thuan_loi", 77, 58), 5: ("Rất tích cực", "thuan_loi", None, 73)}
+GD_TEN, GD_NHOM = ({z: x[i] for z, x in GD.items()} for i in (0, 1))
+# Quy tắc và số của chiến lược theo ba nhóm: nhóm chỉ để máy đọc, chữ trên ảnh luôn là tên năm giai đoạn
+NHOM_TEN = {g: join_vi([GD_TEN[z] for z in GD if GD_NHOM[z] == g]) for g in ("bat_loi", "trung_tinh", "thuan_loi")}
+MOC_NHOM = {"bat_loi": (GD[2][2],), "trung_tinh": GD[3][2:], "thuan_loi": (GD[4][3],)}  # mốc đổi nhóm
+NHOM_Z = {"bat_loi": "down", "trung_tinh": "mid", "thuan_loi": "up"}
 GD_CLS = {"thuan_loi": "gd-up", "trung_tinh": "gd-mid", "bat_loi": "warn"}
-GD_VCLS = {"thuan_loi": "up", "trung_tinh": "mid", "bat_loi": "down"}
 
 # tín hiệu -> lớp màu (t-* thẻ ngành, b-* huy hiệu, v-* chữ số)
 SIG = {"Tham gia": "up", "Mạnh": "up", "Nắm giữ": "mid", "Trung bình": "mid",
@@ -76,17 +82,13 @@ def ud(x):
     return "up" if x > 0 else "down" if x < 0 else "flat"
 
 
-def join_vi(items):
-    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " và " + items[-1]
-
-
 def tron(x, le=0):
     """Làm tròn nửa lên như website, để hai nơi không lệch nhau một đơn vị"""
     return math.floor(x * 10 ** le + 0.5) / 10 ** le
 
 
 def scale(nguong, diem, gd):
-    """Thang ba giai đoạn rộng bằng nhau. Đoạn sáng là giai đoạn đang áp dụng, mốc đặt theo điểm: hai chỗ khác nhau
+    """Thang năm giai đoạn rộng bằng nhau. Đoạn sáng là giai đoạn đang áp dụng, mốc đặt theo điểm: hai chỗ khác nhau
     khi điểm mới qua ranh giới chưa tới 2 điểm, hoặc giữa tuần còn chờ chốt."""
     bounds = [lo for _, lo in nguong] + [100]
     k = max(i for i, (_, lo) in enumerate(nguong) if diem >= lo)
@@ -94,7 +96,7 @@ def scale(nguong, diem, gd):
     segs, labs = [], []
     for i, (g, lo) in enumerate(nguong):
         mk = f'<b class="zs-mk" style="left:{f * 100:.1f}%"></b>' if i == k else ""
-        segs.append(f'<i class="z-{GD_Z[g]}{" on" if g == gd else ""}">{mk}</i>')
+        segs.append(f'<i class="z-{NHOM_Z[GD_NHOM[g]]}{" on" if g == gd else ""}">{mk}</i>')
         labs.append(f'<div class="{"on" if g == gd else ""}">{GD_TEN[g]}<span>{lo}–{bounds[i + 1]}</span></div>')
     return f'<div class="zs"><div class="zs-bar">{"".join(segs)}</div><div class="zs-lab">{"".join(labs)}</div></div>'
 
@@ -105,10 +107,6 @@ def head(no, title, right=""):
 
 
 # ---------------------------------------------------------------- đọc số
-def gd_cua(vung):
-    return next(g for g, v in GD_VUNG.items() if vung in v)
-
-
 def doc_nhiet_ke(nk):
     """nhiet-ke.json, cả dạng cũ lẫn dạng có sổ chốt tuần, thành số cho ảnh.
     Dạng mới: tỷ trọng và giai đoạn chỉ đổi ở phiên cuối tuần (alloc.chot, vùng lúc đó là alloc.zone_chot), giữa tuần điểm chạy tiếp.
@@ -117,34 +115,37 @@ def doc_nhiet_ke(nk):
         phien, a, s = nk["date"], nk["alloc"], nk["backtest"]["series"]
         dt.date.fromisoformat(phien)
         chot = a.get("chot") if a.get("zone_chot") in range(1, 6) and str(a.get("chot") or "9") <= phien else None
-        gd = gd_cua(a["zone_chot"] if chot else nk["zone"])
+        gd = a["zone_chot"] if chot else nk["zone"]
 
         def hai(gd_, tk, weha):
-            """(theo WeHa, tham khảo). File chưa ghi số theo WeHa thì 0 khi Bất lợi, bằng tham khảo ở hai giai đoạn kia"""
-            return (weha if weha is not None else 0 if gd_ == "bat_loi" else tk), tk
+            """(theo WeHa, tham khảo). File chưa ghi số theo WeHa thì 0 ở Phòng thủ, Thận trọng, bằng tham khảo ở ba giai đoạn kia"""
+            return (weha if weha is not None else 0 if GD_NHOM[gd_] == "bat_loi" else tk), tk
         nay = hai(gd, a["equity"], a.get("equity_weha"))
         k = (s["dates"].index(chot) if chot in s["dates"] else 0) if chot else len(s["dates"]) - 1  # dòng của tuần đang áp dụng
-        truoc = hai(gd_cua(s["zone"][k - 1]), s["equity"][k - 1], s["equity_weha"][k - 1] if s.get("equity_weha") else None) if k else None
+        truoc = hai(s["zone"][k - 1], s["equity"][k - 1], s["equity_weha"][k - 1] if s.get("equity_weha") else None) if k else None
         if not truoc:
             print(f"Không so được với tuần trước: phiên chốt {chot} không có dòng liền trước trong backtest.series")
 
-        # Điểm một số lẻ. Còn dưới mốc đổi giai đoạn mà làm tròn thành đạt mốc thì ghi dưới mốc 0.1
-        goc, diem, gd_phien = nk["score"], tron(nk["score"], 1), gd_cua(nk["zone"])
-        moc_len, moc_xuong = (x[0] if x else None for x in MOC[gd])
-        if moc_len and diem >= moc_len and (goc < moc_len or gd_phien == gd):  # vế sau: file đã làm tròn sẵn, vùng chưa đổi
-            diem = round(moc_len - 0.1, 1)
-        if moc_xuong and goc < moc_xuong <= diem:
-            diem = round(moc_xuong - 0.1, 1)
-        # Vùng điểm của phiên chỉ tính là khác giai đoạn khi điểm đã tới mốc đổi
-        ngay = gd_phien if (moc_len and goc >= moc_len) or (moc_xuong and goc < moc_xuong) else gd
+        # Giai đoạn của riêng phiên: đi qua từng mốc mà điểm đã tới. Mới qua ranh giới, chưa tới mốc thì chưa có gì để chờ chốt
+        goc, ngay = nk["score"], gd
+        while GD[ngay][2] and goc >= GD[ngay][2] and nk["zone"] > ngay:
+            ngay += 1
+        while GD[ngay][3] and goc < GD[ngay][3] and nk["zone"] < ngay:
+            ngay -= 1
+        # Điểm một số lẻ, như website: còn dưới mốc mà làm tròn thành đạt mốc thì ghi dưới mốc 0.1
+        diem = tron(goc, 1)
+        if GD[ngay][2] and goc >= GD[ngay][2]:  # file đã làm tròn sẵn đúng bằng mốc, vùng chưa đổi: điểm gốc còn thiếu một chút
+            diem = round(GD[ngay][2] - 0.1, 1)
+        elif any(m and goc < m <= diem for m in (*GD[gd][2:], *GD[ngay][2:], *MOC_NHOM[GD_NHOM[gd]])):
+            diem = math.floor(goc * 10) / 10
 
-        nguong = [(g, min(z["lo"] for z in nk["zones"] if z["zone"] in v)) for g, v in GD_VUNG.items()]
-        # Lịch sử 3 tháng sau của giai đoạn: bình quân các vùng của nó, theo số tuần
-        h = [r["h"]["3m"] for r in nk["regime_horizons"]["regimes"] if r["zone"] in GD_VUNG[gd]]
-        tb = lambda khoa, le: tron(sum(x[khoa] * x["n"] for x in h) / sum(x["n"] for x in h), le)
+        nguong = sorted((z["zone"], z["lo"]) for z in nk["zones"])
+        if [z for z, _ in nguong] != list(GD):
+            raise ValueError("zones không đủ năm vùng")
+        h = next(r["h"]["3m"] for r in nk["regime_horizons"]["regimes"] if r["zone"] == gd)  # lịch sử 3 tháng sau của giai đoạn đang áp dụng
         return dict(phien=phien, diem=diem, gd=gd, ngay=ngay, chot=chot, nay=nay, truoc=truoc, nguong=nguong,
                     tuan=nk["history"]["week"]["score"], thang=nk["history"]["month"]["score"], quy=nk["history"]["quarter"]["score"],
-                    vni_3m=tb("vni", 1), hit_3m=int(tb("hit", 0)), up_3m=int(tb("up", 0)), tu=nk["stats"]["regime_3m"]["since"])
+                    vni_3m=tron(h["vni"], 1), hit_3m=int(h["hit"]), up_3m=int(h["up"]), tu=nk["stats"]["regime_3m"]["since"])
     except (KeyError, IndexError, TypeError, ValueError, StopIteration, ZeroDivisionError) as e:
         die(5, f"nhiet-ke.json thiếu/sai trường: {e!r}")
 
@@ -167,8 +168,8 @@ def doc_so(nguon):
             lech = (dt.date.fromisoformat(m["phien"]) - dt.date.fromisoformat(t["ngay_so_lieu"])).days
             if lech > MAX_LECH_TIN_HIEU:
                 print(f"Bỏ ô giai đoạn: tin-hieu-weha ngày {t['ngay_so_lieu']} cũ hơn phiên {m['phien']} {lech} ngày")
-            elif t["giai_doan"]["giai_doan"] not in GD_TEN:
-                print(f"Bỏ ô giai đoạn: mã giai đoạn lạ {t['giai_doan']['giai_doan']!r}")
+            elif t["giai_doan"]["giai_doan"] not in NHOM_TEN:
+                print(f"Bỏ ô giai đoạn: mã nhóm lạ {t['giai_doan']['giai_doan']!r}")
             else:
                 th = t
         except (KeyError, TypeError, ValueError) as e:
@@ -191,7 +192,7 @@ def dung(m, nganh, vutru, ls, th, GT):
     dstr = d.strftime("%d/%m/%Y")
 
     # ---- h1 + hàng Nhiệt kế
-    gd, ten_gd = m["gd"], GD_TEN[m["gd"]]
+    gd, ten_gd, nhom = m["gd"], GD_TEN[m["gd"]], GD_NHOM[m["gd"]]
     (weha, tk), bang = m["nay"], m["nay"][0] == m["nay"][1]
     cho = m["ngay"] != gd  # giữa tuần điểm đã sang giai đoạn khác, tỷ trọng còn theo lần chốt trước
     ngay_chot = m["chot"] and dt.date.fromisoformat(m["chot"]).strftime("%d/%m")
@@ -206,19 +207,18 @@ def dung(m, nganh, vutru, ls, th, GT):
     dong = ("giữ ", "", "") if cho else ("giữ ", "tăng lên ", "giảm còn ")  # chờ chốt: tăng giảm là chuyện tuần trước, để ở ô tỷ trọng
     h1 = (f'Nhiệt kế <mark>{n(m["diem"], 1)} điểm</mark>, {"vẫn " if cho else ""}{ten_gd}; '
           f'<span class="nb">tỷ trọng cổ phiếu theo WeHa {doi(0, *dong)}{weha}%' + ("" if bang else f", tham khảo {tk}%") + "</span>")
-    moc_len, moc_xuong = MOC[gd]
-    k_gd, k_diem = [g for g, _ in m["nguong"]].index(gd), max(i for i, (_, lo) in enumerate(m["nguong"]) if m["diem"] >= lo)
+    vung_diem = max(g for g, lo in m["nguong"] if m["diem"] >= lo)
     if cho:
         ghi = f'Điểm đã sang vùng {GD_TEN[m["ngay"]]}, chờ chốt ở phiên cuối tuần.'
-    elif k_diem > k_gd:
-        ghi = f"Từ {moc_len[0]} điểm mới sang {GD_TEN[moc_len[1]]}."
-    elif k_diem < k_gd:
-        ghi = f"Dưới {moc_xuong[0]} điểm mới về {GD_TEN[moc_xuong[1]]}."
+    elif vung_diem > gd:
+        ghi = f"Từ {GD[gd][2]} điểm mới sang {GD_TEN[gd + 1]}."
+    elif vung_diem < gd:
+        ghi = f"Dưới {GD[gd][3]} điểm mới về {GD_TEN[gd - 1]}."
     else:
         ghi = ""
     hero = (f'<div class="card-hero"><div class="eyebrow">Điểm thị trường</div>'
             f'<div class="hrow"><div class="display-score">{n(m["diem"], 1)}<small>/100</small></div>'
-            f'<span class="badge b-{GD_Z[gd]}">{ten_gd}</span>'
+            f'<span class="badge b-{NHOM_Z[nhom]}">{ten_gd}</span>'
             f'<div class="hist">Tuần trước <span class="hv">{n(m["tuan"], 1)}</span><br>1 tháng trước '
             f'<span class="hv">{n(m["thang"], 1)}</span><br>3 tháng trước <span class="hv">{n(m["quy"], 1)}</span></div></div>'
             f'{scale(m["nguong"], m["diem"], gd)}' + (f'<div class="zs-note">{ghi}</div>' if ghi else "") + '</div>')
@@ -244,21 +244,21 @@ def dung(m, nganh, vutru, ls, th, GT):
           f'<div class="stat-sub">Tính trên các tuần cùng giai đoạn từ {m["tu"]}; <span class="nb">VN-Index</span> '
           f'{"chỉ " if m["hit_3m"] < 50 else ""}tăng ở {m["hit_3m"]}% số lần.</div></div>')
 
-    # ---- ô giai đoạn cho chiến lược (3 trạng thái; không có số thì bỏ ô)
+    # ---- ô giai đoạn cho chiến lược (file tín hiệu ghi theo nhóm; không có số thì bỏ ô)
     t3, gd_dong = "", None
-    if th and th["giai_doan"]["giai_doan"] != gd:  # hai nguồn đổi nhãn lệch ngày nhau: không để một ảnh nói hai giai đoạn
-        print(f'Bỏ ô giai đoạn: tin-hieu-weha ghi {GD_TEN[th["giai_doan"]["giai_doan"]]}, Nhiệt kế đang là {ten_gd}')
+    if th and th["giai_doan"]["giai_doan"] != nhom:  # hai nguồn đổi nhãn lệch ngày nhau: không để một ảnh nói hai giai đoạn
+        print(f'Bỏ ô giai đoạn: tin-hieu-weha ghi {NHOM_TEN[th["giai_doan"]["giai_doan"]]}, Nhiệt kế đang là {ten_gd}')
         th = None
     if th:
         cl = th.get("chien_luoc") or []
-        if gd == "bat_loi":
+        if nhom == "bat_loi":
             kv = [c.get("canh_bao", {}).get("bat_loi", {}).get("ky_vong") for c in cl]
-            c2 = (f' Cả {len(cl)} chiến lược đều có <span class="am">lãi kỳ vọng âm</span> trong kiểm định lịch sử.'
+            c2 = (f' Cả {len(cl)} chiến lược đều có <span class="am">lãi kỳ vọng âm</span> khi {NHOM_TEN[nhom]}, theo kiểm định lịch sử.'
                   if cl and all(k is not None and k < 0 for k in kv) else "")
             cau1 = "Chưa có chiến lược nào của WeHa phù hợp giai đoạn này."
             gd_dong = f"Thị trường đang ở giai đoạn {ten_gd}, chưa có chiến lược nào của WeHa phù hợp giai đoạn này."
         else:
-            hop = [c["ten"] for c in cl if c.get("giai_doan_hop") == gd]
+            hop = [c["ten"] for c in cl if c.get("giai_doan_hop") == nhom]
             c2 = ""
             if hop:
                 cau1 = f'Giai đoạn hợp với {join_vi([f"<span class=nb>{x}</span>" for x in hop])}.'
@@ -266,8 +266,8 @@ def dung(m, nganh, vutru, ls, th, GT):
             else:
                 cau1 = "Chưa có chiến lược nào của WeHa phù hợp giai đoạn này."
                 gd_dong = f"Thị trường đang ở giai đoạn {ten_gd}, chưa có chiến lược nào của WeHa phù hợp giai đoạn này."
-        t3 = (f'<div class="stat-tile {GD_CLS[gd]}"><div class="stat-label">Giai đoạn cho chiến lược</div>'
-              f'<div class="stat-value {GD_VCLS[gd]}">{ten_gd}</div>'
+        t3 = (f'<div class="stat-tile {GD_CLS[nhom]}"><div class="stat-label">Giai đoạn cho chiến lược</div>'
+              f'<div class="stat-value {NHOM_Z[nhom]}">{ten_gd}</div>'
               f'<div class="stat-sub"><span class="w1">{cau1}</span>{c2}</div></div>')
     kpi = f'<section class="kpi {"k3" if t3 else "k2"}">{hero}{t1}{t2}{t3}</section>'
 

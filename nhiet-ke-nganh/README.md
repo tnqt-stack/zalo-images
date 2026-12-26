@@ -30,19 +30,21 @@ Từ 25/11/2026 số đã khóa nên GitHub Actions chép vào `nguon-nhiet-ke/`
 
 - `nhiet-ke.json`: điểm, vùng, ngưỡng, so sánh tuần/tháng/quý, tỷ trọng, thống kê vùng. Cách đọc ở mục "Giai đoạn và tỷ trọng".
 - `ndd_nganh.json`, `ndd_vu_tru.json`, `ndd_lich_su_ma.json`: ngành, mã, lịch sử tín hiệu.
-- `tin-hieu-weha.json` (không bắt buộc): giai đoạn cho chiến lược. Thiếu file, hoặc `ngay_so_lieu` cũ hơn phiên Nhiệt kế quá 7 ngày, hoặc file ghi giai đoạn khác Nhiệt kế thì ảnh bỏ ô giai đoạn (hàng trên còn hero + 2 ô).
+- `tin-hieu-weha.json` (không bắt buộc): giai đoạn cho chiến lược. Thiếu file, hoặc `ngay_so_lieu` cũ hơn phiên Nhiệt kế quá 7 ngày, hoặc file ghi nhóm khác với giai đoạn của Nhiệt kế thì ảnh bỏ ô giai đoạn (hàng trên còn hero + 2 ô).
 
 ## Giai đoạn và tỷ trọng
 
-Ảnh chỉ dùng ba tên Bất lợi (vùng 1, 2 của file), Trung tính (3), Thuận lợi (4, 5), và chỉ ghi tỷ trọng cổ phiếu: số theo WeHa và số tham khảo, bằng nhau thì ghi một lần. `doc_nhiet_ke` đọc được cả hai dạng file, đổi dạng file không cần sửa mã:
+Ảnh dùng năm tên như website: Phòng thủ (vùng 1 của file), Thận trọng (2), Trung tính (3), Tích cực (4), Rất tích cực (5). Bảng `GD` trong `build.py` chép tên và mốc điểm từ `GIAI_DOAN` ở `functions/_lib/quy-tac.js` của website, website đổi thì sửa theo. Quy tắc và số của chiến lược theo ba nhóm (`bat_loi` = 1, 2; `trung_tinh` = 3; `thuan_loi` = 4, 5): mã nhóm chỉ để máy đọc, số của cả nhóm thì ghi tên ghép, ví dụ "Phòng thủ và Thận trọng".
+
+Ảnh chỉ ghi tỷ trọng cổ phiếu: số theo WeHa và số tham khảo, bằng nhau thì ghi một lần. `doc_nhiet_ke` đọc được cả hai dạng file, đổi dạng file không cần sửa mã:
 
 | | Dạng có sổ chốt tuần (`alloc.chot`, `alloc.zone_chot`) | Dạng cũ |
 |---|---|---|
 | Giai đoạn | theo `alloc.zone_chot`, giữa tuần không đổi | theo vùng của phiên |
 | So với tuần trước | dòng của phiên chốt so với dòng liền trước trong `backtest.series` | dòng cuối so với dòng kề cuối |
-| Theo WeHa | `equity_weha` | 0% khi Bất lợi, còn lại bằng số tham khảo |
+| Theo WeHa | `equity_weha` | 0% khi Phòng thủ, Thận trọng, còn lại bằng số tham khảo |
 
-Giữa tuần điểm tới mốc đổi giai đoạn (`MOC`) thì ảnh ghi "vẫn" giai đoạn cũ và tỷ trọng theo lần chốt phiên nào.
+Giữa tuần điểm tới mốc đổi giai đoạn (ranh giới 35, 44, 60, 75 cộng trừ 2 điểm) thì ảnh ghi "vẫn" giai đoạn cũ và tỷ trọng theo lần chốt phiên nào.
 
 ## Luật top 100
 
@@ -54,4 +56,4 @@ File tĩnh, khóa `gtgd_tb20_ty` = {mã: giá trị giao dịch bình quân 20 p
 
 ## Giao diện
 
-`style.css` = khung chung của `thong-ke-cuoi-phien/style.css` (chép nguyên) + phần ghi đè cho ảnh ngang (chép nguyên từ bản mẫu đã duyệt, giữ thứ tự) + phần ô giai đoạn Trung tính/Thuận lợi. CSS được nhúng thẳng vào HTML; font ở `assets/fonts/`, logo `assets/logo.png`.
+`style.css` = khung chung của `thong-ke-cuoi-phien/style.css` (chép nguyên) + phần ghi đè cho ảnh ngang (chép nguyên từ bản mẫu đã duyệt, giữ thứ tự) + phần màu của ô giai đoạn theo nhóm. CSS được nhúng thẳng vào HTML; font ở `assets/fonts/`, logo `assets/logo.png`.

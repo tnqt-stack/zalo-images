@@ -210,7 +210,7 @@ body{font-size:28px}
 .stat-tile.warn .stat-sub{color:var(--text);margin-top:4px}
 .stat-tile.warn .stat-sub b{color:var(--text);font-weight:700}
 
-/* Thang ba giai đoạn: 3 đoạn rộng bằng nhau */
+/* Thang năm giai đoạn: 5 đoạn rộng bằng nhau */
 .zs{position:relative;margin-top:12px}
 .zs-bar{display:flex;gap:6px;height:16px}
 .z-down{--z:var(--down-bar)}.z-mid{--z:var(--gold)}.z-up{--z:var(--up-bar)}
