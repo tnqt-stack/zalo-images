@@ -147,12 +147,9 @@ def doc_nhiet_ke(nk):
         if not truoc:
             print(f"Không so được với tuần trước: phiên chốt {chot} không có dòng liền trước trong backtest.series")
 
-        # Giai đoạn của riêng phiên: đi qua từng mốc mà điểm đã tới. Mới qua ranh giới, chưa tới mốc thì chưa có gì để chờ chốt
-        goc, ngay = nk["score"], gd
-        while GD[ngay][2] and goc >= GD[ngay][2] and nk["zone"] > ngay:
-            ngay += 1
-        while GD[ngay][3] and goc < GD[ngay][3] and nk["zone"] < ngay:
-            ngay -= 1
+        # Giai đoạn của riêng phiên: vùng ghi trong file, khi điểm đã qua mốc ra khỏi giai đoạn đang áp dụng. Mới qua ranh giới, chưa tới mốc thì chưa có gì để chờ chốt
+        goc, (len_, xuong) = nk["score"], GD[gd][2:]
+        ngay = nk["zone"] if (len_ and goc >= len_ and nk["zone"] > gd) or (xuong and goc < xuong and nk["zone"] < gd) else gd
         if giua and ngay != gd:  # dạng cũ, chờ chốt: tham khảo đã chạy theo điểm mới, nói tăng giảm so với tuần trước thì đọc như đã đổi tỷ trọng
             truoc = None
         # Điểm một số lẻ, như website: còn dưới mốc mà làm tròn thành đạt mốc thì ghi dưới mốc 0.1

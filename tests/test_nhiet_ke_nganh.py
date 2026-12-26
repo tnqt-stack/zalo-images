@@ -281,6 +281,11 @@ class GiaiDoan(unittest.TestCase):
         # Vùng ghi trong file mới tới Thận trọng thì chỉ nói tới đó
         self.assertIn("Điểm đã sang vùng Thận trọng,", chu(dung(nhiet_ke(diem=34.0, vung=2, chot="2026-12-18", vung_chot=3))[0]))
 
+    def test_giua_tuan_diem_nhay_qua_mot_giai_doan_thi_lay_vung_ghi_trong_file(self):
+        # Từ Phòng thủ, 45 điểm đã qua mốc 37 nên giai đoạn sẽ đổi, và đổi thẳng sang vùng của 45 điểm, dù chưa tới mốc 46 của Thận trọng
+        for chot, diem, vung, ten in (1, 45.0, 3, "Trung tính"), (2, 61.0, 4, "Tích cực"), (3, 34.0, 1, "Phòng thủ"), (5, 59.0, 3, "Trung tính"):
+            self.assertIn(f"Điểm đã sang vùng {ten}, chờ chốt ở phiên cuối tuần.", chu(dung(nhiet_ke(diem=diem, vung=vung, chot="2026-12-18", vung_chot=chot))[0]))
+
     def test_diem_moi_qua_ranh_gioi_chua_toi_moc_doi(self):
         # Vượt ranh giới 44 nhưng chưa tới 46 thì giai đoạn chưa đổi, và không phải đang chờ chốt
         for chot in (None, "2026-12-18"):
@@ -291,6 +296,7 @@ class GiaiDoan(unittest.TestCase):
             self.assertNotIn("vẫn", lb)
         # Giữa tuần điểm từng lên quá 46 (vùng đã đổi) rồi lùi lại dưới 46: cũng chưa có gì để chờ chốt
         self.assertNotIn("chờ chốt", chu(dung(nhiet_ke(diem=45.0, vung=3, chot="2026-12-18", vung_chot=2))[0]))
+        self.assertNotIn("chờ chốt", chu(dung(nhiet_ke(diem=43.0, vung=2, chot="2026-12-18", vung_chot=3))[0]))
         for diem, vung, ghi in ((36.0, 1, "Từ 37 điểm mới sang Thận trọng."), (34.0, 2, "Dưới 33 điểm mới về Phòng thủ."), (43.0, 3, "Dưới 42 điểm mới về Thận trọng."),
                                 (61.0, 3, "Từ 62 điểm mới sang Tích cực."), (59.0, 4, "Dưới 58 điểm mới về Trung tính."), (76.0, 4, "Từ 77 điểm mới sang Rất tích cực."),
                                 (74.0, 5, "Dưới 73 điểm mới về Tích cực.")):
