@@ -40,11 +40,13 @@ Từ 25/11/2026 số đã khóa nên GitHub Actions chép vào `nguon-nhiet-ke/`
 
 | | Dạng có sổ chốt tuần (`alloc.chot`, `alloc.zone_chot`) | Dạng cũ |
 |---|---|---|
-| Giai đoạn | theo `alloc.zone_chot`, giữa tuần không đổi | theo vùng của phiên |
-| So với tuần trước | dòng của phiên chốt so với dòng liền trước trong `backtest.series` | dòng cuối so với dòng kề cuối |
+| Giai đoạn | theo `alloc.zone_chot`, giữa tuần không đổi | giữa tuần theo dòng kề cuối của `backtest.series` (tuần đã chốt gần nhất), phiên cuối tuần theo vùng của phiên |
+| So với tuần trước | dòng của phiên chốt so với dòng liền trước trong `backtest.series` | dòng cuối so với dòng kề cuối; đang chờ chốt thì không ghi tăng, giảm |
 | Theo WeHa | `equity_weha` | 0% khi Phòng thủ, Thận trọng, còn lại bằng số tham khảo |
 
 Giữa tuần điểm tới mốc đổi giai đoạn (ranh giới 35, 44, 60, 75 cộng trừ 2 điểm) thì ảnh ghi "vẫn" giai đoạn cũ và tỷ trọng theo lần chốt phiên nào.
+
+File dạng cũ không ghi phiên chốt, nên `da_chot_tuan` tự nhận phiên cuối tuần, có tính ngày nghỉ (`NGHI`, chép từ `functions/_lib/trang-thai.js` của website) và giờ dựng file (trước 17:30 của chính phiên đó là chưa chốt). Số tham khảo của file cũ chạy theo từng phiên. Khi mọi file đã có `alloc.chot` thì bỏ được phần này.
 
 ## Luật top 100
 

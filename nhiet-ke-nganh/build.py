@@ -107,15 +107,36 @@ def head(no, title, right=""):
 
 
 # ---------------------------------------------------------------- đọc số
+# Ngày sàn nghỉ từ thứ Hai đến thứ Sáu, chép NGHI ở functions/_lib/trang-thai.js của website. Chỉ dùng cho nhiet-ke.json dạng cũ, chưa có sổ chốt tuần
+NGHI = [("2027-01-01", "2027-01-01"), ("2027-02-04", "2027-02-10"), ("2027-04-16", "2027-04-16"), ("2027-04-30", "2027-05-03"),
+        ("2027-07-27", "2027-07-27"), ("2027-09-02", "2027-09-03"), ("2027-11-24", "2027-11-24")]
+
+
+def da_chot_tuan(phien, gio):
+    """File dạng cũ: phien là phiên cuối của tuần, và file dựng từ 17:30 (gio dạng 'HH:MM dd/mm/yyyy') nên vùng của phiên là nhãn vừa chốt"""
+    g = re.fullmatch(r"(\d\d:\d\d) (\d\d)/(\d\d)/(\d{4})", gio or "")
+    if g and f"{g[4]}-{g[3]}-{g[2]}" == phien and g[1] < "17:30":
+        return False
+    d = dt.date.fromisoformat(phien) + dt.timedelta(1)
+    while d.weekday() < 5:
+        if not any(tu <= d.isoformat() <= den for tu, den in NGHI):
+            return False
+        d += dt.timedelta(1)
+    return True
+
+
 def doc_nhiet_ke(nk):
-    """nhiet-ke.json, cả dạng cũ lẫn dạng có sổ chốt tuần, thành số cho ảnh.
-    Dạng mới: tỷ trọng và giai đoạn chỉ đổi ở phiên cuối tuần (alloc.chot, vùng lúc đó là alloc.zone_chot), giữa tuần điểm chạy tiếp.
-    Dạng cũ: lấy theo vùng của phiên, so với dòng kề cuối của chuỗi tuần."""
+    """nhiet-ke.json, cả dạng cũ lẫn dạng có sổ chốt tuần, thành số cho ảnh. Giai đoạn chỉ đổi ở phiên cuối tuần, giữa tuần điểm chạy tiếp.
+    Dạng mới: giai đoạn và tỷ trọng theo alloc.chot, vùng lúc đó là alloc.zone_chot.
+    Dạng cũ: giữa tuần lấy giai đoạn ở dòng kề cuối của chuỗi tuần, tức tuần đã chốt gần nhất; tỷ trọng tham khảo theo từng phiên."""
     try:
         phien, a, s = nk["date"], nk["alloc"], nk["backtest"]["series"]
         dt.date.fromisoformat(phien)
+        if nk["zone"] not in GD:
+            raise ValueError(f"vùng lạ {nk['zone']!r}")
         chot = a.get("chot") if a.get("zone_chot") in range(1, 6) and str(a.get("chot") or "9") <= phien else None
-        gd = a["zone_chot"] if chot else nk["zone"]
+        giua = not chot and len(s["dates"]) > 1 and s["dates"][-1] == phien and not da_chot_tuan(phien, nk.get("generated"))
+        gd = a["zone_chot"] if chot else s["zone"][-2] if giua else nk["zone"]
 
         def hai(gd_, tk, weha):
             """(theo WeHa, tham khảo). File chưa ghi số theo WeHa thì 0 ở Phòng thủ, Thận trọng, bằng tham khảo ở ba giai đoạn kia"""
@@ -132,6 +153,8 @@ def doc_nhiet_ke(nk):
             ngay += 1
         while GD[ngay][3] and goc < GD[ngay][3] and nk["zone"] < ngay:
             ngay -= 1
+        if giua and ngay != gd:  # dạng cũ, chờ chốt: tham khảo đã chạy theo điểm mới, nói tăng giảm so với tuần trước thì đọc như đã đổi tỷ trọng
+            truoc = None
         # Điểm một số lẻ, như website: còn dưới mốc mà làm tròn thành đạt mốc thì ghi dưới mốc 0.1
         diem = tron(goc, 1)
         if GD[ngay][2] and goc >= GD[ngay][2]:  # file đã làm tròn sẵn đúng bằng mốc, vùng chưa đổi: điểm gốc còn thiếu một chút
@@ -385,7 +408,7 @@ def dung(m, nganh, vutru, ls, th, GT):
     dong = ("giữ ở ", "tăng lên ", "giảm còn ")
     hai = f"theo WeHa {doi(0, *dong)}{weha}%, " + ("bằng mức tham khảo" if bang else f"tham khảo {doi(1, *dong)}{tk}%")
     lb.append(f'- Nhiệt kế {n(m["diem"], 1)} điểm, '
-              + (f'đã sang vùng {GD_TEN[m["ngay"]]} nhưng giai đoạn vẫn là {ten_gd}; tỷ trọng cổ phiếu vẫn theo lần chốt phiên {ngay_chot}: '
+              + (f'đã sang vùng {GD_TEN[m["ngay"]]} nhưng giai đoạn vẫn là {ten_gd}; tỷ trọng cổ phiếu ' + (f"vẫn theo lần chốt phiên {ngay_chot}: " if ngay_chot else "")
                  if cho else f"thị trường {ten_gd}; tỷ trọng cổ phiếu ") + hai + ".")
     # Anh Trung chốt 20/11/2026: lời bình chỉ 3 gạch đầu dòng (Nhiệt kế, Top 5 ngành, link); phần còn lại đã có trên ảnh
     lb.append(f'- Top 5 ngành: {", ".join(r["nganh"] for r in top5)}.')

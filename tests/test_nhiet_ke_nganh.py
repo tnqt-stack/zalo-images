@@ -109,7 +109,7 @@ T1, T2, T3 = "2026-12-11", "2026-12-18", "2026-12-25"
 
 class TyTrong(unittest.TestCase):
     def test_file_cu_so_voi_dong_ke_cuoi_va_theo_weha_la_0_duoi_trung_tinh(self):
-        html, lb = dung(nhiet_ke(diem=41.0, vung=2, tuan=[(T1, 3, 50), (T2, 3, 50), ("2026-12-24", 2, 20)]))
+        html, lb = dung(nhiet_ke(T3, 41.0, 2, [(T1, 3, 50), (T2, 3, 50), (T3, 2, 20)]))
         self.assertIn("Nhiệt kế 41.0 điểm, Thận trọng; tỷ trọng cổ phiếu theo WeHa giảm còn 0%, tham khảo 20%", chu(html))
         self.assertEqual(o_ty_trong(html), "0% theo WeHa 20% tham khảo Theo WeHa giảm 50 điểm %, tham khảo giảm 30 điểm % so với tuần trước.")
         self.assertIn("- Nhiệt kế 41.0 điểm, thị trường Thận trọng; tỷ trọng cổ phiếu theo WeHa giảm còn 0%, tham khảo giảm còn 20%.\n", lb)
@@ -229,6 +229,43 @@ class GiaiDoan(unittest.TestCase):
         self.assertIn("Nhiệt kế 41.0 điểm, vẫn Trung tính; tỷ trọng cổ phiếu theo WeHa giữ 50%", chu(html))
         self.assertIn("tỷ trọng cổ phiếu vẫn theo lần chốt phiên 18/12: theo WeHa giữ ở 50%, bằng mức tham khảo.\n", lb)
 
+    def test_file_cu_giua_tuan_giu_giai_doan_cua_tuan_da_chot(self):
+        # Dạng cũ chưa có sổ chốt: giữa tuần lấy tuần đã chốt gần nhất trong chuỗi, như website. Tham khảo chạy theo từng phiên nên không nói tăng giảm hay theo lần chốt
+        html, lb = dung(nhiet_ke(diem=47.3, vung=3, tuan=[(T1, 2, 20), (T2, 2, 20), ("2026-12-24", 3, 40)]))
+        self.assertIn("Nhiệt kế 47.3 điểm, vẫn Thận trọng; tỷ trọng cổ phiếu theo WeHa 0%, tham khảo 40%", chu(html))
+        self.assertIn("Điểm đã sang vùng Trung tính, chờ chốt ở phiên cuối tuần.", chu(html))
+        self.assertIn("Lịch sử khi thị trường Thận trọng", chu(html))
+        self.assertEqual(o_ty_trong(html), "0% theo WeHa 40% tham khảo")
+        self.assertIn("- Nhiệt kế 47.3 điểm, đã sang vùng Trung tính nhưng giai đoạn vẫn là Thận trọng; tỷ trọng cổ phiếu theo WeHa 0%, tham khảo 40%.\n", lb)
+        html, lb = dung(nhiet_ke(diem=41.0, vung=2, tuan=[(T1, 3, 50), (T2, 3, 50), ("2026-12-24", 2, 20)]))
+        self.assertIn("vẫn Trung tính; tỷ trọng cổ phiếu theo WeHa 20%", chu(html))
+        self.assertIn("giai đoạn vẫn là Trung tính; tỷ trọng cổ phiếu theo WeHa 20%, bằng mức tham khảo.\n", lb)
+
+    def test_file_cu_giua_tuan_diem_chua_qua_moc_van_so_voi_tuan_truoc(self):
+        html, _ = dung(nhiet_ke(diem=41.0, vung=2, tuan=[(T1, 2, 20), (T2, 2, 20), ("2026-12-24", 2, 40)]))
+        self.assertEqual(o_ty_trong(html), "0% theo WeHa 40% tham khảo Theo WeHa không đổi, tham khảo tăng 20 điểm % so với tuần trước.")
+        # Điểm từng lên quá 46 rồi lùi lại dưới 46: vùng của phiên là 3 nhưng tuần đã chốt là 2
+        self.assertIn("Nhiệt kế 45.0 điểm, Thận trọng;", chu(dung(nhiet_ke(diem=45.0, vung=3, tuan=[(T2, 2, 20), ("2026-12-24", 3, 20)]))[0]))
+
+    def test_file_cu_o_phien_cuoi_tuan_lay_vung_cua_phien(self):
+        def ten(phien, gio=None, truoc=T2):
+            raw = nhiet_ke(phien, 47.3, 3, [(truoc, 2, 20), (phien, 3, 20)], moi=dict(generated=gio))
+            return "Trung tính" if "điểm, Trung tính;" in chu(dung(raw)[0]) else "vẫn Thận trọng" if "vẫn Thận trọng;" in chu(dung(raw)[0]) else "?"
+        self.assertEqual(ten(T3), "Trung tính")
+        self.assertEqual(ten(T3, "18:03 25/12/2026"), "Trung tính")
+        self.assertEqual(ten(T3, "17:30 25/12/2026"), "Trung tính")
+        self.assertEqual(ten(T3, "15:30 25/12/2026"), "vẫn Thận trọng")  # dựng trước 17:30 của chính phiên đó: tuần chưa chốt
+        self.assertEqual(ten(T3, "08:00 26/12/2026"), "Trung tính")
+        # Tuần ngắn vì nghỉ lễ: phiên cuối tuần không phải thứ Sáu
+        self.assertEqual(ten("2026-12-31", truoc=T3), "Trung tính")
+        self.assertEqual(ten("2026-12-30", truoc=T3), "vẫn Thận trọng")
+        self.assertEqual(ten("2027-02-03", truoc="2027-01-29"), "Trung tính")
+        self.assertEqual(ten("2027-11-23", truoc="2027-11-19"), "vẫn Thận trọng")  # nghỉ thứ Tư 24/11, còn thứ Năm và thứ Sáu
+
+    def test_file_cu_khong_co_tuan_truoc_dung_thi_lay_vung_cua_phien(self):
+        for tuan in [("2026-12-24", 3, 20)], [(T1, 2, 20), (T2, 2, 20)]:
+            self.assertIn("Nhiệt kế 47.3 điểm, Trung tính;", chu(dung(nhiet_ke(diem=47.3, vung=3, tuan=tuan))[0]), tuan)
+
     def test_giua_tuan_doi_trong_cung_nhom_cung_cho_chot(self):
         for chot, diem, vung, cu, moi in (2, 32.0, 1, "Thận trọng", "Phòng thủ"), (1, 38.0, 2, "Phòng thủ", "Thận trọng"), (4, 78.0, 5, "Tích cực", "Rất tích cực"):
             html, lb = dung(nhiet_ke(diem=diem, vung=vung, chot="2026-12-18", vung_chot=chot))
@@ -309,6 +346,7 @@ class GiaiDoan(unittest.TestCase):
 
     def test_so_hong_thi_dung_ma_5(self):
         self.dung_ma_5(nhiet_ke(moi=dict(zone=6)), "vùng lạ")
+        self.dung_ma_5(nhiet_ke(chot="2026-12-18", vung_chot=3, moi=dict(zone=6)), "vùng lạ, file mới")
         thieu, trong = nhiet_ke(), nhiet_ke()
         thieu["zones"].pop()
         trong["regime_horizons"]["regimes"][2]["h"]["3m"]["hit"] = None
