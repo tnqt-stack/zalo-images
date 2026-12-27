@@ -1,0 +1,151 @@
+{
+  "date": "17/12/2026",
+  "items": [
+    {
+      "ticker": "FPT",
+      "exchange": "HOSE",
+      "price": 47.75,
+      "change": 0.0,
+      "tag": "KQKD",
+      "title": "FPT hoàn thành 94.4% kế hoạch lợi nhuận năm sau 11 tháng",
+      "summary": "Doanh thu 11 tháng đạt 49,911 tỷ đồng, tăng 12%; lợi nhuận trước thuế 11,019 tỷ đồng, tăng 16.1%. Doanh thu dịch vụ AI tăng 61.7%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "GVR",
+      "exchange": "HOSE",
+      "price": 27.9,
+      "change": -1.41,
+      "tag": "KQKD",
+      "title": "GVR ước lãi trước thuế 13,352 tỷ đồng năm 2026",
+      "summary": "Doanh thu hợp nhất ước 44,696 tỷ đồng, tăng 37.8%; lợi nhuận trước thuế ước 13,352 tỷ đồng, vượt 93% kế hoạch. Kế hoạch 2027: lợi nhuận trước thuế 11,349 tỷ đồng.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "CTG",
+      "exchange": "HOSE",
+      "price": 29.6,
+      "change": -0.67,
+      "tag": "Cổ tức",
+      "title": "VietinBank dành hơn 14,100 tỷ đồng chia cổ tức bằng cổ phiếu",
+      "summary": "Trong phương án phân phối lợi nhuận hai năm 2024 và 2025, VietinBank dự kiến dùng hơn 14,119 tỷ đồng để chia cổ tức bằng cổ phiếu.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BID",
+      "exchange": "HOSE",
+      "price": 24.4,
+      "change": -0.61,
+      "tag": "Cổ tức",
+      "title": "BIDV phát hành cổ phiếu trả cổ tức, vốn điều lệ lên 91,754 tỷ đồng",
+      "summary": "BIDV đã phân phối hơn 1.397 tỷ cổ phiếu để trả cổ tức từ lợi nhuận năm 2023, đưa vốn điều lệ sau phát hành lên 91,754 tỷ đồng.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "NVB",
+      "exchange": "HNX",
+      "price": 18.5,
+      "change": 8.82,
+      "tag": "Phát hành",
+      "title": "NCB sắp tăng vốn thêm 33,000 tỷ đồng",
+      "summary": "Nếu phát hành thành công 3.3 tỷ cổ phiếu riêng lẻ, vốn điều lệ NCB tăng hơn gấp đôi, lên gần 62,280 tỷ đồng, đợt tăng vốn lớn nhất từ trước đến nay.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BAB",
+      "exchange": "HNX",
+      "price": 11.4,
+      "change": 9.62,
+      "tag": "Phát hành",
+      "title": "Bac A Bank chào bán 1,481.9 tỷ đồng trái phiếu ra công chúng",
+      "summary": "Bac A Bank chào bán hơn 14.8 triệu trái phiếu ra công chúng, giá 100,000 đồng/trái phiếu, tương ứng giá trị 1,481.9 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "MWG",
+      "exchange": "HOSE",
+      "price": 69.6,
+      "change": -1.14,
+      "tag": "M&A",
+      "title": "CDH Investments mua tối đa 10% cổ phần chuỗi EraBlue tại Indonesia",
+      "summary": "EraBlue phát hành mới cho CDH tối đa 10% vốn, dự kiến hoàn tất quý 1/2027. EraBlue có 404 cửa hàng cuối tháng 11; doanh thu 11 tháng tăng 83%.",
+      "source": "MarketTimes"
+    },
+    {
+      "ticker": "TLG",
+      "exchange": "HOSE",
+      "price": 55.2,
+      "change": -0.18,
+      "tag": "M&A",
+      "title": "Kokuyo chào mua công khai 17.5 triệu cổ phiếu Thiên Long",
+      "summary": "Giá chào mua 75,327 đồng/cổ phiếu, khoảng 1,323 tỷ đồng. Nếu hoàn tất, tỷ lệ sở hữu của nhóm Kokuyo tăng từ 46.82% lên 65.01%.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VIB",
+      "exchange": "HOSE",
+      "price": 13.0,
+      "change": 0.39,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "VIB: cơ cấu cổ đông thay đổi sau loạt giao dịch ngày 9/12",
+      "summary": "Beston và Bellmont báo cáo mua thêm gần 108 triệu cổ phiếu VIB; bà Nguyễn Thùy Nga giảm xuống 19.09 triệu cổ phiếu. Nhóm liên quan nắm 8.876% vốn.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "GAS",
+      "exchange": "HOSE",
+      "price": 70.3,
+      "change": 0.43,
+      "tag": "Dự án/Hợp đồng",
+      "title": "PV GAS nghiên cứu kho cảng LNG 3 triệu tấn/năm tại Hải Phòng",
+      "summary": "Kho cảng LNG công suất khoảng 3 triệu tấn/năm tại Lạch Huyện hoặc đảo Cái Tráp, cấp khí cho nhà máy điện khí quy mô tới 3,200 MW.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "LHG",
+      "exchange": "HOSE",
+      "price": 25.85,
+      "change": 0.98,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Long Hậu khởi công KCN giai đoạn 2 mở rộng, vốn hơn 3,158 tỷ đồng",
+      "summary": "Sáng 17/12, Long Hậu khởi công dự án KCN Long Hậu giai đoạn 2 mở rộng tại xã Cần Giuộc, tỉnh Tây Ninh, vốn đầu tư hơn 3,158 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "KSV",
+      "exchange": "HNX",
+      "price": 94.9,
+      "change": -1.04,
+      "tag": "Cổ tức",
+      "title": "Vimico chốt chi hơn 500 tỷ đồng trả cổ tức bằng tiền mặt",
+      "summary": "Cổ đông Vimico thông qua thay đổi thành viên HĐQT nhiệm kỳ 2025 - 2030 và phương án chi hơn 500 tỷ đồng trả cổ tức bằng tiền mặt.",
+      "source": "FireAnt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Dầu khí",
+      "title": "Giá xăng dầu trong nước đồng loạt giảm từ 15h ngày 17/12",
+      "summary": "Xăng E10 giảm 689 đồng/lít còn 18,044 đồng/lít; dầu điêzen giảm 1,617 đồng/lít còn 22,188 đồng/lít; xăng E5RON92 giảm 586 đồng/lít còn 17,342 đồng/lít.",
+      "source": "Tạp chí Công Thương"
+    },
+    {
+      "sector": "Bất động sản",
+      "title": "Trái phiếu có bảo đảm chiếm 40% phát hành năm 2026, chủ yếu từ bất động sản",
+      "summary": "Từ 01/01 đến 13/11/2026, giá trị phát hành trái phiếu bất động sản đạt 177,700 tỷ đồng, tăng 56% so với cùng kỳ; phần có tài sản bảo đảm là 176,500 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "sector": "Thủy sản",
+      "title": "Xuất khẩu cá ngừ thu gần 902 triệu USD, Mỹ là thị trường lớn nhất",
+      "summary": "Sau giai đoạn trầm lắng đầu năm, ngành cá ngừ Việt Nam lấy lại đà tăng trưởng với kim ngạch xuất khẩu gần 902 triệu USD.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "sector": "Hạt điều",
+      "title": "Nhập khẩu điều từ Campuchia gần 1.85 tỷ USD, tiến sát mức kỷ lục",
+      "summary": "Việt Nam chi gần 1.85 tỷ USD nhập hơn 1 triệu tấn hạt điều từ Campuchia, nhà cung cấp nguyên liệu lớn nhất cho ngành điều.",
+      "source": "Người Quan Sát"
+    }
+  ]
+}

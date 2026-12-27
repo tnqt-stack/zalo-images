@@ -1,0 +1,147 @@
+{
+  "date": "11/12/2026",
+  "items": [
+    {
+      "ticker": "ACB",
+      "exchange": "HOSE",
+      "price": 19.9,
+      "change": 0.0,
+      "tag": "KQKD",
+      "title": "ACB: lợi nhuận trước thuế 9T2026 tăng 3.4%",
+      "summary": "Lợi nhuận trước thuế 9T2026 đạt 16,614 tỷ đồng, tăng 3.4%; tín dụng tăng 11.5%, chi phí dự phòng gần gấp đôi, nợ nhóm 2 tăng 184.5%.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HDB",
+      "exchange": "HOSE",
+      "price": 20.8,
+      "change": 0.73,
+      "tag": "Phát hành",
+      "title": "HDBank trình 2 phương án tăng vốn điều lệ",
+      "summary": "HDBank lấy ý kiến cổ đông về 2 phương án phát hành, chào bán cổ phiếu để tăng vốn thêm gần 10,000 tỷ đồng, lên gần 75,000 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HCM",
+      "exchange": "HOSE",
+      "price": 22.45,
+      "change": -0.66,
+      "tag": "Cổ tức",
+      "title": "HSC tạm ứng cổ tức năm 2026 bằng tiền mặt",
+      "summary": "HSC dự kiến chi khoảng 549 tỷ đồng tạm ứng cổ tức 2026; chốt danh sách cổ đông ngày 29/12, thanh toán dự kiến ngày 20/1/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "MBB",
+      "exchange": "HOSE",
+      "price": 18.15,
+      "change": -1.09,
+      "tag": "Phát hành",
+      "title": "MB hoàn tất chào bán riêng lẻ, vốn điều lệ vượt 102,686 tỷ",
+      "summary": "Viettel, Vietcombank và SCIC chi gần 1,600 tỷ đồng mua thêm 105 triệu cổ phiếu MBB; vốn điều lệ MB nâng lên hơn 102,686 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 31.85,
+      "change": 1.11,
+      "tag": "Cổ tức",
+      "title": "Becamex chuẩn bị chia cổ tức bằng cổ phiếu tỷ lệ 14%",
+      "summary": "Becamex Group sẽ phát hành 144.9 triệu cổ phiếu để trả cổ tức, tương đương 14% tổng số cổ phiếu đang lưu hành.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "NAF",
+      "exchange": "HOSE",
+      "price": 52.1,
+      "change": 0.0,
+      "tag": "Phát hành",
+      "title": "Nafoods thu gần 500 tỷ đồng từ chào bán riêng lẻ",
+      "summary": "Nafoods hoàn tất chào bán cổ phiếu riêng lẻ cho hai nhà đầu tư, thu về gần 500 tỷ đồng; dự kiến góp thêm 250 tỷ đồng vào hai công ty con.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VHM",
+      "exchange": "HOSE",
+      "price": 54.9,
+      "change": -0.18,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Vinhomes Global Centre được tăng vốn đầu tư lên 1.22 triệu tỷ",
+      "summary": "Hà Nội chấp thuận nâng vốn đầu tư Khu đô thị Trung tâm thể thao Quốc tế từ 925,000 tỷ lên hơn 1.22 triệu tỷ đồng; quy mô mở rộng lên 9,139ha.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "VIC",
+      "exchange": "HOSE",
+      "price": 247.5,
+      "change": 0.0,
+      "tag": "M&A",
+      "title": "Smart & Green Trans nâng sở hữu tại GSM VN Holding lên 45%",
+      "summary": "Smart & Green Trans Limited nâng tỷ lệ sở hữu tại GSM VN Holding từ gần 41.9% lên 45%, tương ứng hơn 26,051 tỷ đồng theo mệnh giá.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "NKG",
+      "exchange": "HOSE",
+      "price": 10.7,
+      "change": -1.38,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Con gái Chủ tịch Nam Kim mua xong 5 triệu cổ phiếu NKG",
+      "summary": "Bà Hồ Uyển Nhi mua 5 triệu cổ phiếu NKG từ 18/11 đến 10/12/2026, nâng tỷ lệ sở hữu lên 1.02%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "BID",
+      "exchange": "HOSE",
+      "price": 24.5,
+      "change": -1.01,
+      "tag": "Phát hành",
+      "title": "BIDV chào bán 8,000 tỷ đồng trái phiếu ra công chúng",
+      "summary": "Đợt đầu trong kế hoạch phát hành tổng cộng 200 triệu trái phiếu ra công chúng của BIDV, kỳ hạn lên tới 8 năm.",
+      "source": "Người quan sát"
+    },
+    {
+      "ticker": "LPB",
+      "exchange": "HOSE",
+      "price": 32.9,
+      "change": -1.5,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "LPBank: 104 triệu cổ phiếu giao dịch thỏa thuận",
+      "summary": "Phiên 11/12, hơn 104 triệu cổ phiếu LPB được giao dịch thỏa thuận, trị giá gần 3,254 tỷ đồng, tương đương 31,200 đồng/cổ phiếu.",
+      "source": "Vietstock"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Bất động sản",
+      "title": "Thủ Thiêm: đấu giá thành công 3,790 căn hộ",
+      "summary": "3,790 căn hộ tái định cư Thủ Thiêm trúng đấu giá hơn 18,313 tỷ đồng, gấp 2.08 lần giá khởi điểm năm 2017.",
+      "source": "Nhà Đầu Tư"
+    },
+    {
+      "sector": "Ngân hàng",
+      "title": "Ngân hàng hút hơn 38,000 tỷ đồng trái phiếu tháng 11",
+      "summary": "Các ngân hàng huy động hơn 38,000 tỷ đồng qua trái phiếu trong tháng 11/2026, lãi suất bình quân 9.2%.",
+      "source": "Vietnambiz"
+    },
+    {
+      "sector": "Thủy sản",
+      "title": "Xuất khẩu tôm gần 4.61 tỷ USD",
+      "summary": "Xuất khẩu tôm cán mốc gần 4.61 tỷ USD; thuế quan và giá thành gây sức ép lên biên lợi nhuận ngành.",
+      "source": "Thời báo Ngân hàng"
+    },
+    {
+      "sector": "Nhựa",
+      "title": "Điều tra chống bán phá giá PET từ Trung Quốc",
+      "summary": "Bộ Công Thương ra quyết định điều tra chống bán phá giá một số sản phẩm PET xuất xứ Trung Quốc (vụ việc AD26).",
+      "source": "Cục Phòng vệ thương mại"
+    },
+    {
+      "sector": "Hóa chất",
+      "title": "Giá xút Trung Quốc tăng 3.9% lên 590 CNY/tấn",
+      "summary": "Giá xút (NaOH) giao ngay tại Trung Quốc đạt 590 CNY/tấn, tăng 3.9% so với phiên trước, cao nhất một tháng.",
+      "source": "WiData"
+    }
+  ]
+}

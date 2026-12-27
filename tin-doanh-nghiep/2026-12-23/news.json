@@ -1,0 +1,165 @@
+{
+  "date": "23/12/2026",
+  "items": [
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 45.0,
+      "change": -0.88,
+      "tag": "Cổ tức",
+      "title": "Vietcombank dự kiến chia cổ tức bằng cổ phiếu",
+      "summary": "Dự kiến dùng gần 20,540 tỷ đồng lợi nhuận còn lại để chia cổ tức bằng cổ phiếu, nằm trong phương án phân phối gần 68,000 tỷ đồng lợi nhuận năm 2024–2025.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VSC",
+      "exchange": "HOSE",
+      "price": 10.9,
+      "change": -4.39,
+      "tag": "Phát hành",
+      "title": "Viconship sắp phát hành gần 206 triệu cổ phiếu",
+      "summary": "Viconship dự kiến phát hành gần 206 triệu cổ phiếu, huy động gần 1,900 tỷ đồng để trả nợ và đóng tàu.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "HDB",
+      "exchange": "HOSE",
+      "price": 20.15,
+      "change": -0.25,
+      "tag": "Phát hành",
+      "title": "HDBank chuyển đổi 165 triệu USD trái phiếu thành vốn",
+      "summary": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần nhằm tăng cường nội lực tài chính.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "LPB",
+      "exchange": "HOSE",
+      "price": 32.2,
+      "change": -0.77,
+      "tag": "Phát hành",
+      "title": "LPBank chốt quyền lấy ý kiến cổ đông về tăng vốn",
+      "summary": "Ngày 22/12 công bố nghị quyết lấy ý kiến cổ đông bằng văn bản về phương án tăng vốn điều lệ; ngày giao dịch không hưởng quyền là 06/01/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "DXG",
+      "exchange": "HOSE",
+      "price": 9.66,
+      "change": 1.9,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Ông Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu DXG",
+      "summary": "Ông Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu DXG, dự chi gần 190 tỷ đồng, khi giá cổ phiếu đang dưới mệnh giá.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "DIG",
+      "exchange": "HOSE",
+      "price": 8.44,
+      "change": 0.0,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch DIG hoàn tất mua cổ phiếu, nâng sở hữu lên 4.59%",
+      "summary": "Ông Nguyễn Hùng Cường, Chủ tịch HĐQT, hoàn tất mua vào cổ phiếu DIG trong tháng 12/2026, nâng tỷ lệ sở hữu lên 4.59%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "NLG",
+      "exchange": "HOSE",
+      "price": 18.25,
+      "change": 0.27,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch Nam Long đăng ký mua thêm 1 triệu cổ phiếu",
+      "summary": "Ông Nguyễn Xuân Quang đăng ký mua thêm 1 triệu cổ phiếu NLG đến cuối tháng 1/2027, dự kiến nâng sở hữu lên 8.07% vốn.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "MSB",
+      "exchange": "HOSE",
+      "price": 16.0,
+      "change": 0.0,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Lãnh đạo MSB và người liên quan đăng ký bán cổ phiếu",
+      "summary": "Hai Phó Tổng Giám đốc và người thân một thành viên HĐQT đăng ký bán tổng cộng gần 2.81 triệu cổ phiếu từ cuối 12/2026 đến đầu 1/2027.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HPG",
+      "exchange": "HOSE",
+      "price": 18.9,
+      "change": -1.82,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Hòa Phát sắp khởi công 2 tòa tháp 28 tầng tại Hà Nội",
+      "summary": "Hai tòa tháp cao 28 tầng tại Hà Nội, tổng vốn đầu tư 4,000 tỷ đồng, cung cấp 1,040 căn hộ chung cư cao cấp khi hoàn thành.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "BCE",
+      "exchange": "HOSE",
+      "price": 5.0,
+      "change": -5.66,
+      "tag": "KQKD",
+      "title": "BCE hạ 55% mục tiêu lợi nhuận, giảm cổ tức dự kiến 2026",
+      "summary": "Bình Dương Construction điều chỉnh giảm 55% mục tiêu lợi nhuận và giảm mức cổ tức dự kiến cho năm 2026.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "PAT",
+      "exchange": "HOSE",
+      "price": 72.5,
+      "change": 1.4,
+      "tag": "KQKD",
+      "title": "Phốt pho Apatit: lãi quý 3 giảm 46%, tạm ứng cổ tức 60%",
+      "summary": "Lợi nhuận quý 3 giảm 46%, công ty vẫn tạm ứng cổ tức với tỷ lệ 60%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "TCB",
+      "exchange": "HOSE",
+      "price": 19.15,
+      "change": -1.29,
+      "tag": "Phát hành",
+      "title": "Techcombank huy động 500 tỷ đồng trái phiếu",
+      "summary": "Techcombank huy động thành công 500 tỷ đồng qua lô trái phiếu TCBL12626, kỳ hạn 36 tháng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "ABB",
+      "exchange": "UPCOM",
+      "price": 15.2,
+      "change": 2.7,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Tổng Giám đốc ABBank đăng ký mua hơn 1.21 triệu cổ phiếu",
+      "summary": "Ông Lê Mạnh Hùng đăng ký mua hơn 1.21 triệu cổ phiếu ABB qua thực hiện quyền mua, thời gian 24/12/2026–15/01/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "PDR",
+      "exchange": "HOSE",
+      "price": 9.93,
+      "change": -0.5,
+      "tag": "M&A",
+      "title": "Đà Nẵng duyệt giá đất hơn 88 triệu/m2 dự án PDR muốn mua",
+      "summary": "Khu đất 8,845.3 m2 trên đường Như Nguyệt, giá đất cao hơn 27% mức bình quân quy hoạch cũ; PDR có kế hoạch mua 99% vốn chủ đầu tư.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "SGR",
+      "exchange": "HOSE",
+      "price": 8.0,
+      "change": 4.17,
+      "tag": "Nhân sự",
+      "title": "Hai Phó Tổng Giám đốc Saigonres cùng xin từ nhiệm",
+      "summary": "Saigonres nhận đơn từ nhiệm của hai Phó Tổng Giám đốc Trần Thị Ga và Thái Quốc Dương, nghỉ từ ngày 01/01/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "DXS",
+      "exchange": "HOSE",
+      "price": 3.96,
+      "change": 1.02,
+      "tag": "M&A",
+      "title": "Đất Xanh Services tái cấu trúc vốn, rót 276 tỷ vào Tiptek",
+      "summary": "Chuyển 23.69 triệu cổ phần tại Đất Xanh Miền Bắc và Cara Group sang Tiptek, trị giá gần 276 tỷ đồng; vốn Tiptek tăng từ 6 lên 282 tỷ đồng.",
+      "source": "Vietstock"
+    }
+  ]
+}

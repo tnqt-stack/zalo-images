@@ -1,0 +1,151 @@
+{
+  "date": "22/12/2026",
+  "items": [
+    {
+      "ticker": "MSN",
+      "exchange": "HOSE",
+      "price": 63.1,
+      "change": 0.16,
+      "tag": "KQKD",
+      "title": "Masan báo lãi sau thuế 13,306 tỷ đồng 11 tháng",
+      "summary": "11 tháng 2026: doanh thu thuần 112,783 tỷ đồng, tăng 54%; lợi nhuận sau thuế 13,306 tỷ đồng, gấp 2.1 lần cùng kỳ, đạt 116–133% kế hoạch điều chỉnh.",
+      "source": "Tin nhanh chứng khoán"
+    },
+    {
+      "ticker": "GAS",
+      "exchange": "HOSE",
+      "price": 70.7,
+      "change": 1.58,
+      "tag": "KQKD",
+      "title": "PV GAS ước lãi trước thuế 2026 tăng 57%",
+      "summary": "Năm 2026 ước doanh thu hợp nhất 175,700 tỷ đồng, tăng 29%; lợi nhuận trước thuế 22,600 tỷ đồng, tăng 57%. Các chỉ tiêu vượt kế hoạch 24–126%.",
+      "source": "Người quan sát"
+    },
+    {
+      "ticker": "VGC",
+      "exchange": "HOSE",
+      "price": 38.2,
+      "change": 1.87,
+      "tag": "KQKD",
+      "title": "Viglacera công bố kế hoạch kinh doanh năm 2027",
+      "summary": "Kế hoạch 2027: doanh thu 16,330 tỷ đồng, lợi nhuận trước thuế 2,150 tỷ đồng, lần lượt tăng 6.7% và 18.1% so với kế hoạch năm 2026.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "GEE",
+      "exchange": "HOSE",
+      "price": 62.0,
+      "change": 0.0,
+      "tag": "Cổ tức",
+      "title": "Gelex Industries tạm ứng cổ tức đợt 3/2026 tỷ lệ 5%",
+      "summary": "Tạm ứng cổ tức bằng tiền mặt 5% (500 đồng/cp), chi hơn 320 tỷ đồng. Ngày giao dịch không hưởng quyền là 29/12/2026.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VHM",
+      "exchange": "HOSE",
+      "price": 53.4,
+      "change": 0.0,
+      "tag": "Phát hành",
+      "title": "Vinhomes hoàn tất phát hành lô trái phiếu 9,000 tỷ đồng",
+      "summary": "Lô trái phiếu VHML12621 trị giá 9,000 tỷ đồng, lãi suất 11.5%/năm, dự kiến đáo hạn vào tháng 12/2028.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "KLB",
+      "exchange": "HOSE",
+      "price": 25.9,
+      "change": 5.71,
+      "tag": "Phát hành",
+      "title": "KienlongBank thông qua phát hành tối đa 2,000 tỷ trái phiếu",
+      "summary": "Trái phiếu riêng lẻ tăng vốn cấp 2, phát hành từ quý IV/2026 đến hết quý IV/2027, kỳ hạn 5–10 năm.",
+      "source": "Người quan sát"
+    },
+    {
+      "ticker": "HDB",
+      "exchange": "HOSE",
+      "price": 20.2,
+      "change": -0.25,
+      "tag": "Khác",
+      "title": "HDBank lập ngân hàng mới HDBank Global",
+      "summary": "HĐQT thông qua phương án góp vốn thành lập ngân hàng thương mại 100% vốn trong nước tại Trung tâm Tài chính quốc tế Việt Nam, vốn điều lệ 3,000 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "CTR",
+      "exchange": "HOSE",
+      "price": 57.0,
+      "change": -1.38,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Viettel Construction đề xuất 6 gói thầu 17,300 tỷ đồng",
+      "summary": "CTR tham gia 6 gói thầu dịch vụ cho Tập đoàn Viettel giai đoạn 2027–2029, tổng giá trị đề xuất gần 17,300 tỷ đồng. Mục tiêu doanh thu 2027: 18,700 tỷ đồng.",
+      "source": "Người quan sát"
+    },
+    {
+      "ticker": "FPT",
+      "exchange": "HOSE",
+      "price": 47.8,
+      "change": 1.59,
+      "tag": "Dự án/Hợp đồng",
+      "title": "FPT hợp tác Pasqal triển khai máy tính lượng tử",
+      "summary": "Thỏa thuận 7 năm: FPT mua và triển khai QPU Pasqal Orion Gamma 140 qubit tại FPT AI Factory, dự kiến vận hành năm 2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VIB",
+      "exchange": "HOSE",
+      "price": 13.05,
+      "change": -0.38,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Bà Nguyễn Thùy Nga bán hơn 96.6 triệu cổ phiếu VIB",
+      "summary": "Theo báo cáo ngày 9/12, bà Nga giảm sở hữu từ 115.7 triệu xuống 19.1 triệu cp (0.511%). Beston và Bellmont mua thêm gần 108 triệu cp.",
+      "source": "Người quan sát"
+    },
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 45.4,
+      "change": 0.22,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Hai lãnh đạo Vietcombank đăng ký mua cổ phiếu VCB",
+      "summary": "Tổng giám đốc Lê Quang Vinh đăng ký mua 19,000 cp (24–25/12); Phó TGĐ Nguyễn Thị Hồng Vân dự kiến nâng sở hữu lên 220,000 cp.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VIC",
+      "exchange": "HOSE",
+      "price": 243.5,
+      "change": 0.0,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Vingroup đề nghị mua điện từ Nhơn Trạch 3 và 4",
+      "summary": "Vingroup đề nghị PV Power bán trực tiếp khoảng 550MW công suất từ hai nhà máy Nhơn Trạch 3 và 4, phục vụ các dự án tại Cần Giờ, TP.HCM.",
+      "source": "Người quan sát"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Dầu khí",
+      "title": "Dung Quất, Nghi Sơn ước sản xuất 16.42 triệu tấn xăng dầu",
+      "summary": "Hai nhà máy lọc dầu ước sản xuất 16.42 triệu tấn xăng dầu năm 2026, bằng 62.1% tổng nguồn cung cả nước.",
+      "source": "Người quan sát"
+    },
+    {
+      "sector": "Dầu thô",
+      "title": "Giá dầu giảm nhẹ khi nguồn cung từ Trung Đông tăng",
+      "summary": "Dầu Brent giảm 0.29% xuống 90.35 USD/thùng; dầu WTI giảm 0.18% xuống 81.52 USD/thùng.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Nông sản",
+      "title": "MXV-Index tăng phiên thứ 4 liên tiếp, đậu tương lập đỉnh 2 tháng",
+      "summary": "Phiên 21/12, 6 trên 7 mặt hàng nông sản tăng giá; MXV-Index tăng 0.3%, đóng cửa ở 2,513 điểm.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Lúa gạo",
+      "title": "Năm 2027 dự kiến có hơn 8.2 triệu tấn gạo phục vụ xuất khẩu",
+      "summary": "Sau cân đối nhu cầu trong nước, lượng gạo hàng hóa có thể xuất khẩu đạt 8.229 triệu tấn, trong đó gạo chất lượng cao và gạo thơm chiếm 75%.",
+      "source": "FireAnt"
+    }
+  ]
+}

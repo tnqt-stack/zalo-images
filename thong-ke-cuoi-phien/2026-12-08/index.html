@@ -1,0 +1,180 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Thống kê cuối phiên 08/12/2026</title><style>@font-face{font-family:Inter;src:url(../assets/fonts/Inter.ttf);font-weight:100 900}
+@font-face{font-family:Lora;src:url(../assets/fonts/Lora.ttf);font-weight:400 700}
+:root{--navy:#171F38;--navy-raised:#2A3655;--navy-track:#485578;--gold:#A56B20;--gold-strong:#87540F;--gold-light:#FFD089;--gold-fill:#FFF1D9;--accent:#5944C5;--accent-soft:#EDE9FF;--accent-on-dark:#B6A5FF;--accent-mark:#B6A5FF;--hero-gradient:linear-gradient(148deg,#293761,#171F38 72%);
+--surface-page:#F5F7FC;--surface:#FFFFFF;--surface-soft:#EDF1F9;--text:#19243B;--text-2:#52617B;--text-muted:#62728D;--border:#DCE3F0;--on-dark:#F1F4FB;--on-dark-2:#C1CBE2;
+--up:#5944C5;--down:#AB342D;--up-bg:#EDE9FF;--down-bg:#FAE1DF;--neutral-bg:#FFF1D9;--up-strong:#5944C5;--down-strong:#AB342D;--neutral-strong:#87540F;--up-on-dark:#C9BDFF;--down-on-dark:#F8A39A;--up-bar:#7B66E0;--down-bar:#D65B59;
+--zone-up-fill:rgba(89,68,197,.19);--zone-down-fill:rgba(214,91,89,.17);--ink:#19243B;--hero-bg:#171F38;--footer-bg:#171F38;--s4:#8D9AB3;--hm-flat:#DCE3F0;--hm-up-max:#5944C5;--hm-down-max:#AB342D;
+--font-sans:"Inter",sans-serif;--font-serif:"Lora",serif;--shadow-card:0 0 0 2px var(--border)}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-sans);font-size:26px;line-height:1.45;color:var(--text);background:var(--surface-page);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.canvas{width:2400px;padding:40px 40px 0}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:4px solid var(--ink)}
+.top img{height:76px}
+.meta{display:flex;flex-direction:column;align-items:flex-end;font-size:24px;color:var(--text-2);line-height:1.3}
+.meta b{color:var(--ink);font-size:28px}
+.tag{font-size:22px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.h1{font-family:var(--font-serif);font-variant-numeric:normal;word-spacing:-.08em;font-size:62px;font-weight:700;line-height:1.2;color:var(--ink);margin:8px 0 14px}
+.h1 mark{background:linear-gradient(transparent 62%,var(--accent-mark) 62%);color:inherit}
+.band{background:var(--ink);color:var(--on-dark);border-radius:10px;padding:10px 22px;margin-top:24px;font-size:24px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kick{font-size:23px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-top:14px}
+.lede{font-size:29px;line-height:1.45;color:var(--text-2);margin-bottom:24px}.lede b{color:var(--ink)}
+.kpi{display:grid;grid-template-columns:1.32fr 1fr 1fr 1fr;gap:16px}
+.card-hero{background:var(--hero-gradient);box-shadow:inset 0 0 0 2px var(--navy-track);color:var(--on-dark);border-radius:32px;padding:22px 32px}
+.eyebrow{font-size:22px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-on-dark)}
+.display-score{font-family:var(--font-serif);font-size:88px;font-variant-numeric:lining-nums proportional-nums;font-weight:700;line-height:1.1;letter-spacing:-.01em;margin-top:2px}
+.hrow{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
+.chg{font-weight:600;white-space:nowrap}.chg.up{color:var(--up)}.chg.down{color:var(--down)}.chg.flat{color:var(--text-2)}
+.card-hero .chg.up{color:var(--up-on-dark)}.card-hero .chg.down{color:var(--down-on-dark)}
+.chg.big{font-size:34px}
+.badge{padding:6px 16px;border-radius:16px;font-size:23px;font-weight:600}
+.b-up{background:var(--up-bg);color:var(--up-strong)}.b-down{background:var(--down-bg);color:var(--down-strong)}.b-mid{background:var(--neutral-bg);color:var(--neutral-strong)}
+.how-to-read{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:26px;line-height:1.45;color:var(--text-2)}
+.card-hero .how-to-read{border-top-color:var(--navy-track);color:var(--on-dark-2)}.card-hero .how-to-read b{color:var(--on-dark)}
+.how-to-read b{color:var(--ink)}
+.stat-tile{background:var(--surface);border-radius:32px;box-shadow:var(--shadow-card);padding:22px 28px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.stat-label,.stat-sub{font-size:23px;color:var(--text-2);line-height:1.3}
+.stat-value{font-family:var(--font-serif);font-variant-numeric:lining-nums proportional-nums;font-size:62px;font-weight:700;line-height:1.15;color:var(--ink)}
+.stat-value.down{color:var(--down)}.stat-value.up{color:var(--up)}
+.unit{font-family:var(--font-sans);font-size:23px;font-weight:500;color:var(--text-2);margin-left:8px}
+.sh{font-size:36px;font-weight:700;line-height:1.3;color:var(--ink);margin-top:28px;padding-top:22px;border-top:1px solid var(--border)}
+.sh em{font-family:var(--font-serif);font-style:normal;font-variant-numeric:lining-nums;color:var(--accent);margin-right:14px}
+.sub{font-size:25px;color:var(--text-2);margin:2px 0 12px}
+.card{background:var(--surface);border-radius:32px;box-shadow:var(--shadow-card);padding:16px}
+svg{display:block}
+.ax{font:22px var(--font-sans);fill:var(--text-muted)}
+.note{font:500 24px var(--font-sans);fill:var(--text-2)}
+.lab{font:700 24px var(--font-sans)}
+.liq{display:grid;grid-template-columns:1.06fr 1fr;gap:10px 32px;padding:20px 24px}.lrs{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-content:center}
+.lc{min-width:0}
+.lg{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:22px;color:var(--text-2)}
+.lg span{display:inline-flex;align-items:center;gap:8px}
+.lg i{width:26px;height:6px;border-radius:3px;display:inline-block}
+.lg i.dash{background:repeating-linear-gradient(90deg,var(--s4) 0 8px,transparent 8px 13px)}
+.cap{font-size:22px;color:var(--text-2);margin-top:4px}
+.ct{font-size:26px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.cmp{display:grid;grid-template-columns:1fr auto 110px;column-gap:10px;align-items:baseline;font-size:26px;margin-bottom:10px}
+.cl{color:var(--text-2)}.cv{font-weight:700;color:var(--ink)}.cc{text-align:right;font-size:22px}
+.cb{grid-column:1/-1;height:10px;border-radius:5px;background:var(--surface-soft);margin-top:3px;overflow:hidden}
+.cb i{display:block;height:100%;border-radius:5px}
+.fn{font-size:24px;color:var(--text-2)}
+.wide{grid-column:1/-1;margin-top:2px}
+.heat{position:relative;overflow:hidden;border-radius:12px;background:var(--ink)}
+.hg{position:absolute;outline:2px solid var(--ink);outline-offset:-1px;overflow:hidden}
+.hl{position:absolute;left:0;top:0;right:0;height:34px;padding:0 10px;background:var(--ink);color:var(--on-dark);font-size:22px;line-height:34px;font-weight:600;white-space:nowrap;overflow:hidden}
+.ht{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;line-height:1.08;outline:1px solid var(--surface);outline-offset:-.5px;color:var(--text);overflow:hidden}
+.ht small{font-weight:600}.ht.row{flex-direction:row;gap:8px}
+.h3u{background:var(--hm-up-max);color:#fff}.h2u{background:color-mix(in srgb,var(--hm-up-max) 50%,var(--up-bg));color:var(--text)}.h1u{background:var(--up-bg)}
+.h0{background:var(--neutral-bg)}
+.h1d{background:var(--down-bg)}.h2d{background:color-mix(in srgb,var(--hm-down-max) 50%,var(--down-bg));color:var(--text)}.h3d{background:var(--hm-down-max);color:#fff}
+.scale{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:22px;color:var(--text-2)}
+.scale i{width:56px;height:16px;border-radius:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two .card{padding:20px}
+.stack{display:flex;height:34px;border-radius:10px;overflow:hidden;margin-top:4px}
+.sl{display:flex;justify-content:space-between;font-size:25px;margin:8px 0 6px}.nt{color:var(--neutral-strong);font-weight:600}
+.ln{font-size:26px;line-height:1.4;color:var(--text-2);padding:10px 0;border-top:1px solid var(--border)}.ln b{color:var(--ink)}
+.ln b.chg.up{color:var(--up)}.ln b.chg.down{color:var(--down)}
+.rest{margin-top:6px}
+.ctr{display:grid;grid-template-columns:84px 1fr 100px;align-items:center;font-size:27px;line-height:1.5}
+.sy{font-weight:600;color:var(--ink)}.nv{text-align:right}
+.tr{position:relative;height:20px;display:block}.tr i{position:absolute;top:0;bottom:0;border-radius:3px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:24px;background:var(--footer-bg);color:var(--on-dark-2);font-size:22px;line-height:1.4;margin:28px -40px 0;padding:22px 40px}
+.foot b{color:var(--on-dark)}.foot .r{max-width:860px;text-align:right}
+.ct{font-size:28px}.stat-label,.stat-sub{font-size:25px}
+
+.top{border-bottom:2px solid var(--border)}
+.top img{height:84px}
+.brand{display:flex;flex-direction:column;gap:4px}
+.brand b{font-family:var(--font-serif);font-variant-numeric:normal;word-spacing:-.04em;font-size:46px;font-weight:700;line-height:1.1;color:var(--ink)}
+.brand span{font-size:25px;color:var(--text-2)}
+.band{background:var(--hero-bg)}
+.card,.stat-tile{border-radius:32px}
+.two .card{display:flex;flex-direction:column}
+.ct2{font-size:25px;font-weight:600;color:var(--text-2);margin-bottom:8px}
+.liq2 .lrs{grid-template-columns:1fr 1fr;gap:32px;margin-top:6px}
+.liq2 .how-to-read{margin-top:auto}
+.ctr{grid-template-columns:96px 1fr 110px;font-size:28px;line-height:1.6}
+.wide-card{padding:24px 28px}
+.wide-card .lns{display:block}
+.hm{display:grid;grid-template-columns:repeat(10,1fr);gap:10px}
+.hc{border-radius:16px;padding:14px 6px 12px;text-align:center;color:var(--text);line-height:1.15}
+.hc b{display:block;font-size:38px;font-weight:700}
+.hc span{display:block;font-size:30px;font-weight:600;margin-top:2px}
+.hm-leg{display:flex;align-items:center;gap:28px;margin-top:16px;font-size:24px;color:var(--text-2)}
+.hm-leg span{display:inline-flex;align-items:center;gap:10px}
+.hm-leg i{width:26px;height:26px;border-radius:6px;display:inline-block}
+.hm-leg em{font-style:normal;margin-left:auto}
+.hm-note{font-size:24px;color:var(--text-2);margin-top:8px}
+
+/* ===== WeHa bản sáng (19/11/2026): biến dùng trong build.py ===== */
+:root{--lab-bg:#19243B;--lab-fg:#FFFFFF;--dot-ring:#FFFFFF;--hm-flat:#EDF1F9}
+.band{background:var(--hero-gradient);box-shadow:inset 0 0 0 2px var(--navy-track)}
+
+/* ===== Lần 2: nâng chữ nhỏ ~0,5–1 cỡ, bớt khoảng trống để giữ tỷ lệ ===== */
+body{font-size:28px}
+.brand span{font-size:28px}
+.band{font-size:26px;margin-top:18px;padding:8px 22px}
+.kick{font-size:25px;margin-top:10px}
+.h1{margin:4px 0 10px}
+.lede{font-size:31px;margin-bottom:18px}
+.eyebrow{font-size:25px}
+.badge{font-size:26px;padding:5px 16px}
+.stat-label,.stat-sub{font-size:28px}
+.unit{font-size:26px}
+.sh{margin-top:18px;padding-top:14px}
+.sub{font-size:28px;margin:0 0 10px}
+.ax{font-size:26px}
+.note{font-size:26px}
+.lab{font-size:28px}
+.how-to-read{font-size:29px;margin-top:10px;padding-top:10px}
+.fn{font-size:27px}
+.ct{font-size:30px;margin-bottom:8px}
+.ct2{font-size:28px;margin-bottom:6px}
+.cmp{font-size:30px;grid-template-columns:1fr auto 124px;margin-bottom:8px}
+.cc{font-size:26px}
+.ctr{grid-template-columns:110px 1fr 124px;font-size:31px;line-height:1.5}
+.ln{font-size:30px;padding:8px 0}
+.sl{font-size:28px;margin:6px 0 4px}
+.wide-card{padding:20px 28px}
+.hm{gap:8px}
+.hc{padding:10px 4px 9px}
+.hc span{font-size:34px}
+.hm-leg{font-size:27px;margin-top:12px}
+.hm-note{font-size:27px;margin-top:6px}
+.foot{font-size:26px;margin-top:22px;padding:18px 40px}
+.foot .r{max-width:1150px}
+
+.band+.h1{margin-top:22px}
+/* ===== Lần 3: biểu đồ 01, thanh khoản, kéo/đè, độ rộng to thêm ~15% ===== */
+.ax{font-size:31px}
+.note{font-size:30px}
+.lab{font-size:33px}
+.ct{font-size:34px}
+.ct2{font-size:32px}
+.cmp{font-size:35px;grid-template-columns:1fr auto 140px}
+.cc{font-size:30px}
+.fn{font-size:30px}
+.ctr{grid-template-columns:130px 1fr 140px;font-size:36px}
+.ln{font-size:35px}
+.sl{font-size:33px}
+/* ===== Lần 4: tiêu đề mục 01–04 và chân ảnh to hơn ===== */
+.sh{font-size:44px}
+.sub{font-size:31px}
+.foot>div:first-child{font-size:32px;flex:none}
+.foot .r{max-width:none;flex:1}
+
+/* Thẻ giờ + màu theo bản (thử 27/11/2026) */
+.top .tr{display:flex;align-items:center;gap:28px}
+.clock{display:flex;align-items:center;gap:16px;background:var(--hero-bg);color:#fff;border-radius:22px;padding:10px 26px 10px 24px}
+.clock b{font-family:var(--font-serif);font-variant-numeric:lining-nums proportional-nums;font-size:76px;font-weight:700;line-height:1}
+.clock span{font-size:26px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--clock-label,#B6A5FF);max-width:5.2em;line-height:1.15}
+.band{font-size:28px;padding:12px 24px}
+.mid{--hero-bg:#8A4807;--hero-gradient:linear-gradient(148deg,#934C08,#723A05 72%);--navy-track:#C98536;--ink-band:#8A4807;--clock-label:#FFE2B8;--accent-on-dark:#FFE2B8;--up-on-dark:#E6E0FF;--down-on-dark:#FFD0CA;--on-dark-2:#FBE6CC}
+.mid .band{background:var(--ink-band)}
+</style>
+<main class="canvas"><header class="top"><div class="brand"><b>WeHa - Wealth and Happiness</b><span>08/12/2026</span></div><img src="../assets/logo.png" alt="WeHa"></header>
+<div class="band">Thống kê cuối phiên · Đóng cửa · 15:00</div><h1 class="h1">VN-Index 1,642.96 điểm</h1>
+<section class="kpi"><div class="card-hero"><div class="eyebrow">So với tham chiếu</div><div class="display-score">−14.84</div><div class="hrow">−0.90%</div></div><div class="stat-tile"><div class="stat-label">Tham chiếu</div><div class="stat-value">1,657.80<span class="unit">điểm</span></div></div><div class="stat-tile"><div class="stat-label">Thấp nhất</div><div class="stat-value">1,636.17<span class="unit">điểm</span></div></div><div class="stat-tile"><div class="stat-label">Cao nhất</div><div class="stat-value">1,665.49<span class="unit">điểm</span></div></div><div class="stat-tile"><div class="stat-label">VN30</div><div class="stat-value">1,749.72<span class="unit">điểm</span></div></div><div class="stat-tile"><div class="stat-label">VN30F 12/2026</div><div class="stat-value">1,749.9<span class="unit">điểm</span></div></div><div class="stat-tile"><div class="stat-label">Giá trị khớp lệnh</div><div class="stat-value">10,720.2<span class="unit">tỷ đồng</span></div></div><div class="stat-tile"><div class="stat-label">Giá trị thỏa thuận</div><div class="stat-value">10,083.5<span class="unit">tỷ đồng</span></div></div><div class="stat-tile"><div class="stat-label">Khớp lệnh phiên trước</div><div class="stat-value">8,015.5<span class="unit">tỷ đồng</span></div></div><div class="stat-tile"><div class="stat-label">Tổng giá trị giao dịch</div><div class="stat-value">20,803.7<span class="unit">tỷ đồng</span></div></div><div class="stat-tile"><div class="stat-label">Tổng giá trị phiên trước</div><div class="stat-value">14,069.2<span class="unit">tỷ đồng</span></div></div></section>
+<h2 class="sh">Diễn biến VN-Index</h2><p class="sub">Mẫu 5 phút · đường đứt là tham chiếu 1,657.80 điểm</p>
+<div class="card"><svg viewBox="0 0 2270 310" role="img" aria-label="VN-Index trong phiên"><line x1="90" x2="2190" y1="236.38284776364378" y2="236.38284776364378" stroke="var(--border)"/><line x1="90" x2="2190" y1="61.10997127615909" y2="61.10997127615909" stroke="var(--border)"/><line x1="90" x2="2190" y1="43.61715223635622" y2="43.61715223635622" stroke="var(--border)"/><line x1="90" x2="2190" y1="61.10997127615909" y2="61.10997127615909" stroke="var(--gold)" stroke-dasharray="10 8"/><circle cx="90.0" cy="70.33032416905971" r="3.5" fill="var(--ink)"/><text x="90.0" y="292" text-anchor="middle" class="ax">09:15</text><line x1="90.0" y1="70.33032416905971" x2="121.81818181818181" y2="43.61715223635622" stroke="var(--ink)" stroke-width="4"/><circle cx="121.81818181818181" cy="43.61715223635622" r="3.5" fill="var(--ink)"/><line x1="121.81818181818181" y1="43.61715223635622" x2="153.63636363636363" y2="52.320475995075924" stroke="var(--ink)" stroke-width="4"/><circle cx="153.63636363636363" cy="52.320475995075924" r="3.5" fill="var(--ink)"/><line x1="153.63636363636363" y1="52.320475995075924" x2="185.45454545454544" y2="81.61879359868587" stroke="var(--ink)" stroke-width="4"/><circle cx="185.45454545454544" cy="81.61879359868587" r="3.5" fill="var(--ink)"/><line x1="185.45454545454544" y1="81.61879359868587" x2="217.27272727272725" y2="57.40459581452538" stroke="var(--ink)" stroke-width="4"/><circle cx="217.27272727272725" cy="57.40459581452538" r="3.5" fill="var(--ink)"/><line x1="217.27272727272725" y1="57.40459581452538" x2="249.0909090909091" y2="59.989741485431836" stroke="var(--ink)" stroke-width="4"/><circle cx="249.0909090909091" cy="59.989741485431836" r="3.5" fill="var(--ink)"/><line x1="249.0909090909091" y1="59.989741485431836" x2="280.9090909090909" y2="71.88141157160433" stroke="var(--ink)" stroke-width="4"/><circle cx="280.9090909090909" cy="71.88141157160433" r="3.5" fill="var(--ink)"/><line x1="280.9090909090909" y1="71.88141157160433" x2="312.72727272727275" y2="98.2498974148539" stroke="var(--ink)" stroke-width="4"/><circle cx="312.72727272727275" cy="98.2498974148539" r="3.5" fill="var(--ink)"/><line x1="312.72727272727275" y1="98.2498974148539" x2="344.5454545454545" y2="109.19368075502615" stroke="var(--ink)" stroke-width="4"/><circle cx="344.5454545454545" cy="109.19368075502615" r="3.5" fill="var(--ink)"/><line x1="344.5454545454545" y1="109.19368075502615" x2="376.3636363636364" y2="95.14772260976653" stroke="var(--ink)" stroke-width="4"/><circle cx="376.3636363636364" cy="95.14772260976653" r="3.5" fill="var(--ink)"/><text x="376.3636363636364" y="292" text-anchor="middle" class="ax">10:00</text><line x1="376.3636363636364" y1="95.14772260976653" x2="408.1818181818182" y2="97.30201066885559" stroke="var(--ink)" stroke-width="4"/><circle cx="408.1818181818182" cy="97.30201066885559" r="3.5" fill="var(--ink)"/><line x1="408.1818181818182" y1="97.30201066885559" x2="440.0" y2="91.18383258104237" stroke="var(--ink)" stroke-width="4"/><circle cx="440.0" cy="91.18383258104237" r="3.5" fill="var(--ink)"/><line x1="440.0" y1="91.18383258104237" x2="471.8181818181818" y2="95.3200656544935" stroke="var(--ink)" stroke-width="4"/><circle cx="471.8181818181818" cy="95.3200656544935" r="3.5" fill="var(--ink)"/><line x1="471.8181818181818" y1="95.3200656544935" x2="503.6363636363636" y2="87.04759950759123" stroke="var(--ink)" stroke-width="4"/><circle cx="503.6363636363636" cy="87.04759950759123" r="3.5" fill="var(--ink)"/><line x1="503.6363636363636" y1="87.04759950759123" x2="535.4545454545455" y2="89.1157160443168" stroke="var(--ink)" stroke-width="4"/><circle cx="535.4545454545455" cy="89.1157160443168" r="3.5" fill="var(--ink)"/><line x1="535.4545454545455" y1="89.1157160443168" x2="567.2727272727273" y2="108.07345096430086" stroke="var(--ink)" stroke-width="4"/><circle cx="567.2727272727273" cy="108.07345096430086" r="3.5" fill="var(--ink)"/><line x1="567.2727272727273" y1="108.07345096430086" x2="599.090909090909" y2="109.79688141157052" stroke="var(--ink)" stroke-width="4"/><circle cx="599.090909090909" cy="109.79688141157052" r="3.5" fill="var(--ink)"/><line x1="599.090909090909" y1="109.79688141157052" x2="630.9090909090909" y2="107.90110791957389" stroke="var(--ink)" stroke-width="4"/><circle cx="630.9090909090909" cy="107.90110791957389" r="3.5" fill="var(--ink)"/><line x1="630.9090909090909" y1="107.90110791957389" x2="662.7272727272727" y2="120.65449322937928" stroke="var(--ink)" stroke-width="4"/><circle cx="662.7272727272727" cy="120.65449322937928" r="3.5" fill="var(--ink)"/><line x1="662.7272727272727" y1="120.65449322937928" x2="694.5454545454545" y2="110.7447681575708" stroke="var(--ink)" stroke-width="4"/><circle cx="694.5454545454545" cy="110.7447681575708" r="3.5" fill="var(--ink)"/><line x1="694.5454545454545" y1="110.7447681575708" x2="726.3636363636364" y2="122.80878128846834" stroke="var(--ink)" stroke-width="4"/><circle cx="726.3636363636364" cy="122.80878128846834" r="3.5" fill="var(--ink)"/><line x1="726.3636363636364" y1="122.80878128846834" x2="758.1818181818181" y2="130.90890439064364" stroke="var(--ink)" stroke-width="4"/><circle cx="758.1818181818181" cy="130.90890439064364" r="3.5" fill="var(--ink)"/><text x="758.1818181818181" y="292" text-anchor="middle" class="ax">11:00</text><line x1="758.1818181818181" y1="130.90890439064364" x2="790.0" y2="125.13541239228631" stroke="var(--ink)" stroke-width="4"/><circle cx="790.0" cy="125.13541239228631" r="3.5" fill="var(--ink)"/><line x1="790.0" y1="125.13541239228631" x2="821.8181818181819" y2="133.40787853918664" stroke="var(--ink)" stroke-width="4"/><circle cx="821.8181818181819" cy="133.40787853918664" r="3.5" fill="var(--ink)"/><line x1="821.8181818181819" y1="133.40787853918664" x2="853.6363636363636" y2="147.10915059499428" stroke="var(--ink)" stroke-width="4"/><circle cx="853.6363636363636" cy="147.10915059499428" r="3.5" fill="var(--ink)"/><line x1="853.6363636363636" y1="147.10915059499428" x2="885.4545454545455" y2="144.95486253590522" stroke="var(--ink)" stroke-width="4"/><circle cx="885.4545454545455" cy="144.95486253590522" r="3.5" fill="var(--ink)"/><line x1="885.4545454545455" y1="144.95486253590522" x2="917.2727272727273" y2="133.40787853918664" stroke="var(--ink)" stroke-width="4"/><circle cx="917.2727272727273" cy="133.40787853918664" r="3.5" fill="var(--ink)"/><line x1="917.2727272727273" y1="133.40787853918664" x2="949.0909090909091" y2="127.72055806319278" stroke="var(--ink)" stroke-width="4"/><circle cx="949.0909090909091" cy="127.72055806319278" r="3.5" fill="var(--ink)"/><text x="949.0909090909091" y="292" text-anchor="middle" class="ax">11:30</text><circle cx="1521.8181818181818" cy="140.56011489536363" r="3.5" fill="var(--ink)"/><text x="1521.8181818181818" y="292" text-anchor="middle" class="ax">13:00</text><line x1="1521.8181818181818" y1="140.56011489536363" x2="1553.6363636363637" y2="114.79482970865845" stroke="var(--ink)" stroke-width="4"/><circle cx="1553.6363636363637" cy="114.79482970865845" r="3.5" fill="var(--ink)"/><line x1="1553.6363636363637" y1="114.79482970865845" x2="1585.4545454545455" y2="103.93721789084972" stroke="var(--ink)" stroke-width="4"/><circle cx="1585.4545454545455" cy="103.93721789084972" r="3.5" fill="var(--ink)"/><line x1="1585.4545454545455" y1="103.93721789084972" x2="1617.2727272727273" y2="115.7427164546568" stroke="var(--ink)" stroke-width="4"/><circle cx="1617.2727272727273" cy="115.7427164546568" r="3.5" fill="var(--ink)"/><line x1="1617.2727272727273" y1="115.7427164546568" x2="1649.090909090909" y2="119.70660648338095" stroke="var(--ink)" stroke-width="4"/><circle cx="1649.090909090909" cy="119.70660648338095" r="3.5" fill="var(--ink)"/><line x1="1649.090909090909" y1="119.70660648338095" x2="1680.909090909091" y2="136.4238818219125" stroke="var(--ink)" stroke-width="4"/><circle cx="1680.909090909091" cy="136.4238818219125" r="3.5" fill="var(--ink)"/><line x1="1680.909090909091" y1="136.4238818219125" x2="1712.7272727272727" y2="124.18752564628603" stroke="var(--ink)" stroke-width="4"/><circle cx="1712.7272727272727" cy="124.18752564628603" r="3.5" fill="var(--ink)"/><line x1="1712.7272727272727" y1="124.18752564628603" x2="1744.5454545454545" y2="119.36192039392702" stroke="var(--ink)" stroke-width="4"/><circle cx="1744.5454545454545" cy="119.36192039392702" r="3.5" fill="var(--ink)"/><line x1="1744.5454545454545" y1="119.36192039392702" x2="1776.3636363636363" y2="131.0812474353706" stroke="var(--ink)" stroke-width="4"/><circle cx="1776.3636363636363" cy="131.0812474353706" r="3.5" fill="var(--ink)"/><line x1="1776.3636363636363" y1="131.0812474353706" x2="1808.1818181818182" y2="137.63028313500126" stroke="var(--ink)" stroke-width="4"/><circle cx="1808.1818181818182" cy="137.63028313500126" r="3.5" fill="var(--ink)"/><line x1="1808.1818181818182" y1="137.63028313500126" x2="1840.0" y2="144.5240049240878" stroke="var(--ink)" stroke-width="4"/><circle cx="1840.0" cy="144.5240049240878" r="3.5" fill="var(--ink)"/><line x1="1840.0" y1="144.5240049240878" x2="1871.8181818181818" y2="157.70824784571255" stroke="var(--ink)" stroke-width="4"/><circle cx="1871.8181818181818" cy="157.70824784571255" r="3.5" fill="var(--ink)"/><line x1="1871.8181818181818" y1="157.70824784571255" x2="1903.6363636363637" y2="166.23922855970528" stroke="var(--ink)" stroke-width="4"/><circle cx="1903.6363636363637" cy="166.23922855970528" r="3.5" fill="var(--ink)"/><text x="1903.6363636363637" y="292" text-anchor="middle" class="ax">14:00</text><line x1="1903.6363636363637" y1="166.23922855970528" x2="1935.4545454545455" y2="149.09109560935636" stroke="var(--ink)" stroke-width="4"/><circle cx="1935.4545454545455" cy="149.09109560935636" r="3.5" fill="var(--ink)"/><line x1="1935.4545454545455" y1="149.09109560935636" x2="1967.2727272727273" y2="149.8666393106277" stroke="var(--ink)" stroke-width="4"/><circle cx="1967.2727272727273" cy="149.8666393106277" r="3.5" fill="var(--ink)"/><line x1="1967.2727272727273" y1="149.8666393106277" x2="1999.090909090909" y2="163.48173984406992" stroke="var(--ink)" stroke-width="4"/><circle cx="1999.090909090909" cy="163.48173984406992" r="3.5" fill="var(--ink)"/><line x1="1999.090909090909" y1="163.48173984406992" x2="2030.909090909091" y2="200.10463684858382" stroke="var(--ink)" stroke-width="4"/><circle cx="2030.909090909091" cy="200.10463684858382" r="3.5" fill="var(--ink)"/><line x1="2030.909090909091" y1="200.10463684858382" x2="2062.727272727273" y2="198.1226918342217" stroke="var(--ink)" stroke-width="4"/><circle cx="2062.727272727273" cy="198.1226918342217" r="3.5" fill="var(--ink)"/><line x1="2062.727272727273" y1="198.1226918342217" x2="2094.5454545454545" y2="228.54123922856087" stroke="var(--ink)" stroke-width="4"/><circle cx="2094.5454545454545" cy="228.54123922856087" r="3.5" fill="var(--ink)"/><line x1="2094.5454545454545" y1="228.54123922856087" x2="2126.363636363636" y2="236.38284776364378" stroke="var(--ink)" stroke-width="4"/><circle cx="2126.363636363636" cy="236.38284776364378" r="3.5" fill="var(--ink)"/><line x1="2126.363636363636" y1="236.38284776364378" x2="2158.181818181818" y2="232.84981534673898" stroke="var(--ink)" stroke-width="4"/><circle cx="2158.181818181818" cy="232.84981534673898" r="3.5" fill="var(--ink)"/><line x1="2158.181818181818" y1="232.84981534673898" x2="2190.0" y2="188.9885104636846" stroke="var(--ink)" stroke-width="4"/><circle cx="2190.0" cy="188.9885104636846" r="3.5" fill="var(--ink)"/><text x="2190.0" y="292" text-anchor="middle" class="ax">14:45</text><text x="3" y="243.38284776364378" class="ax">1637.46</text><text x="3" y="50.61715223635622" class="ax">1659.83</text></svg></div>
+<footer class="foot"><div><b>WeHa - Wealth and Happiness</b> · weha.com.vn</div><div>Nguồn: VNDirect · cập nhật 15:32 08/12/2026 · Bản rút gọn</div></footer></main></html>

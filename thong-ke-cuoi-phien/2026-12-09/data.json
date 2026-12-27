@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-09",
+  "time": "15:00",
+  "asof": "15:04",
+  "source": "VNDirect",
+  "phien": "cuoi",
+  "provisional": false,
+  "index": {
+    "value": 1671.98,
+    "ref": 1642.96,
+    "high": 1672.33,
+    "low": 1632.2,
+    "low_time": "09:46"
+  },
+  "series": [
+    [
+      "09:15",
+      1640.72
+    ],
+    [
+      "09:20",
+      1639.4
+    ],
+    [
+      "09:25",
+      1641.19
+    ],
+    [
+      "09:30",
+      1639.95
+    ],
+    [
+      "09:35",
+      1639.91
+    ],
+    [
+      "09:40",
+      1635.61
+    ],
+    [
+      "09:45",
+      1632.51
+    ],
+    [
+      "09:50",
+      1633.64
+    ],
+    [
+      "09:55",
+      1634.1
+    ],
+    [
+      "10:00",
+      1636.16
+    ],
+    [
+      "10:05",
+      1637.22
+    ],
+    [
+      "10:10",
+      1637.05
+    ],
+    [
+      "10:15",
+      1636.19
+    ],
+    [
+      "10:20",
+      1636.25
+    ],
+    [
+      "10:25",
+      1638.42
+    ],
+    [
+      "10:30",
+      1647.37
+    ],
+    [
+      "10:35",
+      1643.24
+    ],
+    [
+      "10:40",
+      1643.16
+    ],
+    [
+      "10:45",
+      1644.35
+    ],
+    [
+      "10:50",
+      1642.79
+    ],
+    [
+      "10:55",
+      1641.39
+    ],
+    [
+      "11:00",
+      1639.8
+    ],
+    [
+      "11:05",
+      1640.43
+    ],
+    [
+      "11:10",
+      1639.09
+    ],
+    [
+      "11:15",
+      1637.96
+    ],
+    [
+      "11:20",
+      1638.79
+    ],
+    [
+      "11:25",
+      1639.48
+    ],
+    [
+      "11:30",
+      1639.52
+    ],
+    [
+      "13:00",
+      1638.61
+    ],
+    [
+      "13:05",
+      1639.21
+    ],
+    [
+      "13:10",
+      1641.12
+    ],
+    [
+      "13:15",
+      1645.95
+    ],
+    [
+      "13:20",
+      1651.36
+    ],
+    [
+      "13:25",
+      1654.68
+    ],
+    [
+      "13:30",
+      1656.34
+    ],
+    [
+      "13:35",
+      1655.9
+    ],
+    [
+      "13:40",
+      1655.09
+    ],
+    [
+      "13:45",
+      1658.99
+    ],
+    [
+      "13:50",
+      1662.47
+    ],
+    [
+      "13:55",
+      1665.1
+    ],
+    [
+      "14:00",
+      1666.26
+    ],
+    [
+      "14:05",
+      1669.1
+    ],
+    [
+      "14:10",
+      1667.48
+    ],
+    [
+      "14:15",
+      1669.27
+    ],
+    [
+      "14:20",
+      1671.27
+    ],
+    [
+      "14:25",
+      1671.99
+    ],
+    [
+      "14:30",
+      1667.17
+    ],
+    [
+      "14:45",
+      1671.98
+    ]
+  ],
+  "liq": {
+    "curr": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10646.92564726
+    ],
+    "prev": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10720.22912982
+    ],
+    "week1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "week2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "month": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "put_through": 3492.40714663,
+    "total": {
+      "curr": 14139.33279389,
+      "prev": 20803.680939268,
+      "week1": null,
+      "week2": null,
+      "month": null
+    }
+  },
+  "pct": {
+    "VIC": null,
+    "VHM": null,
+    "VRE": null,
+    "BCM": null,
+    "KBC": null,
+    "NVL": null,
+    "VPI": null,
+    "VCB": null,
+    "BID": null,
+    "CTG": null,
+    "TCB": null,
+    "VPB": null,
+    "MBB": null,
+    "HDB": null,
+    "STB": null,
+    "ACB": null,
+    "LPB": null,
+    "MSB": null,
+    "SHB": null,
+    "VIB": null,
+    "SSB": null,
+    "TPB": null,
+    "OCB": null,
+    "EIB": null,
+    "NAB": null,
+    "TCX": null,
+    "VCK": null,
+    "SSI": null,
+    "VPX": null,
+    "HCM": null,
+    "VIX": null,
+    "VCI": null,
+    "LPS": null,
+    "VND": null,
+    "MCH": null,
+    "VNM": null,
+    "SAB": null,
+    "SBT": null,
+    "MSN": null,
+    "MWG": null,
+    "DMX": null,
+    "FRT": null,
+    "VPL": null,
+    "VJC": null,
+    "HVN": null,
+    "GAS": null,
+    "BSR": null,
+    "PLX": null,
+    "POW": null,
+    "PGV": null,
+    "HPG": null,
+    "GVR": null,
+    "GEE": null,
+    "GMD": null,
+    "GEX": null,
+    "REE": null,
+    "GEL": null,
+    "VGC": null,
+    "FPT": null,
+    "BVH": null
+  },
+  "contrib": {
+    "up": [],
+    "down": []
+  },
+  "industries": [],
+  "foreign": {
+    "net": null,
+    "buy": [],
+    "sell": []
+  },
+  "deriv": {
+    "name": "VN30F 12/2026",
+    "price": null,
+    "ref": null,
+    "vn30": 1773.07
+  },
+  "lagging": [],
+  "breadth": {
+    "up": null,
+    "down": null,
+    "flat": null
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "date": "18/12/2026",
+  "items": [
+    {
+      "ticker": "FPT",
+      "exchange": "HOSE",
+      "price": 47.05,
+      "change": -1.47,
+      "tag": "KQKD",
+      "title": "FPT lãi trước thuế 11 tháng đạt 11,019 tỷ đồng",
+      "summary": "Doanh thu 49,911 tỷ đồng, tăng 12%; lợi nhuận trước thuế tăng 16.1%, hoàn thành 94.4% kế hoạch lợi nhuận năm.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "CTG",
+      "exchange": "HOSE",
+      "price": 29.5,
+      "change": -0.34,
+      "tag": "Cổ tức",
+      "title": "VietinBank chốt chia cổ tức cổ phiếu hơn 18%",
+      "summary": "Dùng 14,119 tỷ đồng lợi nhuận giữ lại năm 2024-2025, tỷ lệ khoảng 18.2%; vốn điều lệ dự kiến tăng lên gần 91,790 tỷ đồng.",
+      "source": "Vietnambiz"
+    },
+    {
+      "ticker": "IDC",
+      "exchange": "HNX",
+      "price": 35.5,
+      "change": 0.0,
+      "tag": "Cổ tức",
+      "title": "IDICO tạm ứng cổ tức đợt 1/2026 bằng tiền, tỷ lệ 20%",
+      "summary": "2,000 đồng/cổ phiếu, chi khoảng 834.9 tỷ đồng. Ngày đăng ký cuối cùng 06/01/2027, thanh toán dự kiến 29/01/2027.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HUT",
+      "exchange": "HNX",
+      "price": 12.2,
+      "change": 0.0,
+      "tag": "M&A",
+      "title": "Tasco hoàn tất đầu tư 100% vốn vào Cốc Cốc và VTII",
+      "summary": "Công ty con Lotus Digital Platform sở hữu 100% vốn tại hai doanh nghiệp; giá trị thương vụ chưa được công bố.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "BSR",
+      "exchange": "HOSE",
+      "price": 22.0,
+      "change": 5.52,
+      "tag": "M&A",
+      "title": "BSR dự kiến đấu giá công khai 2.13% vốn trong quý 1/2027",
+      "summary": "Petrovietnam nắm 92.13% vốn; giá khởi điểm ước tính 22,072 đồng/cổ phiếu, giá trị giao dịch khoảng 91 triệu USD (theo Vietcap).",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "NVL",
+      "exchange": "HOSE",
+      "price": 9.99,
+      "change": -0.1,
+      "tag": "Phát hành",
+      "title": "Novaland phát hành thêm gần 2.8 triệu cổ phiếu hoán đổi trái phiếu",
+      "summary": "Chuyển đổi 16 trái phiếu trị giá 3,785,952 USD, giá chuyển đổi 34,000 đồng/cổ phiếu; HOSE chấp thuận có hiệu lực từ 18/12/2026.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BSI",
+      "exchange": "HOSE",
+      "price": 26.0,
+      "change": -2.26,
+      "tag": "Phát hành",
+      "title": "BSC trình cổ đông chào bán 134.95 triệu cổ phiếu, tăng vốn",
+      "summary": "Tỷ lệ 2:1, giá 21,000 đồng/cổ phiếu, huy động tối đa 2,833.97 tỷ đồng; vốn điều lệ tăng từ 2,699 lên 4,048.5 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "KBC",
+      "exchange": "HOSE",
+      "price": 26.0,
+      "change": -1.7,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Nhóm KBC dự thầu hai dự án đô thị hồ Ghềnh Chè, Thái Nguyên",
+      "summary": "Hai dự án tổng vốn 6,746 và 6,097 tỷ đồng, mỗi dự án chỉ có một nhà đầu tư dự thầu; công ty con KBC nộp hồ sơ dự án 6,746 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "LCG",
+      "exchange": "HOSE",
+      "price": 5.48,
+      "change": -1.62,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Thành viên HĐQT Lizen bán 8 triệu cổ phiếu, hết là cổ đông lớn",
+      "summary": "Ông Nguyễn Văn Nghĩa bán thỏa thuận 16-17/12, giảm sở hữu từ 10.42 triệu (5.05%) xuống 2.42 triệu cổ phiếu (1.18%).",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "PVI",
+      "exchange": "HNX",
+      "price": 60.3,
+      "change": 0.0,
+      "tag": "KQKD",
+      "title": "Bảo hiểm PVI đạt mốc tổng doanh thu 30,000 tỷ đồng",
+      "summary": "Mốc đạt ngày 14/12/2026; doanh thu tái bảo hiểm tăng từ 2,599 tỷ đồng năm 2023 lên 10,858 tỷ đồng năm 2025.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "DHC",
+      "exchange": "HOSE",
+      "price": 33.75,
+      "change": -1.89,
+      "tag": "Cổ tức",
+      "title": "Đông Hải Bến Tre chia cổ phiếu thưởng 10% và tạm ứng cổ tức 10%",
+      "summary": "Phát hành hơn 10.6 triệu cổ phiếu thưởng, tạm ứng 1,000 đồng/cổ phiếu; lợi nhuận sau thuế 9 tháng hơn 464 tỷ đồng, tăng 80%.",
+      "source": "Vietstock"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Ngân hàng",
+      "title": "Lãi suất liên ngân hàng qua đêm giảm còn 2%",
+      "summary": "Phiên 17/12 lãi suất VND giảm 1.30-1.45 điểm phần trăm ở kỳ hạn ngắn; NHNN thực hiện FX Swap kỳ hạn 63 ngày quy mô tối đa 1 tỷ USD.",
+      "source": "Tin nhanh chứng khoán"
+    },
+    {
+      "sector": "Đường",
+      "title": "Ấn Độ cho nhập khẩu đường thô không hạn ngạch, miễn thuế",
+      "summary": "Áp dụng đến hết 31/07/2027, thay biện pháp cũ tối đa 1 triệu tấn đến 31/03/2027; nhu cầu dự kiến 29 triệu tấn, sản lượng 27-27.5 triệu tấn.",
+      "source": "Vinanet (Reuters)"
+    },
+    {
+      "sector": "Dầu khí",
+      "title": "Phát hiện dầu tại cấu tạo Sư Tử Đỏ, Lô 15-1, bể Cửu Long",
+      "summary": "Giếng STDo-1X phát hiện dầu ở ba tập vỉa C30, D20-1, D40 với tổng chiều dày vỉa chứa dầu hiệu dụng tiềm năng khoảng 41 m.",
+      "source": "Năng lượng Việt Nam"
+    },
+    {
+      "sector": "Phân bón",
+      "title": "Giá phân Ure Trung Quốc đạt đỉnh một tháng, 1,762.5 CNY/tấn",
+      "summary": "Ngày 16/12 giá tăng 0.4% so với phiên trước, cao hơn 5.2% so với cùng kỳ năm ngoái; Ure Trung Đông về 389 USD/tấn ngày 15/12.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Bất động sản",
+      "title": "Giá rao bán bất động sản cả nước quý IV ước giảm 13% so với đầu năm",
+      "summary": "Giá bình quân ước 83 triệu đồng/m², từ 96 triệu đồng/m² quý I; 83% dự án chung cư Hà Nội có giá rao bán quý IV thấp hơn quý trước.",
+      "source": "Batdongsan.com.vn qua VietnamFinance"
+    }
+  ]
+}

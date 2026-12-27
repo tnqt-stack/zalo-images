@@ -1,0 +1,20 @@
+{"date":"08/12/2026","items":[
+{"ticker":"MWG","exchange":"HOSE","price":69.1,"change":0.58,"tag":"KQKD","title":"Điện Máy Xanh vượt kế hoạch doanh thu cả năm","summary":"Sau 11 tháng, Điện Máy Xanh đạt doanh thu 123,785 tỷ đồng, vượt kế hoạch doanh thu cả năm 2026.","source":"TNCK"},
+{"ticker":"PVT","exchange":"HOSE","price":18.15,"change":-1.63,"tag":"KQKD","title":"PVTrans vượt 33% kế hoạch lợi nhuận 11 tháng","summary":"11 tháng doanh thu hợp nhất ước 17,000 tỷ đồng (+22%), LNTT ước 2,000 tỷ đồng (+48%); vượt 3% kế hoạch doanh thu, 33% kế hoạch LNTT.","source":"Vietnambiz"},
+{"ticker":"BID","exchange":"HOSE","price":24.5,"change":-1.61,"tag":"Cổ tức","title":"BIDV chốt quyền trả cổ tức tỷ lệ gần 18%","summary":"Ngày 09/12 BIDV chốt quyền; dự kiến phát hành gần 1.4 tỷ cổ phiếu trả cổ tức, tỷ lệ gần 18%.","source":"Người Quan Sát"},
+{"ticker":"TCB","exchange":"HOSE","price":20.85,"change":-1.18,"tag":"Phát hành","title":"Techcombank huy động thêm 3,000 tỷ đồng trái phiếu","summary":"Phát hành 1,000 tỷ đồng kỳ hạn 24 tháng, lãi suất 8.9%/năm và 2,000 tỷ đồng kỳ hạn 36 tháng, lãi suất 8.8%/năm.","source":"Người Đưa Tin"},
+{"ticker":"VCB","exchange":"HOSE","price":47.7,"change":-3.93,"tag":"Phát hành","title":"Vietcombank có 6 nhà đầu tư dự đợt chào bán riêng lẻ","summary":"Có 6 nhà đầu tư sẽ tham gia đợt chào bán cổ phiếu riêng lẻ của Vietcombank.","source":"Stockbiz"},
+{"ticker":"KBC","exchange":"HOSE","price":26.15,"change":-1.13,"tag":"Cổ đông/Nội bộ","title":"Quỹ PVI Infra bán 5 triệu cổ phiếu Kinh Bắc","summary":"Quỹ Đầu tư Hạ tầng PVI bán 5.00 triệu cổ phiếu KBC, giảm sở hữu từ 50.00 triệu (5.31%) xuống 45.00 triệu (4.78%).","source":"WiData"},
+{"ticker":"PC1","exchange":"HOSE","price":17.2,"change":1.18,"tag":"Cổ đông/Nội bộ","title":"CII Thương mại Đầu tư mua thêm cổ phiếu PC1","summary":"Công ty TNHH Thương mại Đầu tư CII mua 969.10 nghìn cổ phiếu PC1, tăng sở hữu từ 8.66% lên 8.86% (41.91 triệu cổ phiếu).","source":"WiData"},
+{"ticker":"HPG","exchange":"HOSE","price":19.7,"change":-1.99,"tag":"Cổ đông/Nội bộ","title":"Hòa Phát: thành viên HĐQT không bán cổ phiếu","summary":"Ông Đặng Ngọc Khánh không bán cổ phiếu nào trong 100,000 cổ phiếu đăng ký bán, vẫn giữ 550,000 cổ phiếu (0.007%).","source":"VnEconomy"},
+{"ticker":"PDR","exchange":"HOSE","price":10.6,"change":-1.4,"tag":"M&A","title":"Phát Đạt thoái toàn bộ vốn tại Đồng Nai Riverside","summary":"Phát Đạt bán hết 35% vốn tại Đồng Nai Riverside; đồng thời muốn chi 3,000 tỷ đồng thâu tóm Edenia Resort Hồ Tràm.","source":"TNCK"},
+{"ticker":"POW","exchange":"HOSE","price":12.9,"change":-0.77,"tag":"Dự án/Hợp đồng","title":"PV Power bổ sung nguồn khí cho Cà Mau 1 và 2","summary":"Lượng khí nhận tối thiểu từ mỏ Nam Du - U Minh 467.2 triệu Sm³/năm, giá khởi điểm 10.39 USD/MMBTU.","source":"TNCK"},
+{"ticker":"MBB","exchange":"HOSE","price":18.45,"change":0.0,"tag":"Khác","title":"MBBank thành lập Văn phòng đại diện tại Singapore","summary":"Ngân hàng Quân đội công bố thành lập Văn phòng đại diện tại Singapore.","source":"Stockbiz"},
+{"ticker":"KOS","exchange":"HOSE","price":2.27,"change":-4.22,"tag":"Nhân sự","title":"Kosy bổ nhiệm Tổng Giám đốc mới","summary":"CTCP KOSY bổ nhiệm ông Lương Quốc Hưng làm Tổng Giám đốc kể từ ngày 03/12/2026.","source":"WiData"}
+],
+"sectors":[
+{"sector":"Bất động sản","title":"Hà Nội bỏ cấm bán lại căn hộ 3 năm đầu","summary":"Hà Nội bỏ quy định cấm bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu; đồng thời bổ sung cơ chế cho khu quy mô từ 150 ha.","source":"Vietnamfinance"},
+{"sector":"Thép","title":"Anh điều tra chống bán phá giá thép mạ Việt Nam","summary":"Anh khởi xướng điều tra chống bán phá giá một số sản phẩm thép mạ nhập khẩu từ Việt Nam.","source":"Vietnambiz"},
+{"sector":"Cao su","title":"Giá cao su TSR20 vượt đỉnh tháng","summary":"Phiên 07/12, TSR20 tại Singapore đạt 255 UScents/kg, tăng 3.7% so với phiên trước, tăng 48.3% so với cùng kỳ.","source":"WiData"},
+{"sector":"Chăn nuôi","title":"Giá heo hơi Trung Quốc sát đáy 10 năm","summary":"Phiên 07/12, giá heo hơi kỳ hạn giảm 1.5% xuống 9,090 CNY/tấn, giảm 19.1% so với cùng kỳ, cách đáy 10 năm 0.3%.","source":"WiData"}
+]}

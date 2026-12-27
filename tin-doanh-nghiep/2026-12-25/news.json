@@ -1,0 +1,147 @@
+{
+  "date": "25/12/2026",
+  "items": [
+    {
+      "ticker": "KLB",
+      "exchange": "HOSE",
+      "price": 26.75,
+      "change": 1.33,
+      "tag": "Phát hành",
+      "title": "KienlongBank phát hành tối đa 2,000 tỷ đồng trái phiếu",
+      "summary": "HĐQT thông qua phát hành trái phiếu riêng lẻ tối đa 2,000 tỷ đồng, kỳ hạn 5-10 năm, từ quý 4/2026 đến quý 4/2027 để tăng vốn cấp 2.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "ABB",
+      "exchange": "UPCOM",
+      "price": 15.8,
+      "change": 1.28,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "ABBank đặt cọc thuê trụ sở của cổ đông lớn Geleximco",
+      "summary": "HĐQT thông qua đặt cọc hơn 1,266.7 tỷ đồng thuê văn phòng 36 năm (2030-2066) của Geleximco, cổ đông nắm 9.466% vốn ABB.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "SHB",
+      "exchange": "HOSE",
+      "price": 10.2,
+      "change": -0.97,
+      "tag": "Phát hành",
+      "title": "SHB nâng vốn điều lệ lên 53,228 tỷ đồng",
+      "summary": "Cổ phiếu phát hành thêm giao dịch trên HOSE từ 30/12. Ngày 30/12 cũng chốt quyền nhận cổ tức tiền mặt 6% (600 đồng/cp), trả ngày 06/01/2027.",
+      "source": "Diễn đàn Doanh nghiệp"
+    },
+    {
+      "ticker": "VHM",
+      "exchange": "HOSE",
+      "price": 50.5,
+      "change": 1.0,
+      "tag": "Phát hành",
+      "title": "Vinhomes dự kiến phát hành 3,000 tỷ đồng trái phiếu",
+      "summary": "Phát hành riêng lẻ tối đa 3,000 tỷ đồng, kỳ hạn tối đa 36 tháng, có tài sản bảo đảm, để cơ cấu nợ. Ngày 16/12 đã hoàn tất lô 9,000 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "OIL",
+      "exchange": "UPCOM",
+      "price": 10.1,
+      "change": -0.98,
+      "tag": "KQKD",
+      "title": "PVOIL đạt doanh thu hợp nhất 300 nghìn tỷ đồng năm 2026",
+      "summary": "Doanh thu hợp nhất 2026 đạt 300 nghìn tỷ đồng, tăng gần 100%; sản lượng xăng dầu 7 triệu m3, tăng 16%; thêm 161 cửa hàng, nâng lên 1,124.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "NLG",
+      "exchange": "HOSE",
+      "price": 17.6,
+      "change": 0.86,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch và 3 lãnh đạo Nam Long đăng ký mua 1.35 triệu cp",
+      "summary": "Chủ tịch Nguyễn Xuân Quang đăng ký mua 1 triệu cp (7.86% lên 8.07%); 3 lãnh đạo khác mua 350,000 cp, từ 29/12/2026 đến cuối tháng 1/2027.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "MBB",
+      "exchange": "HOSE",
+      "price": 17.25,
+      "change": 0.29,
+      "tag": "Khác",
+      "title": "MB được cấp phép thành lập MB Global tại VIFC",
+      "summary": "Ngày 24/12, MB nhận giấy phép thành lập ngân hàng MB Global tại Trung tâm Tài chính Quốc tế TP.HCM, 100% vốn trong nước, vốn điều lệ 3,000 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 27.2,
+      "change": -1.09,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Becamex góp thêm 294 tỷ đồng vào doanh nghiệp làm cao tốc",
+      "summary": "Góp thêm 294 tỷ đồng vào CTCP Đường cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành, nâng vốn góp lên 718.455 tỷ đồng, giữ 49% vốn; hoàn tất quý 1/2027.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "LPB",
+      "exchange": "HOSE",
+      "price": 31.8,
+      "change": 0.63,
+      "tag": "Nhân sự",
+      "title": "LPBank bổ nhiệm bà Dương Hoài Liên làm Chủ tịch HĐQT",
+      "summary": "Ngân hàng Lộc Phát Việt Nam (LPB) bổ nhiệm bà Dương Hoài Liên giữ chức Chủ tịch HĐQT, có hiệu lực từ ngày 24/12/2026.",
+      "source": "WiData"
+    },
+    {
+      "ticker": "DRC",
+      "exchange": "HOSE",
+      "price": 8.2,
+      "change": 1.11,
+      "tag": "Pháp lý",
+      "title": "DRC miễn nhiệm thành viên HĐQT bị khởi tố",
+      "summary": "ĐHĐCĐ bất thường 24/12 miễn nhiệm ông Lê Hoàng Khánh Nhựt (bị khởi tố tội tham ô tài sản), bầu TGĐ Phùng Ngọc Bộ thay thế với 100% phiếu tán thành.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "KSV",
+      "exchange": "HNX",
+      "price": null,
+      "change": null,
+      "tag": "Cổ tức",
+      "title": "Khoáng sản TKV chốt quyền nhận cổ tức tiền mặt 17.1343%",
+      "summary": "Ngày đăng ký cuối cùng 30/12/2026, thanh toán 06/01/2027, tỷ lệ 17.1343% (1,713.43 đồng/cp) từ lợi nhuận chưa phân phối đến hết năm 2024.",
+      "source": "FireAnt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Thủy sản",
+      "title": "Mỹ công bố thuế chống trợ cấp sơ bộ mới với tôm Việt Nam",
+      "summary": "Kỳ rà soát 2024: Sao Ta chịu 60.57%, Stapimex 12.5%, nhóm 29 doanh nghiệp còn lại 25.09%; mức hiện hành đang áp dụng là 2.84%.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "sector": "Điện lực",
+      "title": "Phê duyệt danh mục công trình lưới điện cấp bách 2026-2030",
+      "summary": "Quyết định 2581/QĐ-TTg ngày 24/12 phê duyệt 36 công trình lưới điện, tổng vốn sơ bộ khoảng 142,840.5 tỷ đồng.",
+      "source": "Năng lượng Việt Nam"
+    },
+    {
+      "sector": "Dầu cọ",
+      "title": "Giá dầu cọ Malaysia lên đỉnh một tháng, 4,731 MYR/tấn",
+      "summary": "Phiên 24/12, giá dầu cọ tăng 1.1% so với phiên trước, tăng 1.8% so với tháng trước và tăng 13.8% so với cùng kỳ năm ngoái.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Kim loại",
+      "title": "Giá niken Trung Quốc xuống đáy một năm, 114,650 CNY/tấn",
+      "summary": "Phiên 24/12, giá niken giảm 0.4% so với phiên trước, giảm 4.4% so với tháng trước và thấp hơn 4.6% so với cùng kỳ năm ngoái.",
+      "source": "WiData"
+    },
+    {
+      "sector": "Cà phê",
+      "title": "Giá cà phê Đắk Lắk đạt 74,200 đồng/kg, đỉnh một tháng",
+      "summary": "Phiên 24/12, giá tăng 0.3% so với phiên trước nhưng giảm 12.7% so với tháng trước và giảm 33.2% so với cùng kỳ năm ngoái.",
+      "source": "WiData"
+    }
+  ]
+}
