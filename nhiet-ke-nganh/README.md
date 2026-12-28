@@ -1,5 +1,7 @@
 # Nhiệt kế + Ngành dẫn dắt (ảnh ngang, gửi Zalo 8h15)
 
+Lịch gửi 8h15 đã tắt (28/12/2026). Mã giữ lại để dùng khi cần.
+
 Ảnh khổ ngang WeHa bản sáng (rộng 2400 CSS, scale 1.75 → 4200px) gồm: Nhiệt kế thị trường, top 5 ngành kèm mã mạnh tiêu biểu, 17 ngành còn lại, tín hiệu mã trong top 100. Kèm `loi-binh.txt` do máy tự sinh (không ai viết tay).
 
 ## Chạy
