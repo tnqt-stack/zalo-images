@@ -69,6 +69,17 @@ class AnhThongKe(unittest.TestCase):
         self.assertIn("<b>Toàn sàn HOSE:</b>" + so, khac)
         self.assertNotIn("chứng quyền", khac)
 
+    def test_danh_sach_60_ma_giong_nhau_va_du_60(self):
+        ds = [json.loads((m.ROOT / "universe.json").read_text("utf8"))["groups"] for m in (GIUA, CUOI)]
+        self.assertEqual(ds[0], ds[1])
+        self.assertEqual(len({s for g in ds[0].values() for s in g}), 60)
+
+    def test_kl_phien_sang_chi_ghi_hom_qua_khi_dung_phien_lien_truoc(self):
+        for truoc, day, nhan in (("2026-12-24", "2026-12-25", "Hôm qua"), ("2026-12-25", "2026-12-28", "Hôm qua"),
+                                 ("2026-12-24", "2026-12-28", "24/12"), ("2026-12-31", "2027-01-04", "31/12")):
+            self.assertEqual(GIUA.nhan_phien_truoc(truoc, day), nhan)
+        self.assertIn("01/01", self.html(GIUA, "2026-12-28"))
+
     def test_tat_ghi_chu_thi_khong_co_dong_nao(self):
         for m in (GIUA, CUOI):
             self.assertNotIn("299 mã", self.html(m, "2026-12-28"))
