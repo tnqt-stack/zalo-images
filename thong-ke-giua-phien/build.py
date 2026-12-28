@@ -76,9 +76,19 @@ def morning(data, day):
     m[day] = data["morning_volume"]
     h["morning_volume"] = {k: m[k] for k in sorted(m)[-40:]}
     f.write_text(json.dumps(h, ensure_ascii=False, indent=0), "utf8")
+    truoc = max(k for k in m if k < day)
     past = [m[k] for k in sorted(m) if k < day]
     n = len(past[-20:])
-    return m[day] / 1e6, past[-1] / 1e6, sum(past[-5:]) / 5e6, sum(past[-20:]) / n / 1e6, n
+    return m[day] / 1e6, past[-1] / 1e6, sum(past[-5:]) / 5e6, sum(past[-20:]) / n / 1e6, n, nhan_phien_truoc(truoc, day)
+
+
+def nhan_phien_truoc(truoc, day):
+    """"Hôm qua" khi `truoc` là ngày làm việc liền trước `day`; có ngày thiếu ảnh thì ghi rõ dd/mm."""
+    lien_truoc = dt.date.fromisoformat(day) - dt.timedelta(days=1)
+    while lien_truoc.weekday() > 4:
+        lien_truoc -= dt.timedelta(days=1)
+    d = dt.date.fromisoformat(truoc)
+    return "Hôm qua" if d == lien_truoc else f"{d:%d/%m}"
 
 
 def vn30f_code(today=None):
@@ -324,7 +334,7 @@ def render(day):
     dstr = d.strftime("%d/%m/%Y")
     cur, prev = liq["curr"][-1], liq["prev"][-1]
     avg3 = liq["month"][-1]  # VCBS monthVal: TB các phiên trong 1 tháng gần nhất (~20 phiên), cùng giờ
-    kl, klp, kl5, kl20, n20 = morning(data, day)
+    kl, klp, kl5, kl20, n20, nhan_kl = morning(data, day)
     vals = [pct(q, s) for g in uni.values() for s in g]
     up, dn = sum(v > 0 for v in vals), sum(v < 0 for v in vals)
     fl = len(vals) - up - dn
@@ -390,7 +400,7 @@ def render(day):
 <h2 class="sh"><em>01</em>Diễn biến trong phiên</h2><p class="sub">VN-Index theo nến 5 phút · nét đứt: tham chiếu</p>
 <div class="card">{price_chart(data)}</div>
 <h2 class="sh"><em>02</em>{liq_title}</h2><p class="sub">Sàn HOSE · lũy kế đến {data["time"]} · so sánh cùng thời điểm {data["time"]} · điểm đóng góp theo {data.get("contrib_source", "VCBS")}</p>{dong_ghi_chu(day)}
-<section class="two"><div class="card liq2"><div class="ct">Thanh khoản</div><div class="lrs"><div class="lr"><div class="ct2">Giá trị khớp lệnh, tỷ đồng</div>{cmp_rows([("Hôm nay", cur, None), ("Hôm qua", prev, vs_p), ("TB 1 tuần*", liq["week1"][-1], (cur/liq["week1"][-1]-1)*100), ("TB 2 tuần*", liq["week2"][-1], (cur/liq["week2"][-1]-1)*100), ("TB 1 tháng*", avg3, vs_a)])}</div><div class="lr"><div class="ct2">KL phiên sáng, triệu cp**</div>{cmp_rows([("Hôm nay", kl, None), ("Hôm qua", klp, (kl/klp-1)*100), ("TB 5 phiên", kl5, (kl/kl5-1)*100), (f"TB {n20} phiên", kl20, (kl/kl20-1)*100)])}</div></div>
+<section class="two"><div class="card liq2"><div class="ct">Thanh khoản</div><div class="lrs"><div class="lr"><div class="ct2">Giá trị khớp lệnh, tỷ đồng</div>{cmp_rows([("Hôm nay", cur, None), ("Hôm qua", prev, vs_p), ("TB 1 tuần*", liq["week1"][-1], (cur/liq["week1"][-1]-1)*100), ("TB 2 tuần*", liq["week2"][-1], (cur/liq["week2"][-1]-1)*100), ("TB 1 tháng*", avg3, vs_a)])}</div><div class="lr"><div class="ct2">KL phiên sáng, triệu cp**</div>{cmp_rows([("Hôm nay", kl, None), (nhan_kl, klp, (kl/klp-1)*100), ("TB 5 phiên", kl5, (kl/kl5-1)*100), (f"TB {n20} phiên", kl20, (kl/kl20-1)*100)])}</div></div>
 <div class="how-to-read"><span class="fn">* Trung bình cùng giờ của các phiên trong 1 tuần, 2 tuần, 1 tháng gần nhất (1 tháng ≈ 20 phiên), không gồm hôm nay. ** Gồm thỏa thuận. % là hôm nay so với mốc đó.</span></div></div>
 <div class="card"><div class="ct">Kéo / đè chỉ số, điểm: {lift} nâng nhiều nhất, {drag} đè mạnh nhất</div>{contrib_chart(ct)}
 <p class="ln rest">Các mã còn lại cộng dồn: <b>{vn(rest,2,True)} điểm</b></p>
