@@ -1,0 +1,147 @@
+{
+  "date": "28/12/2026",
+  "items": [
+    {
+      "ticker": "BID",
+      "exchange": "HOSE",
+      "price": 22.1,
+      "change": -3.91,
+      "tag": "Phát hành",
+      "title": "BIDV niêm yết bổ sung gần 1.4 tỷ cổ phiếu trả cổ tức",
+      "summary": "HOSE chấp thuận niêm yết bổ sung hơn 1.397 tỷ cổ phiếu từ 29/12, nâng vốn điều lệ lên hơn 91,754 tỷ đồng, tăng gần 31% so với cuối năm 2025.",
+      "source": "HOSE, FireAnt"
+    },
+    {
+      "ticker": "HAG",
+      "exchange": "HOSE",
+      "price": 13.6,
+      "change": -0.37,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "HAGL: Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu",
+      "summary": "Chủ tịch HĐQT Đoàn Nguyên Đức đăng ký mua thêm 50 triệu cổ phiếu HAG, dự kiến nâng tỷ lệ sở hữu cá nhân lên 29.66%.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "PVD",
+      "exchange": "HOSE",
+      "price": 14.7,
+      "change": -1.67,
+      "tag": "KQKD",
+      "title": "PV Drilling ước doanh thu 2026 vượt kế hoạch 26%",
+      "summary": "Ước doanh thu hợp nhất 14,100 tỷ đồng, tăng 22% so với năm 2025; lợi nhuận sau thuế giảm 24% còn 800 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "BSR",
+      "exchange": "HOSE",
+      "price": 17.8,
+      "change": -5.82,
+      "tag": "KQKD",
+      "title": "Lọc hóa dầu Bình Sơn ước lãi trước thuế kỷ lục năm 2026",
+      "summary": "Ước doanh thu hợp nhất hơn 215,000 tỷ đồng, lợi nhuận trước thuế gần 28,500 tỷ đồng, sản lượng 8.15 triệu tấn; kế hoạch lợi nhuận trước thuế 2027 giảm 82%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "QNS",
+      "exchange": "UPCOM",
+      "price": 49.5,
+      "change": 0.0,
+      "tag": "Cổ tức",
+      "title": "Đường Quảng Ngãi chốt quyền tạm ứng cổ tức tiền mặt 10%",
+      "summary": "Ngày 11/01/2027 chốt danh sách cổ đông tạm ứng cổ tức đợt 2 năm 2026 bằng tiền mặt, tỷ lệ 10%.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "SAB",
+      "exchange": "HOSE",
+      "price": 40.35,
+      "change": -1.34,
+      "tag": "Cổ tức",
+      "title": "SABECO lãi 3,761 tỷ đồng sau 9 tháng, tạm ứng cổ tức 30%",
+      "summary": "Doanh thu thuần 9 tháng 20,029 tỷ đồng, tăng 5.1%; lợi nhuận sau thuế tăng 8.9%. Tạm ứng cổ tức tiền mặt 30% (3,000 đồng/cp), chốt quyền 29/12/2026.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "POW",
+      "exchange": "HOSE",
+      "price": 12.25,
+      "change": -1.21,
+      "tag": "Khác",
+      "title": "PV Power đặt mục tiêu lãi trước thuế 2027 đạt 2,840 tỷ đồng",
+      "summary": "Kế hoạch 2027: doanh thu 58,684 tỷ đồng, sản lượng điện 24.4 tỷ kWh. Năm 2026 sản lượng ước 26.17 tỷ kWh, tăng 40% và vượt 21% kế hoạch.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "BCM",
+      "exchange": "HOSE",
+      "price": 26.6,
+      "change": -2.21,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Becamex Group góp thêm 586 tỷ đồng vào hai dự án đường cao tốc",
+      "summary": "Góp thêm 292 tỷ đồng vào dự án Vành đai 4 TP.HCM và 294 tỷ đồng vào cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành, dự kiến hoàn tất trong quý I/2027.",
+      "source": "FireAnt, Vietstock"
+    },
+    {
+      "ticker": "GAS",
+      "exchange": "HOSE",
+      "price": 66.0,
+      "change": -1.93,
+      "tag": "Dự án/Hợp đồng",
+      "title": "PV GAS khởi công kho cảng LNG Vũng Áng",
+      "summary": "Tổng mức đầu tư hơn 30,000 tỷ đồng (1.14 tỷ USD), công suất 3 triệu tấn mỗi năm, dự kiến hoàn thành quý I/2030.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HAH",
+      "exchange": "HOSE",
+      "price": 47.15,
+      "change": 0.32,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Vận tải Hải An đóng mới thêm 2 tàu container",
+      "summary": "Hai tàu sức chở khoảng 1,900 TEU mỗi chiếc, tổng vốn đầu tư tối đa 71 triệu USD, đóng tại nhà máy Guangzhou Wenchong Shipyard.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "KAI",
+      "exchange": "UPCOM",
+      "price": 13.6,
+      "change": 13.33,
+      "tag": "Phát hành",
+      "title": "Chứng khoán Kafi đăng ký mua đạt 60% lượng chào bán lần đầu",
+      "summary": "Số liệu sơ bộ chiều 25/12: hơn 75 triệu cổ phiếu được đăng ký mua, trên 125 triệu cổ phiếu chào bán, tương đương hơn 1,125 tỷ đồng.",
+      "source": "Vietstock"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Thép",
+      "title": "Ống thép carbon hàn xuất sang Canada bị rà soát hành chính",
+      "summary": "Canada rà soát hành chính ống thép carbon hàn nhập khẩu từ Việt Nam; doanh nghiệp không hợp tác có thể chịu mức thuế đến 54.2%.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "sector": "Dầu khí",
+      "title": "Giá dầu thế giới giảm trong phiên 28/12",
+      "summary": "Dầu WTI quanh 80 USD/thùng, Brent quanh 90 USD/thùng, đồng loạt giảm khi kỳ vọng đàm phán Mỹ - Iran.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Ngân hàng",
+      "title": "Chỉ số ngành ngân hàng giảm 4.82% trong tuần 21-25/12",
+      "summary": "Chỉ số ngành ngân hàng giảm 4.82%, sâu hơn mức giảm 4.27% của VN-Index trong cùng tuần.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Nông nghiệp",
+      "title": "Xâm nhập mặn đầu mùa khô sâu hơn dự báo",
+      "summary": "Xâm nhập mặn trên các nhánh sông có thể lên đến 50 km, sâu hơn các dự báo trước đó 2 km.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Kim loại quý",
+      "title": "Giá bạc trong nước giảm nhẹ phiên đầu tuần",
+      "summary": "Bạc miếng 1 lượng Phú Quý lúc 8h30 ngày 28/12 ở mức 1,532,000 - 1,579,000 đồng (mua vào - bán ra); giá bán giảm 10,000 đồng so với hôm qua.",
+      "source": "FireAnt"
+    }
+  ]
+}
