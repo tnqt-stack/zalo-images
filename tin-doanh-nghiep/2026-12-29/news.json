@@ -1,0 +1,147 @@
+{
+  "date": "29/12/2026",
+  "items": [
+    {
+      "ticker": "TCB",
+      "exchange": "HOSE",
+      "price": 18.15,
+      "change": 3.12,
+      "tag": "Phát hành",
+      "title": "Techcombank huy động 3,000 tỷ đồng trái phiếu",
+      "summary": "Techcombank phát hành thêm 2 lô trái phiếu TCBL12627 và TCBL12628, huy động tổng cộng 3,000 tỷ đồng, lãi suất 8.7%/năm.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "MBB",
+      "exchange": "HOSE",
+      "price": 16.95,
+      "change": 2.11,
+      "tag": "Phát hành",
+      "title": "MB huy động 1,200 tỷ đồng trái phiếu kỳ hạn 6 năm",
+      "summary": "MB phát hành thành công 2 lô trái phiếu MBBL12636 và MBBL12637, tổng 1,200 tỷ đồng, kỳ hạn 6 năm, lãi suất 9%/năm.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "QNS",
+      "exchange": "UPCOM",
+      "price": 49.7,
+      "change": 0.0,
+      "tag": "Cổ tức",
+      "title": "Đường Quảng Ngãi tạm ứng cổ tức đợt 2 tỷ lệ 10%",
+      "summary": "QNS chốt quyền tạm ứng cổ tức đợt 2/2026 bằng tiền, 1,000 đồng/cp, chi gần 368 tỷ đồng; ngày không hưởng quyền 08/01/2027, thanh toán dự kiến 19/01/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 44.5,
+      "change": 3.85,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Tổng Giám đốc Vietcombank mua 19,000 cổ phiếu VCB",
+      "summary": "Ông Lê Quang Vinh mua khớp lệnh 19,000 cp VCB ngày 25/12/2026, hoàn tất 100% đăng ký, trị giá khoảng 835 triệu đồng; trước đó không nắm giữ cổ phiếu nào.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HAG",
+      "exchange": "HOSE",
+      "price": 13.55,
+      "change": -0.37,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch HAGL đăng ký mua thêm 50 triệu cổ phiếu",
+      "summary": "Ông Đoàn Nguyên Đức đăng ký mua 50 triệu cp HAG từ 31/12/2026 đến 29/01/2027, nâng sở hữu cá nhân từ 25.72% lên 29.66% vốn, ước chi 680 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "NVL",
+      "exchange": "HOSE",
+      "price": 8.7,
+      "change": 2.23,
+      "tag": "Khác",
+      "title": "Novaland giảm 4.3% giữa chuỗi bán giải chấp cổ phiếu",
+      "summary": "Phiên sáng 29/12/2026, NVL giảm 4.3% xuống 8,140 đồng/cp, thanh khoản hơn 33.4 triệu đơn vị, dưới mệnh giá khi nhóm cổ đông liên quan lãnh đạo bị bán giải chấp.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "KLB",
+      "exchange": "HOSE",
+      "price": 28.25,
+      "change": 2.91,
+      "tag": "Nhân sự",
+      "title": "KienlongBank nhận đơn từ nhiệm của 3 thành viên HĐQT",
+      "summary": "KienlongBank tiếp nhận đơn từ nhiệm chức vụ thành viên HĐQT của 3 cá nhân trong lộ trình tái cấu trúc; cổ phiếu KLB tăng khoảng 130% sau một tháng.",
+      "source": "SGGP"
+    },
+    {
+      "ticker": "OCB",
+      "exchange": "HOSE",
+      "price": 10.15,
+      "change": 0.0,
+      "tag": "Nhân sự",
+      "title": "OCB bổ nhiệm Phó Tổng Giám đốc phụ trách khối Bán lẻ",
+      "summary": "Ông Trần Nhựt Hải giữ chức Phó Tổng Giám đốc OCB từ 04/01/2027, phụ trách khối Bán lẻ; ông Nguyễn Bá Ngọc được tái bổ nhiệm từ 01/02/2027.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "ticker": "PGV",
+      "exchange": "HOSE",
+      "price": 19.45,
+      "change": -0.26,
+      "tag": "Dự án/Hợp đồng",
+      "title": "EVNGENCO 3 làm điện mặt trời hồ Srêpốk 3 tại Đắk Lắk",
+      "summary": "Đắk Lắk chấp thuận EVNGENCO 3 làm chủ đầu tư nhà máy điện mặt trời 50MW, tổng vốn hơn 1,119 tỷ đồng, dự kiến vận hành chậm nhất quý III/2028.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "HAH",
+      "exchange": "HOSE",
+      "price": 48.0,
+      "change": 1.8,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Hải An đầu tư đóng mới thêm 2 tàu container",
+      "summary": "HĐQT thông qua đóng 2 tàu 1,900 TEU, vốn tối đa 71 triệu USD (khoảng 1,846 tỷ đồng); cùng đợt tháng 10, tổng 4 tàu gần 3,700 tỷ đồng.",
+      "source": "CafeF"
+    },
+    {
+      "ticker": "VIX",
+      "exchange": "HOSE",
+      "price": 10.7,
+      "change": 2.88,
+      "tag": "M&A",
+      "title": "SBI muốn nắm 49% vốn sàn tài sản mã hóa VIXEX",
+      "summary": "SBI Holdings ký biên bản ghi nhớ với FPT, GELEX và VIXEX, xem xét đầu tư sở hữu 49% VIXEX; VIX hiện góp 15% vốn, dự kiến góp thêm 1,350 tỷ đồng.",
+      "source": "Nhà Đầu Tư"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Dầu khí",
+      "title": "Giá dầu Brent tăng 1.2% lên 91.24 USD/thùng",
+      "summary": "Chiều 29/12, giá dầu thô thế giới tăng khi các vụ tấn công tàu thương mại ở Trung Đông làm dấy lên lo ngại gián đoạn nguồn cung.",
+      "source": "Vietstock"
+    },
+    {
+      "sector": "Thép",
+      "title": "Úc nâng thuế chống bán phá giá lưới thép hàn Trung Quốc",
+      "summary": "Chính phủ Úc nâng thuế chống bán phá giá lưới thép hàn nhập khẩu từ Trung Quốc lên 28%–45%, theo quyết định phê duyệt ngày 18/12.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Thủy sản",
+      "title": "Thủy sản chưa có tên trong danh mục miễn trừ thuế Mỹ",
+      "summary": "Việt Nam và Mỹ cơ bản kết thúc đàm phán thương mại, kỳ vọng thuế 20% thay vì 35%; hạn gửi ý kiến cho phía Mỹ là 05/01/2027.",
+      "source": "Markettimes"
+    },
+    {
+      "sector": "Điện",
+      "title": "Chính phủ yêu cầu đẩy nhanh dự án nguồn điện, lưới điện",
+      "summary": "Phó Thủ tướng Thường trực yêu cầu tháo gỡ vướng mắc cơ chế, vốn, đất đai và triển khai giải pháp bổ sung nguồn điện từ năm 2027.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Nông lâm sản",
+      "title": "Xuất khẩu nông, lâm, thủy sản 2026 ước đạt khoảng 72 tỷ USD",
+      "summary": "Thủy sản lập kỷ lục 12.5 tỷ USD; gỗ và lâm sản tiến sát 18.5 tỷ USD, theo ước tính của Bộ Nông nghiệp và Môi trường cùng hiệp hội.",
+      "source": "FireAnt"
+    }
+  ]
+}
