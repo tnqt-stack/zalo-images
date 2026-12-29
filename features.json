@@ -3,12 +3,10 @@
   "greeting": "Chào bạn, hiện tại bot không có tính năng trò chuyện. Công việc chính của bot là",
   "features": [
     "Cập nhật tin tức buổi sáng lúc 7h35",
-    "Nhiệt kế thị trường và Ngành dẫn dắt lúc 8h15",
     "Dòng tiền mua bán chủ động VN100 lúc 10h30",
     "Thống kê giữa phiên lúc 11h30",
     "Dòng tiền mua bán chủ động VN100 lúc 14h00",
     "Thống kê cuối phiên lúc 15h05",
-    "Báo tín hiệu Mua/Bán mới trong phiên và tổng hợp lúc 15h30",
     "Tổng hợp tin doanh nghiệp đáng chú ý lúc 17h30",
     "Thống kê thị trường qua market lens buổi tối lúc 19h05",
     "Gửi báo cáo thị trường tuần vào sáng Chủ nhật lúc 8h00"
