@@ -1,0 +1,151 @@
+{
+  "date": "30/12/2026",
+  "items": [
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 44.35,
+      "change": -0.34,
+      "tag": "Phát hành",
+      "title": "Vietcombank hoàn tất chào bán riêng lẻ",
+      "summary": "Bán gần 327.6 triệu cổ phiếu cho 6 nhà đầu tư, vốn điều lệ tăng lên hơn 86,832 tỷ đồng; Mizuho mua 184.74 triệu cổ phiếu.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VHM",
+      "exchange": "HOSE",
+      "price": 48.6,
+      "change": 1.25,
+      "tag": "Phát hành",
+      "title": "Vinhomes chào bán riêng lẻ trái phiếu",
+      "summary": "HĐQT thông qua kế hoạch chào bán riêng lẻ 3 lô trái phiếu, tổng giá trị tối đa 5,595 tỷ đồng.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "DCM",
+      "exchange": "HOSE",
+      "price": 24.8,
+      "change": 0.81,
+      "tag": "KQKD",
+      "title": "Phân bón Cà Mau ước lãi trước thuế 2,600 tỷ",
+      "summary": "LNTT hợp nhất 2026 ước 2,600 tỷ đồng, vượt 7% kế hoạch; kế hoạch 2027 LNTT 1,336 tỷ đồng, giảm 49%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "DPM",
+      "exchange": "HOSE",
+      "price": 15.65,
+      "change": 0.0,
+      "tag": "KQKD",
+      "title": "Đạm Phú Mỹ đặt kế hoạch 2027",
+      "summary": "Mục tiêu doanh thu 21,000 tỷ đồng; LNTT 1,002 tỷ đồng, giảm 43.4% so với kế hoạch 2026 sau điều chỉnh.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "NVL",
+      "exchange": "HOSE",
+      "price": 8.6,
+      "change": -1.15,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch Novaland bị bán giải chấp cổ phiếu",
+      "summary": "MBS bán giải chấp 5.1 triệu cổ phiếu NVL của ông Bùi Cao Nhật Quân ngày 29/12; tỷ lệ sở hữu giảm còn khoảng 3.15%.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "VBB",
+      "exchange": "HOSE",
+      "price": 12.6,
+      "change": 6.78,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch VietBank đăng ký mua thêm cổ phiếu",
+      "summary": "Ông Dương Nhất Nguyên đăng ký mua hết quyền mua, chi hơn 142 tỷ đồng, nâng sở hữu lên hơn 71 triệu cổ phiếu.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VNM",
+      "exchange": "HOSE",
+      "price": 55.0,
+      "change": 0.18,
+      "tag": "Nhân sự",
+      "title": "Vinamilk: Tổng giám đốc từ nhiệm",
+      "summary": "Bà Mai Kiều Liên xin từ nhiệm TGĐ và thành viên HĐQT, hiệu lực 21/01/2027; ĐHĐCĐ bất thường cùng ngày có 6 nội dung.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "KDH",
+      "exchange": "HOSE",
+      "price": 12.0,
+      "change": -1.23,
+      "tag": "Dự án/Hợp đồng",
+      "title": "Khang Điền đề xuất dự án nhà ở xã hội",
+      "summary": "Dự án quy mô 93 ha tại xã Bình Lợi (TP.HCM), vốn đầu tư hơn 38,400 tỷ đồng, dự kiến khoảng 30,000 căn hộ.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "TPB",
+      "exchange": "HOSE",
+      "price": 11.7,
+      "change": -0.43,
+      "tag": "Dự án/Hợp đồng",
+      "title": "TPBank chốt phương án ngân hàng con tại VIFC",
+      "summary": "Ngân hàng con tại Trung tâm Tài chính quốc tế Việt Nam có vốn 3,000 tỷ đồng; TPBank chuẩn bị hồ sơ xin cấp phép.",
+      "source": "VietnamFinance"
+    },
+    {
+      "ticker": "IDC",
+      "exchange": "HOSE",
+      "price": 34.4,
+      "change": 1.18,
+      "tag": "M&A",
+      "title": "IDICO thoái toàn bộ vốn tại cảng Mỹ Xuân A",
+      "summary": "IDC dự kiến rút toàn bộ 306 tỷ đồng vốn khỏi VTA Global Port, chủ đầu tư dự án vốn hơn 2,096 tỷ đồng.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "SBT",
+      "exchange": "HOSE",
+      "price": 21.25,
+      "change": -0.23,
+      "tag": "M&A",
+      "title": "AgriS nâng sở hữu tại Betrimex",
+      "summary": "Thành Thành Công - Biên Hòa công bố kế hoạch nâng tỷ lệ sở hữu tại Betrimex lên tối đa 60%.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "PLX",
+      "exchange": "HOSE",
+      "price": 25.6,
+      "change": 0.59,
+      "tag": "Khác",
+      "title": "Petrolimex được xếp hạng tín nhiệm AAA",
+      "summary": "S&I Ratings xếp hạng lần đầu mức AAA, triển vọng ổn định; thị phần khoảng 44%.",
+      "source": "FireAnt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Xăng dầu",
+      "title": "Kéo dài hiệu lực giấy phép kinh doanh xăng dầu",
+      "summary": "Nghị quyết 52/2026/NQ-CP kéo dài giấy phép xuất nhập khẩu xăng dầu và giấy xác nhận thương nhân đầu mối, từ 27/12/2026 đến hết 26/12/2028.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Năng lượng",
+      "title": "Giá dầu thế giới giảm, MXV-Index lùi",
+      "summary": "Phiên 29/12, WTI giảm 1.2% xuống 78.93 USD/thùng, Brent giảm 0.92% xuống 87.18 USD/thùng; MXV-Index giảm 0.65% còn 2,446 điểm.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Chăn nuôi",
+      "title": "Rà soát chính sách ưu đãi đầu tư chăn nuôi",
+      "summary": "Phó Thủ tướng yêu cầu rà soát ưu đãi đầu tư; thức ăn chiếm khoảng 70% giá thành, Việt Nam nhập 60% nguyên liệu thô.",
+      "source": "TTXVN"
+    },
+    {
+      "sector": "Ngân hàng",
+      "title": "Lãi suất tiết kiệm 6 tháng dao động 3.5-7%/năm",
+      "summary": "Khảo sát 34 ngân hàng ngày 29/12: 15 ngân hàng niêm yết từ 6%/năm; cao nhất 7% (VCBNeo), thấp nhất 3.5% (Agribank).",
+      "source": "FireAnt"
+    }
+  ]
+}
