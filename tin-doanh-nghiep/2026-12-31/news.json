@@ -1,0 +1,147 @@
+{
+  "date": "31/12/2026",
+  "items": [
+    {
+      "ticker": "VNM",
+      "exchange": "HOSE",
+      "price": 54.8,
+      "change": -0.36,
+      "tag": "Nhân sự",
+      "title": "Vinamilk chốt ngày miễn nhiệm Tổng Giám đốc Mai Kiều Liên",
+      "summary": "Bà Mai Kiều Liên thôi giữ chức Tổng giám đốc từ 21/1/2027 sau hơn 34 năm điều hành. Con gái bà được giới thiệu bầu bổ sung vào HĐQT.",
+      "source": "Markettimes"
+    },
+    {
+      "ticker": "VCB",
+      "exchange": "HOSE",
+      "price": 45.25,
+      "change": 2.03,
+      "tag": "Phát hành",
+      "title": "Vietcombank thu về 16,300 tỷ đồng từ chào bán riêng lẻ",
+      "summary": "Vietcombank phân phối hơn 327.5 triệu cổ phiếu cho 6 nhà đầu tư, thu ròng hơn 16,260 tỷ đồng, nâng vốn điều lệ lên 86,832 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "NVB",
+      "exchange": "HOSE",
+      "price": 14.95,
+      "change": -1.97,
+      "tag": "Phát hành",
+      "title": "NCB hoàn tất phát hành 3.3 tỷ cổ phiếu, vốn vượt 62,000 tỷ",
+      "summary": "NCB phân phối toàn bộ 3.3 tỷ cổ phiếu riêng lẻ, thu về 33,000 tỷ đồng; vốn điều lệ tăng hơn gấp đôi, lên gần 62,280 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "HDX",
+      "exchange": "HOSE",
+      "price": 45.9,
+      "change": 17.99,
+      "tag": "Cổ tức",
+      "title": "HD Securities dự kiến cổ tức tiền 20% và thưởng cổ phiếu 30%",
+      "summary": "Chứng khoán HD xin ý kiến cổ đông phương án trả cổ tức tiền mặt 20% và thưởng cổ phiếu 30%, dự kiến thực hiện trong tháng 2-3/2027.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "VHM",
+      "exchange": "HOSE",
+      "price": 48.6,
+      "change": 0.0,
+      "tag": "Phát hành",
+      "title": "Vinhomes dự kiến phát hành 3 lô trái phiếu, tối đa 5,595 tỷ",
+      "summary": "HĐQT thông qua kế hoạch phát hành 3 lô trái phiếu riêng lẻ, tổng giá trị tối đa 5,595 tỷ đồng, kỳ hạn không quá 36 tháng, dùng cơ cấu nợ hiện hữu.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "REE",
+      "exchange": "HOSE",
+      "price": 43.5,
+      "change": 1.16,
+      "tag": "Dự án/Hợp đồng",
+      "title": "REE lập 2 công ty làm điện gió V3-5, V3-7, vốn hơn 21,000 tỷ",
+      "summary": "HĐQT REE thông qua việc thành lập hai công ty triển khai dự án điện gió V3-5 và V3-7 tại Vĩnh Long, tổng mức đầu tư dự kiến hơn 21,000 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "DXG",
+      "exchange": "HOSE",
+      "price": 8.8,
+      "change": -0.68,
+      "tag": "M&A",
+      "title": "DXG dự kiến góp thêm 1,050 tỷ đồng vào Bluemarq Development",
+      "summary": "DXG thông qua chủ trương mua 105 triệu cổ phần Bluemarq Development giá 10,000 đồng/cổ phần, tổng 1,050 tỷ đồng, dự kiến thực hiện trong quý 1/2027.",
+      "source": "Vietstock"
+    },
+    {
+      "ticker": "VBB",
+      "exchange": "HOSE",
+      "price": 13.45,
+      "change": 6.75,
+      "tag": "Cổ đông/Nội bộ",
+      "title": "Chủ tịch Vietbank đăng ký mua hơn 14.2 triệu cổ phiếu VBB",
+      "summary": "Ông Dương Nhất Nguyên đăng ký mua hơn 14.2 triệu cổ phiếu trong đợt chào bán cho cổ đông hiện hữu, giá 10,000 đồng/cổ phiếu, tổng hơn 142 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "PCB",
+      "exchange": "UPCOM",
+      "price": 9.9,
+      "change": -1.98,
+      "tag": "Phát hành",
+      "title": "PVcomBank được chấp thuận tăng vốn điều lệ lên 12,000 tỷ đồng",
+      "summary": "Ngày 30/12/2026, Ngân hàng Nhà nước chấp thuận sửa đổi vốn điều lệ ghi tại Giấy phép của PVcomBank lên 12,000 tỷ đồng.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "BID",
+      "exchange": "HOSE",
+      "price": 23.15,
+      "change": 0.43,
+      "tag": "Khác",
+      "title": "BIDV mua lại trước hạn 4 lô trái phiếu, tổng 9,035 tỷ đồng",
+      "summary": "BIDV chi tổng cộng 9,035 tỷ đồng để mua lại trước hạn 4 lô trái phiếu.",
+      "source": "FireAnt"
+    },
+    {
+      "ticker": "PNJ",
+      "exchange": "HOSE",
+      "price": 12.15,
+      "change": -3.19,
+      "tag": "Nhân sự",
+      "title": "PNJ có 4 thành viên HĐQT xin từ nhiệm, dự kiến giảm từ 9 xuống 5",
+      "summary": "PNJ dự kiến chỉ bầu thêm 1 thành viên độc lập tại ĐHCĐ bất thường tháng 1/2027 thay vì bầu bổ sung đủ 4 vị trí từ nhiệm.",
+      "source": "Người Quan Sát"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Xăng dầu",
+      "title": "Giá xăng dầu điều chỉnh hai mốc cuối năm 2026",
+      "summary": "Kỳ điều hành 31/12: xăng tăng 59-273 đồng/lít, diesel giảm 845 đồng/lít xuống 21,512 đồng/lít. Từ 0h 1/1/2027 áp lại VAT 10%, giá tăng 1,760-2,152 đồng/lít.",
+      "source": "Tạp chí Công Thương, SGGP"
+    },
+    {
+      "sector": "Thủy sản",
+      "title": "Xuất khẩu thủy sản ngoài tôm, cá tra ước đạt 5.17 tỷ USD",
+      "summary": "Năm 2026, nhóm thủy sản ngoài tôm và cá tra ước đạt 5.17 tỷ USD (+15.5%), chiếm 41.4% toàn ngành; doanh nghiệp còn thiếu nguyên liệu hợp pháp, vướng rào cản IUU, MMPA.",
+      "source": "Người Quan Sát"
+    },
+    {
+      "sector": "Đường",
+      "title": "Phân giao bổ sung 50,000 tấn hạn ngạch nhập khẩu đường",
+      "summary": "Ngày 31/12, Bộ Công Thương đấu giá bổ sung hạn ngạch thuế quan đường năm 2026, lượng còn lại 64,000 tấn; 3 thương nhân được phân giao tổng 50,000 tấn.",
+      "source": "Công Thương"
+    },
+    {
+      "sector": "Kim loại",
+      "title": "Giá nhôm giảm xuống mức thấp nhất trong 18 tháng",
+      "summary": "Giá nhôm tiếp tục giảm, chạm đáy 18 tháng khi thị trường kỳ vọng nguồn cung tăng giúp giải tỏa khan hiếm tại LME; triển vọng dư cung năm tới gây sức ép lên giá.",
+      "source": "FireAnt"
+    },
+    {
+      "sector": "Hàng không",
+      "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay năm 2026",
+      "summary": "Năm 2026 cả nước điều hành hơn 1 triệu chuyến bay, 92.7 triệu lượt hành khách và 1.7 triệu tấn hàng hóa.",
+      "source": "CafeF"
+    }
+  ]
+}
